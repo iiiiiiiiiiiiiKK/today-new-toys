@@ -1,7 +1,7 @@
 {
   "slug": "hoppscotch",
   "repoInput": "hoppscotch/hoppscotch",
-  "fetchedAt": "2026-11-28T08:55:43.853Z",
+  "fetchedAt": "2026-11-29T08:48:23.831Z",
   "github": {
     "owner": "hoppscotch",
     "name": "hoppscotch",
@@ -9,9 +9,9 @@
     "url": "https://github.com/hoppscotch/hoppscotch",
     "homepage": "https://hoppscotch.io",
     "description": "Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia",
-    "stars": 81005,
-    "forks": 6264,
-    "openIssues": 928,
+    "stars": 81014,
+    "forks": 6268,
+    "openIssues": 929,
     "language": "TypeScript",
     "topics": [
       "api",
@@ -41,7 +41,7 @@
     "createdAt": "2019-08-21T13:15:24Z",
     "pushedAt": "2026-11-27T13:31:56Z",
     "archived": false,
-    "fetchedAt": "2026-11-28T08:55:43.853Z",
+    "fetchedAt": "2026-11-29T08:48:23.831Z",
     "source": "api",
     "warnings": []
   },
@@ -59,13 +59,13 @@
       2,
       10,
       0,
-      7,
-      17,
-      6,
-      2,
-      6,
+      9,
       15,
+      6,
+      3,
       5,
+      16,
+      4,
       1,
       11,
       10,
@@ -104,7 +104,7 @@
     "commits52w": 276,
     "commits4w": 6,
     "commits1w": 2,
-    "fetchedAt": "2026-11-28T08:55:44.161Z"
+    "fetchedAt": "2026-11-29T08:48:24.177Z"
   },
   "releases": [
     {
