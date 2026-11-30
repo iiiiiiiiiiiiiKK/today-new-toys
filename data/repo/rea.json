@@ -1,7 +1,7 @@
 {
   "slug": "rea",
   "repoInput": "morluto/rea",
-  "fetchedAt": "2026-11-29T08:48:49.276Z",
+  "fetchedAt": "2026-11-30T09:54:15.392Z",
   "github": {
     "owner": "morluto",
     "name": "rea",
@@ -9,9 +9,9 @@
     "url": "https://github.com/morluto/rea",
     "homepage": "https://rea.tools",
     "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
-    "stars": 482575,
-    "forks": 117120,
-    "openIssues": 1119,
+    "stars": 483985,
+    "forks": 117369,
+    "openIssues": 1090,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -41,9 +41,9 @@
       "url": null
     },
     "createdAt": "2026-04-14T00:51:32Z",
-    "pushedAt": "2026-11-29T03:05:33Z",
+    "pushedAt": "2026-11-30T09:52:28Z",
     "archived": false,
-    "fetchedAt": "2026-11-29T08:48:49.276Z",
+    "fetchedAt": "2026-11-30T09:54:15.392Z",
     "source": "api",
     "warnings": []
   },
@@ -81,34 +81,42 @@
       0,
       0,
       0,
-      23,
-      451,
-      161,
-      66,
-      5,
+      110,
+      364,
+      172,
+      56,
       11,
+      4,
       0,
       1,
       0,
       1,
       0,
       0,
-      105,
-      1337,
-      1507,
-      1739,
-      927,
-      410,
-      848,
-      1821,
-      1333
+      107,
+      1590,
+      1312,
+      1746,
+      895,
+      413,
+      1222,
+      1773,
+      991
     ],
-    "commits52w": 10747,
-    "commits4w": 4412,
-    "commits1w": 1333,
-    "fetchedAt": "2026-11-29T08:48:49.582Z"
+    "commits52w": 10769,
+    "commits4w": 4399,
+    "commits1w": 991,
+    "fetchedAt": "2026-11-30T09:54:15.823Z"
   },
   "releases": [
+    {
+      "tag": "rea-agents-7.0.0",
+      "name": "rea-agents: v7.0.0",
+      "url": "https://github.com/morluto/rea/releases/tag/rea-agents-7.0.0",
+      "publishedAt": "2026-11-30T04:45:17Z",
+      "prerelease": false,
+      "draft": false
+    },
     {
       "tag": "rea-agents-6.10.1",
       "name": "rea-agents: v6.10.1",
@@ -140,21 +148,13 @@
       "publishedAt": "2026-10-25T08:36:02Z",
       "prerelease": false,
       "draft": false
-    },
-    {
-      "tag": "rea-agents-6.7.0",
-      "name": "rea-agents: v6.7.0",
-      "url": "https://github.com/morluto/rea/releases/tag/rea-agents-6.7.0",
-      "publishedAt": "2026-10-18T07:45:18Z",
-      "prerelease": false,
-      "draft": false
     }
   ],
-  "commitTotal": 10750,
+  "commitTotal": 10835,
   "readme": {
     "path": "README.md",
     "via": "api",
-    "chars": 9416,
+    "chars": 9755,
     "headings": [
       "REA: Reverse Engineer Anything",
       "One MCP for reverse engineering across binaries, applications, and runtime behavior.",
@@ -174,7 +174,7 @@
       "Disclaimer",
       "License"
     ],
-    "excerpt": "English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Türkçe · Русский · Tiếng Việt · ไทย · Deutsch · Español · Français · Українська · Polski · Português (Brasil) · العربية · فارسی · Bahasa Indonesia · Italiano · Ελληνικά · മലയാളം · Roman Urdu · Română · Български REA: Reverse Engineer Anything One MCP for reverse engineering across binaries, applications, and runtime behavior. See a feature you like. Understand how it works, down to the binary level. Website · Guides · Showcases Quick start · Showcases · How REA works · What you can analyze · Build RL environments · FAQ · Documentation npx rea-agents setup [!IMPORTANT] Get REA from morluto/rea, rea.tools, or the rea-agents npm package. Follow the installation and release links from these official sources. A similar repository name or copied README does not establish that a download is official. Join the Reverse Engineering Community Discord · Q&amp;A · Show and Tell --- See a feature in an app that you want in your own product? Ask your agent to investigate it with REA. It can inspect the app without its source code, explain how the feature works, show the evidence, and build a version for your project. REA connects your agent to tools for inspecting native binaries, JavaScript and Electron apps, .NET assemblies, and websites. You can also use the same tools from your terminal. Analysis runs locally, and results include the evidence and limita",
+    "excerpt": "English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Türkçe · Русский · Tiếng Việt · ไทย · Deutsch · Español · Français · Українська · Polski · Português (Brasil) · العربية · فارسی · Bahasa Indonesia · Italiano · Ελληνικά · മലയാളം · Roman Urdu · Română · Български REA: Reverse Engineer Anything One MCP for reverse engineering across binaries, applications, and runtime behavior. See a feature you like. Understand how it works, down to the binary level. Website · Guides · Showcases Quick start · Showcases · How REA works · What you can analyze · Build RL environments · FAQ · Documentation npm install --global rea-agents · rea setup [!IMPORTANT] Get REA from morluto/rea, rea.tools, or the rea-agents npm package. Follow the installation and release links from these official sources. A similar repository name or copied README does not establish that a download is official. Join the Reverse Engineering Community Discord · Q&amp;A · Show and Tell --- See a feature in an app that you want in your own product? Ask your agent to investigate it with REA. It can inspect the app without its source code, explain how the feature works, show the evidence, and build a version for your project. REA connects your agent to tools for inspecting native binaries, JavaScript and Electron apps, .NET assemblies, and websites. You can also use the same tools from your terminal. Analysis runs locally, and results include ",
     "truncated": true,
     "rawFile": "data/readme/rea.md"
   }
