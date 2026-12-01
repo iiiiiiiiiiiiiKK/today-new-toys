@@ -1,15 +1,15 @@
 <h1><img src="https://www.dicebear.com/logo-readme.svg" width="28" /> DiceBear Avatar Library</h1>
 
 <p>
-  <img src="https://www.dicebear.com/readme-hero.svg" alt="A grid of DiceBear avatars in twenty-four different styles" width="100%" />
+  <img src="https://www.dicebear.com/readme-hero.svg" alt="A name in a text field and the DiceBear avatars it turns into, in nine styles" width="100%" />
 </p>
 
-[![npm](https://www.dicebear.com/badges/npm.svg)](https://www.npmjs.com/package/@dicebear/core)
-[![stars](https://www.dicebear.com/badges/stars.svg)](https://github.com/dicebear/dicebear/stargazers)
-[![license](https://www.dicebear.com/badges/license.svg)](./LICENSE)
+[![npm](https://www.dicebear.com/badges/npm.svg?v=1)](https://www.npmjs.com/package/@dicebear/core)
+[![stars](https://www.dicebear.com/badges/stars.svg?v=1)](https://github.com/dicebear/dicebear/stargazers)
+[![license](https://www.dicebear.com/badges/license.svg?v=1)](./LICENSE)
 
 DiceBear is an open source avatar library. It turns any seed string (a username
-or an email address, for example) into an SVG avatar in one of 63 styles, from
+or an email address, for example) into an SVG avatar in one of 69 styles, from
 hand-drawn characters to abstract patterns. The same seed always produces the
 same avatar, so you store a string instead of an image and never ask users to
 upload a profile picture.
@@ -55,7 +55,7 @@ avatar.toString(); // SVG string
 avatar.toDataUri(); // data:image/svg+xml;charset=utf-8,...
 ```
 
-The 63 avatar styles are plain JSON definitions from the
+The 69 avatar styles are plain JSON definitions from the
 [`dicebear/styles`](https://github.com/dicebear/styles) repository, available as
 a package for each language. You can also
 [create your own style](https://www.dicebear.com/create-styles/with-figma/),

@@ -1,7 +1,7 @@
 {
   "slug": "dsh-our-free-model",
   "repoInput": "Ebony-Vinyl/dsh-our-free-model",
-  "fetchedAt": "2026-11-30T09:53:27.338Z",
+  "fetchedAt": "2026-12-01T17:25:23.889Z",
   "github": {
     "owner": "Ebony-Vinyl",
     "name": "dsh-our-free-model",
@@ -9,9 +9,9 @@
     "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
     "homepage": null,
     "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-    "stars": 91088,
-    "forks": 2587,
-    "openIssues": 130,
+    "stars": 92119,
+    "forks": 2617,
+    "openIssues": 177,
     "language": "JavaScript",
     "topics": [
       "ai-agents",
@@ -34,7 +34,7 @@
     "createdAt": "2026-09-24T16:17:19Z",
     "pushedAt": "2026-11-30T08:02:53Z",
     "archived": false,
-    "fetchedAt": "2026-11-30T09:53:27.338Z",
+    "fetchedAt": "2026-12-01T17:25:23.889Z",
     "source": "api",
     "warnings": [
       "仓库未声明可识别的开源许可证"
@@ -86,20 +86,20 @@
       0,
       0,
       34,
-      129,
-      248,
-      100,
-      140,
-      136,
-      64,
-      25,
-      71,
-      82
+      171,
+      211,
+      121,
+      156,
+      99,
+      65,
+      29,
+      70,
+      130
     ],
-    "commits52w": 1029,
-    "commits4w": 242,
-    "commits1w": 82,
-    "fetchedAt": "2026-11-30T09:53:27.752Z"
+    "commits52w": 1086,
+    "commits4w": 294,
+    "commits1w": 130,
+    "fetchedAt": "2026-12-01T17:25:24.542Z"
   },
   "releases": [
     {

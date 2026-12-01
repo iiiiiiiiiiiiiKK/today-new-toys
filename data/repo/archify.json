@@ -1,7 +1,7 @@
 {
   "slug": "archify",
   "repoInput": "tt-a1i/archify",
-  "fetchedAt": "2026-11-30T09:53:17.551Z",
+  "fetchedAt": "2026-12-01T17:25:04.450Z",
   "github": {
     "owner": "tt-a1i",
     "name": "archify",
@@ -9,9 +9,9 @@
     "url": "https://github.com/tt-a1i/archify",
     "homepage": "https://archify.si",
     "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-    "stars": 101607,
-    "forks": 6961,
-    "openIssues": 364,
+    "stars": 102085,
+    "forks": 6988,
+    "openIssues": 354,
     "language": "JavaScript",
     "topics": [
       "agent-skills",
@@ -41,9 +41,9 @@
       "url": null
     },
     "createdAt": "2026-04-15T05:27:37Z",
-    "pushedAt": "2026-11-30T05:22:03Z",
+    "pushedAt": "2026-12-01T15:08:30Z",
     "archived": false,
-    "fetchedAt": "2026-11-30T09:53:17.551Z",
+    "fetchedAt": "2026-12-01T17:25:04.450Z",
     "source": "api",
     "warnings": []
   },
@@ -80,35 +80,51 @@
       6,
       0,
       1,
-      10,
-      3,
-      7,
-      58,
-      6,
-      5,
-      14,
       11,
-      69,
-      53,
-      51,
-      274,
-      244,
-      255,
-      424,
-      337,
-      272,
+      3,
+      6,
+      60,
+      5,
+      7,
+      14,
+      8,
       74,
-      25,
-      170,
-      383,
-      109
+      53,
+      55,
+      284,
+      265,
+      253,
+      388,
+      378,
+      234,
+      70,
+      32,
+      177,
+      409,
+      257
     ],
-    "commits52w": 2896,
-    "commits4w": 687,
-    "commits1w": 109,
-    "fetchedAt": "2026-11-30T09:53:17.901Z"
+    "commits52w": 3085,
+    "commits4w": 875,
+    "commits1w": 257,
+    "fetchedAt": "2026-12-01T17:25:05.110Z"
   },
   "releases": [
+    {
+      "tag": "v3.3.4",
+      "name": "v3.3.4",
+      "url": "https://github.com/tt-a1i/archify/releases/tag/v3.3.4",
+      "publishedAt": "2026-12-01T14:45:10Z",
+      "prerelease": false,
+      "draft": false
+    },
+    {
+      "tag": "v3.3.3",
+      "name": "v3.3.3",
+      "url": "https://github.com/tt-a1i/archify/releases/tag/v3.3.3",
+      "publishedAt": "2026-11-30T16:29:24Z",
+      "prerelease": false,
+      "draft": false
+    },
     {
       "tag": "v3.3.2",
       "name": "v3.3.2",
@@ -132,29 +148,13 @@
       "publishedAt": "2026-11-23T02:04:02Z",
       "prerelease": false,
       "draft": false
-    },
-    {
-      "tag": "v3.3.0",
-      "name": "v3.3.0",
-      "url": "https://github.com/tt-a1i/archify/releases/tag/v3.3.0",
-      "publishedAt": "2026-11-22T18:04:07Z",
-      "prerelease": false,
-      "draft": false
-    },
-    {
-      "tag": "archify-dsh-v1.1.0",
-      "name": "Archify DSH 1.1.0",
-      "url": "https://github.com/tt-a1i/archify/releases/tag/archify-dsh-v1.1.0",
-      "publishedAt": "2026-11-08T16:38:47Z",
-      "prerelease": false,
-      "draft": false
     }
   ],
-  "commitTotal": 2896,
+  "commitTotal": 3098,
   "readme": {
     "path": "README.md",
     "via": "api",
-    "chars": 27527,
+    "chars": 27516,
     "headings": [
       "See Archify in action",
       "Install, then describe your idea",

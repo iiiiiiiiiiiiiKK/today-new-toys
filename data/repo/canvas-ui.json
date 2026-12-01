@@ -1,7 +1,7 @@
 {
   "slug": "canvas-ui",
   "repoInput": "DavidHDev/canvas-ui",
-  "fetchedAt": "2026-11-30T09:53:19.973Z",
+  "fetchedAt": "2026-12-01T17:25:08.667Z",
   "github": {
     "owner": "DavidHDev",
     "name": "canvas-ui",
@@ -9,9 +9,9 @@
     "url": "https://github.com/DavidHDev/canvas-ui",
     "homepage": "https://canvasui.dev/",
     "description": "A library of creative canvas components. Real HTML with WebGL effects running over it. React, Vue, Svelte, vanilla.",
-    "stars": 5706,
-    "forks": 292,
-    "openIssues": 4,
+    "stars": 5739,
+    "forks": 293,
+    "openIssues": 3,
     "language": "TypeScript",
     "topics": [
       "animation",
@@ -41,9 +41,9 @@
       "url": null
     },
     "createdAt": "2026-07-16T13:38:20Z",
-    "pushedAt": "2026-11-26T22:33:09Z",
+    "pushedAt": "2026-12-01T17:13:24Z",
     "archived": false,
-    "fetchedAt": "2026-11-30T09:53:19.973Z",
+    "fetchedAt": "2026-12-01T17:25:08.667Z",
     "source": "api",
     "warnings": [
       "仓库未声明可识别的开源许可证"
@@ -85,18 +85,18 @@
       0,
       0,
       2,
-      90,
-      9,
-      7,
-      50,
-      7,
+      93,
+      8,
+      5,
+      51,
+      6,
       0,
       5,
       3,
       0,
       0,
-      2,
-      1,
+      3,
+      0,
       1,
       0,
       0,
@@ -108,14 +108,14 @@
     "commits52w": 197,
     "commits4w": 20,
     "commits1w": 1,
-    "fetchedAt": "2026-11-30T09:53:20.348Z"
+    "fetchedAt": "2026-12-01T17:25:09.409Z"
   },
   "releases": [],
-  "commitTotal": 197,
+  "commitTotal": 198,
   "readme": {
     "path": "README.md",
     "via": "api",
-    "chars": 12857,
+    "chars": 13040,
     "headings": [
       "What makes it different",
       "Quick start",
