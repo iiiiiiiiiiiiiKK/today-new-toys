@@ -1,7 +1,7 @@
 {
   "slug": "localsend",
   "repoInput": "localsend/localsend",
-  "fetchedAt": "2026-12-01T17:26:04.317Z",
+  "fetchedAt": "2026-12-02T22:45:48.957Z",
   "github": {
     "owner": "localsend",
     "name": "localsend",
@@ -9,9 +9,9 @@
     "url": "https://github.com/localsend/localsend",
     "homepage": "https://localsend.org",
     "description": "An open-source cross-platform alternative to AirDrop",
-    "stars": 101773,
-    "forks": 5912,
-    "openIssues": 1069,
+    "stars": 101951,
+    "forks": 5928,
+    "openIssues": 1074,
     "language": "Dart",
     "topics": [
       "dart",
@@ -25,9 +25,9 @@
       "url": null
     },
     "createdAt": "2022-12-16T00:46:07Z",
-    "pushedAt": "2026-11-24T15:18:45Z",
+    "pushedAt": "2026-12-02T14:04:20Z",
     "archived": false,
-    "fetchedAt": "2026-12-01T17:26:04.317Z",
+    "fetchedAt": "2026-12-02T22:45:48.957Z",
     "source": "api",
     "warnings": []
   },
@@ -45,9 +45,9 @@
       2,
       1,
       1,
-      1,
-      12,
       2,
+      12,
+      1,
       0,
       1,
       1,
@@ -65,32 +65,32 @@
       0,
       0,
       0,
-      17,
-      27,
-      23,
-      52,
-      94,
-      29,
+      21,
+      26,
+      22,
+      69,
+      91,
       14,
+      13,
       9,
       0,
       16,
       0,
-      8,
+      9,
       27,
-      3,
+      2,
       2,
       9,
       12,
       10,
-      1,
-      37,
+      3,
+      35,
       0
     ],
     "commits52w": 414,
     "commits4w": 48,
     "commits1w": 0,
-    "fetchedAt": "2026-12-01T17:26:04.983Z"
+    "fetchedAt": "2026-12-02T22:45:49.441Z"
   },
   "releases": [
     {
@@ -134,7 +134,7 @@
       "draft": false
     }
   ],
-  "commitTotal": 2238,
+  "commitTotal": 2239,
   "readme": {
     "path": "README.md",
     "via": "api",

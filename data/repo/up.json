@@ -1,7 +1,7 @@
 {
   "slug": "up",
   "repoInput": "byoungd/up",
-  "fetchedAt": "2026-12-01T17:27:03.831Z",
+  "fetchedAt": "2026-12-02T22:46:32.815Z",
   "github": {
     "owner": "byoungd",
     "name": "up",
@@ -9,7 +9,7 @@
     "url": "https://github.com/byoungd/up",
     "homepage": "https://ai.rich",
     "description": "人生进阶指南 韩先凯的人生进阶指南 AI时代中英双语终身学习指南：学习 、创业、财富、爱情、人生与AI",
-    "stars": 71154,
+    "stars": 71181,
     "forks": 7063,
     "openIssues": 21,
     "language": "JavaScript",
@@ -31,7 +31,7 @@
     "createdAt": "2017-05-30T07:18:52Z",
     "pushedAt": "2026-11-25T06:56:57Z",
     "archived": false,
-    "fetchedAt": "2026-12-01T17:27:03.831Z",
+    "fetchedAt": "2026-12-02T22:46:32.815Z",
     "source": "api",
     "warnings": [
       "仓库未声明可识别的开源许可证"
@@ -66,11 +66,11 @@
       0,
       0,
       1,
-      6,
-      5,
+      9,
       4,
-      5,
-      3,
+      2,
+      8,
+      0,
       0,
       0,
       0,
@@ -78,25 +78,25 @@
       0,
       2,
       6,
-      88,
-      67,
+      139,
+      16,
+      1,
+      2,
       0,
-      3,
-      0,
-      11,
-      5,
+      12,
+      4,
       3,
       3,
       1,
       1,
       2,
-      6,
-      4
+      8,
+      2
     ],
     "commits52w": 236,
     "commits4w": 13,
-    "commits1w": 4,
-    "fetchedAt": "2026-12-01T17:27:04.382Z"
+    "commits1w": 2,
+    "fetchedAt": "2026-12-02T22:46:33.414Z"
   },
   "releases": [
     {
