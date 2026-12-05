@@ -1,7 +1,7 @@
 {
   "slug": "i-have-adhd",
   "repoInput": "ayghri/i-have-adhd",
-  "fetchedAt": "2026-12-04T02:01:05.324Z",
+  "fetchedAt": "2026-12-05T09:07:34.835Z",
   "github": {
     "owner": "ayghri",
     "name": "i-have-adhd",
@@ -9,9 +9,9 @@
     "url": "https://github.com/ayghri/i-have-adhd",
     "homepage": null,
     "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
-    "stars": 64038,
-    "forks": 3772,
-    "openIssues": 92,
+    "stars": 64458,
+    "forks": 3800,
+    "openIssues": 91,
     "language": "Python",
     "topics": [
       "adhd",
@@ -27,9 +27,9 @@
       "url": null
     },
     "createdAt": "2026-05-13T20:42:06Z",
-    "pushedAt": "2026-12-01T16:31:24Z",
+    "pushedAt": "2026-12-04T20:35:22Z",
     "archived": false,
-    "fetchedAt": "2026-12-04T02:01:05.324Z",
+    "fetchedAt": "2026-12-05T09:07:34.835Z",
     "source": "api",
     "warnings": []
   },
@@ -68,31 +68,31 @@
       0,
       0,
       0,
-      86,
-      21,
-      33,
-      12,
-      21,
-      4,
+      88,
+      22,
+      34,
       10,
-      23,
-      28,
-      3,
-      4,
-      10,
+      21,
       2,
+      10,
+      26,
+      26,
       3,
+      3,
+      10,
+      3,
+      2,
       0,
       0,
-      1,
-      1,
       2,
-      8
+      0,
+      2,
+      10
     ],
-    "commits52w": 281,
-    "commits4w": 12,
-    "commits1w": 8,
-    "fetchedAt": "2026-12-04T02:01:05.737Z"
+    "commits52w": 283,
+    "commits4w": 14,
+    "commits1w": 10,
+    "fetchedAt": "2026-12-05T09:07:35.133Z"
   },
   "releases": [
     {
@@ -104,7 +104,7 @@
       "draft": false
     }
   ],
-  "commitTotal": 281,
+  "commitTotal": 283,
   "readme": {
     "path": "README.md",
     "via": "api",
