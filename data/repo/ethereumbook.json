@@ -1,7 +1,7 @@
 {
   "slug": "ethereumbook",
   "repoInput": "ethereumbook/ethereumbook",
-  "fetchedAt": "2026-12-05T09:07:23.933Z",
+  "fetchedAt": "2026-12-06T08:53:03.250Z",
   "github": {
     "owner": "ethereumbook",
     "name": "ethereumbook",
@@ -9,7 +9,7 @@
     "url": "https://github.com/ethereumbook/ethereumbook",
     "homepage": "https://masteringethereum.xyz/",
     "description": "Mastering Ethereum: 2nd Edition, by Andreas M. Antonopoulos, Gavin Wood, Carlo Parisi, Alessandro Mazza, Niccolò Pozzolini",
-    "stars": 21556,
+    "stars": 21558,
     "forks": 5147,
     "openIssues": 2,
     "language": null,
@@ -36,7 +36,7 @@
     "createdAt": "2016-08-10T15:07:54Z",
     "pushedAt": "2026-10-12T18:12:35Z",
     "archived": false,
-    "fetchedAt": "2026-12-05T09:07:23.933Z",
+    "fetchedAt": "2026-12-06T08:53:03.250Z",
     "source": "api",
     "warnings": [
       "仓库未声明可识别的开源许可证"
@@ -85,11 +85,11 @@
       0,
       1,
       0,
-      2,
-      5,
+      3,
+      4,
       0,
-      1,
       2,
+      1,
       0,
       0,
       0,
@@ -101,7 +101,7 @@
     "commits52w": 33,
     "commits4w": 0,
     "commits1w": 0,
-    "fetchedAt": "2026-12-05T09:07:24.306Z"
+    "fetchedAt": "2026-12-06T08:53:03.629Z"
   },
   "releases": [
     {

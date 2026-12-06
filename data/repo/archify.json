@@ -1,7 +1,7 @@
 {
   "slug": "archify",
   "repoInput": "tt-a1i/archify",
-  "fetchedAt": "2026-12-05T09:07:10.716Z",
+  "fetchedAt": "2026-12-06T08:52:49.582Z",
   "github": {
     "owner": "tt-a1i",
     "name": "archify",
@@ -9,9 +9,9 @@
     "url": "https://github.com/tt-a1i/archify",
     "homepage": "https://archify.si",
     "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-    "stars": 103449,
-    "forks": 7064,
-    "openIssues": 380,
+    "stars": 104037,
+    "forks": 7120,
+    "openIssues": 385,
     "language": "JavaScript",
     "topics": [
       "agent-skills",
@@ -41,9 +41,9 @@
       "url": null
     },
     "createdAt": "2026-04-15T05:27:37Z",
-    "pushedAt": "2026-12-05T08:52:50Z",
+    "pushedAt": "2026-12-06T08:52:41Z",
     "archived": false,
-    "fetchedAt": "2026-12-05T09:07:10.716Z",
+    "fetchedAt": "2026-12-06T08:52:49.582Z",
     "source": "api",
     "warnings": []
   },
@@ -68,8 +68,8 @@
       0,
       0,
       0,
-      13,
-      18,
+      16,
+      15,
       3,
       0,
       0,
@@ -79,34 +79,34 @@
       4,
       2,
       0,
-      6,
+      10,
+      4,
       7,
-      8,
-      36,
-      26,
+      37,
+      25,
       7,
       14,
       11,
-      38,
-      68,
+      42,
+      71,
       56,
       260,
-      217,
-      197,
-      438,
-      269,
-      278,
-      206,
-      46,
-      121,
-      246,
-      427,
+      231,
+      192,
+      501,
+      235,
+      262,
+      203,
+      20,
+      153,
+      257,
+      395,
       75
     ],
-    "commits52w": 3098,
-    "commits4w": 869,
+    "commits52w": 3109,
+    "commits4w": 880,
     "commits1w": 75,
-    "fetchedAt": "2026-12-05T09:07:11.058Z"
+    "fetchedAt": "2026-12-06T08:52:49.935Z"
   },
   "releases": [
     {
@@ -150,11 +150,11 @@
       "draft": false
     }
   ],
-  "commitTotal": 3109,
+  "commitTotal": 3116,
   "readme": {
     "path": "README.md",
     "via": "api",
-    "chars": 27516,
+    "chars": 27602,
     "headings": [
       "See Archify in action",
       "Install, then describe your idea",
@@ -188,7 +188,7 @@
       "Contributors",
       "Star History"
     ],
-    "excerpt": "Turn anything you want to understand, plan, or share into an interactive visual. Official channels： archify.si · GitHub Archify is free and open source. Third-party online services and paid plans are operated by their respective providers and do not represent Archify. Service details → Start with an idea, a question, or a plan. Describe it to your AI agent, and Archify turns it into an interactive HTML you can explore, customize, and share. From travel itineraries and learning maps to complex systems—make it your own. 10 diagram types · One-page answers in 4 styles · Architecture Diagnosis · Story walkthroughs with 1080p video · PR/MR walkthroughs See what the community is creating—and imagine what you could make next. Live demos &nbsp;·&nbsp; Get started &nbsp;·&nbsp; Scenario guide &nbsp;·&nbsp; Community &nbsp;·&nbsp; 简体中文 &nbsp;·&nbsp; 日本語 &nbsp;·&nbsp; 한국어 ❤️ Partners & sponsors: Kimi Work · Supercode · OpenLux See Archify in action https://github.com/user-attachments/assets/6a0d6637-e3af-43af-a733-4b4b53da0542 One sentence. Your repo, mapped. Watch the 60-second tour: map a whole repository, put the findings on your architecture diagram, walk through a real PR, and export it as video. Try the interactive examples ↗ Install, then describe your idea Works with Cursor, Claude Code, Codex CLI, and OpenCode. See installation options below for additional integrations. With an A",
+    "excerpt": "Turn anything you want to understand, plan, or share into an interactive visual. Official channels： archify.si · GitHub Archify is free and open source. Third-party online services and paid plans are operated by their respective providers and do not represent Archify. Service details → Start with an idea, a question, or a plan. Describe it to your AI agent, and Archify turns it into an interactive HTML you can explore, customize, and share. From travel itineraries and learning maps to complex systems—make it your own. 10 diagram types · One-page answers in 4 styles · Architecture Diagnosis · Story walkthroughs with 1080p video · PR/MR walkthroughs See what the community is creating—and imagine what you could make next. Live demos &nbsp;·&nbsp; Get started &nbsp;·&nbsp; Scenario guide &nbsp;·&nbsp; Community &nbsp;·&nbsp; 简体中文 &nbsp;·&nbsp; 日本語 &nbsp;·&nbsp; 한국어 ❤️ Partners & sponsors: Kimi Work · Supercode · OpenLux See Archify in action https://github.com/user-attachments/assets/6a0d6637-e3af-43af-a733-4b4b53da0542 One sentence. Your repo, mapped. Watch the 60-second tour: map a whole repository, put the findings on your architecture diagram, walk through a real PR, and export it as video. Try the interactive examples ↗ · Inspect a demo PR walkthrough ↗ Install, then describe your idea Works with Cursor, Claude Code, Codex CLI, and OpenCode. See installation options below for ",
     "truncated": true,
     "rawFile": "data/readme/archify.md"
   }

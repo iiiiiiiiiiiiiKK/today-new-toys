@@ -1,7 +1,7 @@
 {
   "slug": "files",
   "repoInput": "files-community/Files",
-  "fetchedAt": "2026-12-05T09:07:25.973Z",
+  "fetchedAt": "2026-12-06T08:53:05.534Z",
   "github": {
     "owner": "files-community",
     "name": "Files",
@@ -9,9 +9,9 @@
     "url": "https://github.com/files-community/Files",
     "homepage": "https://files.community",
     "description": "A modern file manager that helps users organize their files and folders.",
-    "stars": 46973,
-    "forks": 3069,
-    "openIssues": 440,
+    "stars": 46985,
+    "forks": 3072,
+    "openIssues": 442,
     "language": "C#",
     "topics": [
       "alternatives",
@@ -43,7 +43,7 @@
     "createdAt": "2019-01-04T18:19:14Z",
     "pushedAt": "2026-12-03T21:13:06Z",
     "archived": false,
-    "fetchedAt": "2026-12-05T09:07:25.973Z",
+    "fetchedAt": "2026-12-06T08:53:05.534Z",
     "source": "api",
     "warnings": []
   },
@@ -51,8 +51,8 @@
   "activity": {
     "weekly": [
       3,
-      8,
-      8,
+      9,
+      7,
       2,
       5,
       14,
@@ -106,7 +106,7 @@
     "commits52w": 709,
     "commits4w": 69,
     "commits1w": 34,
-    "fetchedAt": "2026-12-05T09:07:26.292Z"
+    "fetchedAt": "2026-12-06T08:53:05.913Z"
   },
   "releases": [
     {

@@ -1,7 +1,7 @@
 {
   "slug": "diagram-design",
   "repoInput": "cathrynlavery/diagram-design",
-  "fetchedAt": "2026-12-05T09:07:17.182Z",
+  "fetchedAt": "2026-12-06T08:52:56.390Z",
   "github": {
     "owner": "cathrynlavery",
     "name": "diagram-design",
@@ -9,9 +9,9 @@
     "url": "https://github.com/cathrynlavery/diagram-design",
     "homepage": "https://diagramdesign.dev",
     "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-    "stars": 79327,
-    "forks": 5555,
-    "openIssues": 41,
+    "stars": 79685,
+    "forks": 5596,
+    "openIssues": 46,
     "language": "HTML",
     "topics": [
       "agent-skills",
@@ -29,9 +29,9 @@
       "url": null
     },
     "createdAt": "2026-04-16T18:01:16Z",
-    "pushedAt": "2026-12-01T23:45:54Z",
+    "pushedAt": "2026-12-05T21:19:26Z",
     "archived": false,
-    "fetchedAt": "2026-12-05T09:07:17.182Z",
+    "fetchedAt": "2026-12-06T08:52:56.390Z",
     "source": "api",
     "warnings": []
   },
@@ -78,30 +78,30 @@
       2,
       4,
       24,
-      20,
-      2,
+      22,
+      0,
       36,
-      54,
-      86,
-      18,
-      34,
+      66,
+      74,
+      20,
+      32,
       12,
       44,
       8,
       26,
-      22
+      24
     ],
-    "commits52w": 521,
-    "commits4w": 100,
-    "commits1w": 22,
-    "fetchedAt": "2026-12-05T09:07:17.487Z"
+    "commits52w": 523,
+    "commits4w": 102,
+    "commits1w": 24,
+    "fetchedAt": "2026-12-06T08:52:56.736Z"
   },
   "releases": [],
-  "commitTotal": 521,
+  "commitTotal": 523,
   "readme": {
     "path": "README.md",
     "via": "api",
-    "chars": 35204,
+    "chars": 35279,
     "headings": [
       "Install",
       "Pi: register the checkout as a local package",

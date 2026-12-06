@@ -1,7 +1,7 @@
 {
   "slug": "i-have-adhd",
   "repoInput": "ayghri/i-have-adhd",
-  "fetchedAt": "2026-12-05T09:07:34.835Z",
+  "fetchedAt": "2026-12-06T08:53:14.899Z",
   "github": {
     "owner": "ayghri",
     "name": "i-have-adhd",
@@ -9,9 +9,9 @@
     "url": "https://github.com/ayghri/i-have-adhd",
     "homepage": null,
     "description": "A skill to stop your coding agent from burying the answer. ADHD-friendly output.",
-    "stars": 64458,
-    "forks": 3800,
-    "openIssues": 91,
+    "stars": 64749,
+    "forks": 3809,
+    "openIssues": 49,
     "language": "Python",
     "topics": [
       "adhd",
@@ -27,9 +27,9 @@
       "url": null
     },
     "createdAt": "2026-05-13T20:42:06Z",
-    "pushedAt": "2026-12-04T20:35:22Z",
+    "pushedAt": "2026-12-06T05:07:25Z",
     "archived": false,
-    "fetchedAt": "2026-12-05T09:07:34.835Z",
+    "fetchedAt": "2026-12-06T08:53:14.899Z",
     "source": "api",
     "warnings": []
   },
@@ -68,33 +68,41 @@
       0,
       0,
       0,
-      88,
+      89,
       22,
-      34,
+      33,
       10,
       21,
       2,
       10,
-      26,
-      26,
-      3,
-      3,
+      28,
+      28,
+      2,
+      2,
       10,
+      5,
+      1,
+      0,
       3,
       2,
       0,
-      0,
       2,
-      0,
-      2,
-      10
+      17
     ],
-    "commits52w": 283,
-    "commits4w": 14,
-    "commits1w": 10,
-    "fetchedAt": "2026-12-05T09:07:35.133Z"
+    "commits52w": 296,
+    "commits4w": 21,
+    "commits1w": 17,
+    "fetchedAt": "2026-12-06T08:53:15.233Z"
   },
   "releases": [
+    {
+      "tag": "v0.5.0",
+      "name": "v0.5.0",
+      "url": "https://github.com/ayghri/i-have-adhd/releases/tag/v0.5.0",
+      "publishedAt": "2026-12-06T05:08:41Z",
+      "prerelease": false,
+      "draft": false
+    },
     {
       "tag": "v0.4.1",
       "name": "v0.4.1",
@@ -104,11 +112,11 @@
       "draft": false
     }
   ],
-  "commitTotal": 283,
+  "commitTotal": 331,
   "readme": {
     "path": "README.md",
     "via": "api",
-    "chars": 2086,
+    "chars": 2341,
     "headings": [
       "Install",
       "What it does",
@@ -118,9 +126,10 @@
       "The rules",
       "Tune it",
       "Credits",
+      "Contributing",
       "License"
     ],
-    "excerpt": "ADHD-friendly outputs. No ADHD diagnosis needed! 🇬🇧 · 🇨🇳 · 🇪🇸 · 🇧🇷 · 🇯🇵 · 🇻🇳 · 🇰🇷 · 🇮🇷 · 🇹🇭 · 🇸🇦 · 🇫🇷 Install Copy/paste into your CLI prompt: Or 🔗 check the installation instructions. What it does A skill for your coding assistant that stops it from burying the answer. Action first. Steps numbered. No \"Hope this helps!\" Kacper Rutkiewicz AI Made Simple has made a good breakdown of an earlier version of the skill. What changes Before Great question! Let me think about this. Your auth flow has a few moving pieces: the middleware, the token verification, and the cookie handling. Looking at `src/auth.ts`, the `verifyToken` function (around lines 42-58) seems to be using an older `jsonwebtoken` API. One approach would be to update the package and rewrite that function. After making the change, you'd want to run the auth tests to confirm nothing breaks. By the way, you might also want to look at your dependency versions overall. Hope this helps! Let me know if you want to dig deeper. After Edit `src/auth.ts:42` to update the token validation. 1. Open `src/auth.ts` 2. Replace `verifyToken` (lines 42–58) with the snippet below 3. Run `npm test -- auth.spec.ts` Next: paste the first failing line if any test fails. The rules 10 rules. Full text in SKILL.md. 1. Lead with the next action. 2. Number multi-step tasks. 3. End with one concrete next step. 4. Suppress ta",
+    "excerpt": "ADHD-friendly outputs. No ADHD diagnosis needed! 🇬🇧 · 🇨🇳 · 🇪🇸 · 🇸🇦 · 🇫🇷 · 🇧🇷 · 🇮🇩 · 🇩🇪 · 🇯🇵 · 🇮🇷 · 🇹🇷 · 🇻🇳 · 🇰🇷 · 🇹🇭 · 🇲🇲 Install Copy/paste into your CLI prompt: Or 🔗 check the installation instructions. What it does A skill for your coding assistant that stops it from burying the answer. Action first. Steps numbered. No \"Hope this helps!\" Kacper Rutkiewicz AI Made Simple has made a good breakdown of an earlier version of the skill. What changes Before Great question! Let me think about this. Your auth flow has a few moving pieces: the middleware, the token verification, and the cookie handling. Looking at `src/auth.ts`, the `verifyToken` function (around lines 42-58) seems to be using an older `jsonwebtoken` API. One approach would be to update the package and rewrite that function. After making the change, you'd want to run the auth tests to confirm nothing breaks. By the way, you might also want to look at your dependency versions overall. Hope this helps! Let me know if you want to dig deeper. After Edit `src/auth.ts:42` to update the token validation. 1. Open `src/auth.ts` 2. Replace `verifyToken` (lines 42–58) with the snippet below 3. Run `npm test -- auth.spec.ts` Next: paste the first failing line if any test fails. The rules 10 rules. Full text in SKILL.md. 1. Lead with the next action. 2. Number multi-step tasks. 3. End with one concre",
     "truncated": true,
     "rawFile": "data/readme/i-have-adhd.md"
   }

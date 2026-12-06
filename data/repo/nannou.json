@@ -1,7 +1,7 @@
 {
   "slug": "nannou",
   "repoInput": "nannou-org/nannou",
-  "fetchedAt": "2026-12-05T09:07:44.666Z",
+  "fetchedAt": "2026-12-06T08:53:24.696Z",
   "github": {
     "owner": "nannou-org",
     "name": "nannou",
@@ -9,9 +9,9 @@
     "url": "https://github.com/nannou-org/nannou",
     "homepage": "https://nannou.cc/",
     "description": "A Creative Coding Framework for Rust.",
-    "stars": 6796,
-    "forks": 330,
-    "openIssues": 278,
+    "stars": 6797,
+    "forks": 328,
+    "openIssues": 277,
     "language": "Rust",
     "topics": [
       "creative-coding"
@@ -25,7 +25,7 @@
     "createdAt": "2017-09-01T13:07:25Z",
     "pushedAt": "2026-12-02T01:50:16Z",
     "archived": false,
-    "fetchedAt": "2026-12-05T09:07:44.666Z",
+    "fetchedAt": "2026-12-06T08:53:24.696Z",
     "source": "api",
     "warnings": [
       "仓库未声明可识别的开源许可证"
@@ -46,8 +46,8 @@
       0,
       0,
       1,
-      0,
-      32,
+      3,
+      29,
       0,
       0,
       0,
@@ -60,9 +60,9 @@
       0,
       0,
       23,
-      51,
-      4,
-      35,
+      55,
+      16,
+      19,
       0,
       0,
       5,
@@ -90,7 +90,7 @@
     "commits52w": 167,
     "commits4w": 5,
     "commits1w": 2,
-    "fetchedAt": "2026-12-05T09:07:45.038Z"
+    "fetchedAt": "2026-12-06T08:53:25.131Z"
   },
   "releases": [
     {

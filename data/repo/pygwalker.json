@@ -1,7 +1,7 @@
 {
   "slug": "pygwalker",
   "repoInput": "Kanaries/pygwalker",
-  "fetchedAt": "2026-12-05T09:07:57.443Z",
+  "fetchedAt": "2026-12-06T08:53:37.453Z",
   "github": {
     "owner": "Kanaries",
     "name": "pygwalker",
@@ -9,7 +9,7 @@
     "url": "https://github.com/Kanaries/pygwalker",
     "homepage": "https://kanaries.net/pygwalker",
     "description": "PyGWalker: Turn your dataframe into an interactive UI for visual analysis",
-    "stars": 16012,
+    "stars": 16013,
     "forks": 897,
     "openIssues": 75,
     "language": "Python",
@@ -32,7 +32,7 @@
     "createdAt": "2023-02-16T05:17:24Z",
     "pushedAt": "2026-12-01T20:21:32Z",
     "archived": false,
-    "fetchedAt": "2026-12-05T09:07:57.443Z",
+    "fetchedAt": "2026-12-06T08:53:37.453Z",
     "source": "api",
     "warnings": []
   },
@@ -66,10 +66,9 @@
       0,
       0,
       4,
-      109,
-      17,
-      3,
-      0,
+      119,
+      9,
+      1,
       0,
       0,
       2,
@@ -86,16 +85,17 @@
       0,
       0,
       0,
+      0,
       2,
       0,
       0,
-      2,
-      4
+      5,
+      1
     ],
     "commits52w": 156,
     "commits4w": 6,
-    "commits1w": 4,
-    "fetchedAt": "2026-12-05T09:07:57.763Z"
+    "commits1w": 1,
+    "fetchedAt": "2026-12-06T08:53:37.863Z"
   },
   "releases": [
     {
