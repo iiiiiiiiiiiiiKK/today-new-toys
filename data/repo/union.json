@@ -1,7 +1,7 @@
 {
   "slug": "union",
   "repoInput": "unionlabs/union",
-  "fetchedAt": "2026-12-06T08:53:49.309Z",
+  "fetchedAt": "2026-12-07T09:52:35.769Z",
   "github": {
     "owner": "unionlabs",
     "name": "union",
@@ -9,9 +9,9 @@
     "url": "https://github.com/unionlabs/union",
     "homepage": "https://union.build",
     "description": "The trust-minimized, zero-knowledge bridging protocol, designed for censorship resistance, extremely high security, and usage in decentralized finance.",
-    "stars": 73687,
-    "forks": 3896,
-    "openIssues": 199,
+    "stars": 73690,
+    "forks": 3897,
+    "openIssues": 200,
     "language": "Rust",
     "topics": [
       "astro",
@@ -42,22 +42,22 @@
     "createdAt": "2023-05-16T22:33:39Z",
     "pushedAt": "2026-07-25T18:20:02Z",
     "archived": false,
-    "fetchedAt": "2026-12-06T08:53:49.309Z",
+    "fetchedAt": "2026-12-07T09:52:35.769Z",
     "source": "api",
     "warnings": []
   },
   "defaultBranch": "main",
   "activity": {
     "weekly": [
-      43,
+      42,
       29,
       52,
-      10,
-      22,
-      42,
+      14,
+      24,
+      36,
       43,
-      26,
       27,
+      26,
       8,
       3,
       0,
@@ -68,15 +68,15 @@
       0,
       0,
       2,
-      1,
-      14,
+      4,
+      11,
       8,
       13,
       13,
       2,
       4,
-      7,
-      4,
+      8,
+      3,
       4,
       2,
       0,
@@ -102,10 +102,10 @@
       0,
       0
     ],
-    "commits52w": 388,
+    "commits52w": 387,
     "commits4w": 0,
     "commits1w": 0,
-    "fetchedAt": "2026-12-06T08:53:49.620Z"
+    "fetchedAt": "2026-12-07T09:52:36.165Z"
   },
   "releases": [
     {

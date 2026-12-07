@@ -1,7 +1,7 @@
 {
   "slug": "openzeppelin-contracts",
   "repoInput": "OpenZeppelin/openzeppelin-contracts",
-  "fetchedAt": "2026-12-06T08:53:31.388Z",
+  "fetchedAt": "2026-12-07T09:52:12.945Z",
   "github": {
     "owner": "OpenZeppelin",
     "name": "openzeppelin-contracts",
@@ -9,9 +9,9 @@
     "url": "https://github.com/OpenZeppelin/openzeppelin-contracts",
     "homepage": "https://openzeppelin.com/contracts",
     "description": "OpenZeppelin Contracts is a library for secure smart contract development.",
-    "stars": 27377,
+    "stars": 27378,
     "forks": 12427,
-    "openIssues": 349,
+    "openIssues": 352,
     "language": "Solidity",
     "topics": [
       "ethereum",
@@ -28,7 +28,7 @@
     "createdAt": "2016-08-01T20:54:54Z",
     "pushedAt": "2026-12-04T20:27:15Z",
     "archived": false,
-    "fetchedAt": "2026-12-06T08:53:31.388Z",
+    "fetchedAt": "2026-12-07T09:52:12.945Z",
     "source": "api",
     "warnings": []
   },
@@ -63,12 +63,12 @@
       1,
       3,
       2,
-      5,
       6,
+      5,
       4,
       8,
-      12,
-      15,
+      13,
+      14,
       1,
       9,
       12,
@@ -91,7 +91,7 @@
     "commits52w": 273,
     "commits4w": 24,
     "commits1w": 7,
-    "fetchedAt": "2026-12-06T08:53:31.741Z"
+    "fetchedAt": "2026-12-07T09:52:13.447Z"
   },
   "releases": [
     {

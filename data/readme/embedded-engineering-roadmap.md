@@ -413,6 +413,7 @@ Turning a schematic into a board. Layout, grounding and decoupling decide signal
 - [🎞️💎 9 Simple Tricks to Improve EMC / EMI on Your Boards - Practical examples (with Min Zhang)](https://www.youtube.com/watch?v=Lf51sx6sC0I)
 - [🎞️💎 Many EMC Tips to Help You Design Better PCB Boards (with Keith Armstrong)](https://www.youtube.com/watch?v=gHF5JyJF-N4)
 - [🔗 LearnEMC - EMC Resources](https://learnemc.com/emc-resources)
+- [🔗 Tovior 4-to-16 Layer High-Speed PCB Stackup Selection Guide](https://tovior.com/resources/4-to-16-layer-high-speed-stackup-selection-guide/)
 - [🔗 A Better Way to Build PCBs - Flux AI](https://www.flux.ai/p/)
 - [🔗 EasyEDA](https://easyeda.com/)
 - [🔗 KiCad - Free and open-source schematic capture and PCB design software](https://www.kicad.org/)
@@ -743,5 +744,4 @@ A small program that starts first, checks the application image and can update t
 
 - [📝 Basics to Developing Bootloader for Arduino](https://www.electronicwings.com/arduino/basics-to-developing-bootloader-for-arduino)
 - [📝 From Zero to main(): How to Write a Bootloader from Scratch](https://interrupt.memfault.com/blog/how-to-write-a-bootloader-from-scratch)
-- [🎞️ How to Create a Super Simple Bootloader](https://www.youtube.com/watch?v=OkUQ3iMmiYQ&list=PLnMKNibPkDnEb1sphpdFJ3bR9dNy7S6mO)
-- [🎞️ Blinky To Bootloader: Bare Metal Programming Series (YouTube Playlist)](https://www.youtube.com/play
+- [🎞️ How to Create a Super Simple Bootloader](https://www.youtube.com/watch?v=OkUQ3iMmiYQ&l

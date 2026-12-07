@@ -1,7 +1,7 @@
 {
   "slug": "dsh-our-free-model",
   "repoInput": "Ebony-Vinyl/dsh-our-free-model",
-  "fetchedAt": "2026-12-06T08:52:58.440Z",
+  "fetchedAt": "2026-12-07T09:51:33.156Z",
   "github": {
     "owner": "Ebony-Vinyl",
     "name": "dsh-our-free-model",
@@ -9,9 +9,9 @@
     "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
     "homepage": null,
     "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-    "stars": 95008,
-    "forks": 2707,
-    "openIssues": 126,
+    "stars": 95489,
+    "forks": 2728,
+    "openIssues": 125,
     "language": "JavaScript",
     "topics": [
       "ai-agents",
@@ -32,9 +32,9 @@
       "url": null
     },
     "createdAt": "2026-09-24T16:17:19Z",
-    "pushedAt": "2026-12-06T06:33:46Z",
+    "pushedAt": "2026-12-07T09:09:18Z",
     "archived": false,
-    "fetchedAt": "2026-12-06T08:52:58.440Z",
+    "fetchedAt": "2026-12-07T09:51:33.156Z",
     "source": "api",
     "warnings": [
       "仓库未声明可识别的开源许可证"
@@ -84,24 +84,40 @@
       0,
       0,
       0,
-      26,
-      83,
-      286,
-      109,
-      130,
-      150,
-      61,
-      29,
-      57,
-      82,
-      156
+      34,
+      129,
+      248,
+      100,
+      140,
+      136,
+      64,
+      25,
+      71,
+      98,
+      189
     ],
-    "commits52w": 1169,
-    "commits4w": 324,
-    "commits1w": 156,
-    "fetchedAt": "2026-12-06T08:52:58.726Z"
+    "commits52w": 1234,
+    "commits4w": 383,
+    "commits1w": 189,
+    "fetchedAt": "2026-12-07T09:51:33.600Z"
   },
   "releases": [
+    {
+      "tag": "v3.0.1-macos-unofficial",
+      "name": "3.0.1 macOS (arm64) — 非官方社区构建 / unofficial community build",
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/tag/v3.0.1-macos-unofficial",
+      "publishedAt": "2026-12-07T09:09:19Z",
+      "prerelease": false,
+      "draft": false
+    },
+    {
+      "tag": "v3.0.1",
+      "name": "3.0.1 — 修复桌面端扩展市场原生包安装 & 灵动岛导航",
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/tag/v3.0.1",
+      "publishedAt": "2026-12-07T09:01:06Z",
+      "prerelease": false,
+      "draft": false
+    },
     {
       "tag": "v3.0.0-macos-unofficial",
       "name": "3.0.0 macOS (arm64) — 非官方社区构建 / unofficial community build",
@@ -125,29 +141,13 @@
       "publishedAt": "2026-12-03T15:50:24Z",
       "prerelease": false,
       "draft": false
-    },
-    {
-      "tag": "macos-v2.9.3-unofficial",
-      "name": "v2.9.3 macOS（Apple Silicon）社区构建",
-      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/tag/macos-v2.9.3-unofficial",
-      "publishedAt": "2026-12-03T16:00:50Z",
-      "prerelease": false,
-      "draft": false
-    },
-    {
-      "tag": "v2.9.2-macos-unofficial",
-      "name": "2.9.2 macOS (arm64) — 非官方社区构建 / unofficial community build",
-      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/tag/v2.9.2-macos-unofficial",
-      "publishedAt": "2026-11-29T00:57:15Z",
-      "prerelease": false,
-      "draft": false
     }
   ],
-  "commitTotal": 1174,
+  "commitTotal": 1248,
   "readme": {
     "path": "README.md",
     "via": "api",
-    "chars": 7456,
+    "chars": 7473,
     "headings": [
       "dsh-our-free-model",
       "🙏 赞助商",

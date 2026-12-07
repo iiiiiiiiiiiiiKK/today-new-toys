@@ -1,7 +1,7 @@
 {
   "slug": "markitdown",
   "repoInput": "microsoft/markitdown",
-  "fetchedAt": "2026-12-06T08:53:21.421Z",
+  "fetchedAt": "2026-12-07T09:52:00.316Z",
   "github": {
     "owner": "microsoft",
     "name": "markitdown",
@@ -9,9 +9,9 @@
     "url": "https://github.com/microsoft/markitdown",
     "homepage": null,
     "description": "Python tool for converting files and office documents to Markdown.",
-    "stars": 199983,
-    "forks": 15249,
-    "openIssues": 874,
+    "stars": 200175,
+    "forks": 15272,
+    "openIssues": 893,
     "language": "Python",
     "topics": [
       "autogen",
@@ -30,7 +30,7 @@
     "createdAt": "2024-11-13T19:56:40Z",
     "pushedAt": "2026-12-03T04:59:30Z",
     "archived": false,
-    "fetchedAt": "2026-12-06T08:53:21.421Z",
+    "fetchedAt": "2026-12-07T09:52:00.316Z",
     "source": "api",
     "warnings": []
   },
@@ -79,8 +79,8 @@
       33,
       2,
       2,
-      12,
-      2,
+      14,
+      0,
       0,
       6,
       0,
@@ -93,7 +93,7 @@
     "commits52w": 139,
     "commits4w": 6,
     "commits1w": 6,
-    "fetchedAt": "2026-12-06T08:53:21.768Z"
+    "fetchedAt": "2026-12-07T09:52:00.760Z"
   },
   "releases": [
     {

@@ -1,7 +1,7 @@
 {
   "slug": "it-tools",
   "repoInput": "CorentinTh/it-tools",
-  "fetchedAt": "2026-12-06T08:53:16.173Z",
+  "fetchedAt": "2026-12-07T09:51:54.188Z",
   "github": {
     "owner": "CorentinTh",
     "name": "it-tools",
@@ -9,8 +9,8 @@
     "url": "https://github.com/CorentinTh/it-tools",
     "homepage": "https://it-tools.tech",
     "description": "Collection of handy online tools for developers, with great UX. ",
-    "stars": 41436,
-    "forks": 5619,
+    "stars": 41446,
+    "forks": 5621,
     "openIssues": 873,
     "language": "Vue",
     "topics": [
@@ -32,9 +32,9 @@
       "url": null
     },
     "createdAt": "2020-04-05T11:50:24Z",
-    "pushedAt": "2026-12-06T01:45:10Z",
+    "pushedAt": "2026-12-06T18:26:06Z",
     "archived": false,
-    "fetchedAt": "2026-12-06T08:53:16.173Z",
+    "fetchedAt": "2026-12-07T09:51:54.188Z",
     "source": "api",
     "warnings": []
   },
@@ -97,7 +97,7 @@
     "commits52w": 1,
     "commits4w": 0,
     "commits1w": 0,
-    "fetchedAt": "2026-12-06T08:53:16.468Z"
+    "fetchedAt": "2026-12-07T09:51:54.693Z"
   },
   "releases": [
     {
