@@ -1,7 +1,7 @@
 {
   "slug": "lemo-opuscar",
   "repoInput": "lemomo-ai/lemo-opuscar",
-  "fetchedAt": "2026-12-07T09:51:57.205Z",
+  "fetchedAt": "2026-12-08T11:53:43.456Z",
   "github": {
     "owner": "lemomo-ai",
     "name": "lemo-opuscar",
@@ -9,8 +9,8 @@
     "url": "https://github.com/lemomo-ai/lemo-opuscar",
     "homepage": "https://lemomo-ai.github.io/lemo-opuscar/",
     "description": "A toolbox of film styles made in code for Claude Code: 99 ready to use, and your own. Each style is a style prompt plus a demo film made entirely in code by Claude Opus 5.5, with no video model. By Lemomo. · 一套用代码做片的风格工具箱：99 种现成风格，也能做出你自己的",
-    "stars": 26539,
-    "forks": 3519,
+    "stars": 26936,
+    "forks": 3578,
     "openIssues": 3,
     "language": "JavaScript",
     "topics": [
@@ -44,7 +44,7 @@
     "createdAt": "2026-09-26T10:10:41Z",
     "pushedAt": "2026-11-26T09:48:06Z",
     "archived": false,
-    "fetchedAt": "2026-12-07T09:51:57.205Z",
+    "fetchedAt": "2026-12-08T11:53:43.456Z",
     "source": "api",
     "warnings": [
       "仓库未声明可识别的开源许可证"
@@ -94,22 +94,22 @@
       0,
       0,
       0,
-      12,
+      13,
       8,
-      4,
-      21,
-      9,
+      5,
+      20,
+      8,
       35,
       46,
       6,
-      6,
-      4,
+      7,
+      3,
       0
     ],
     "commits52w": 151,
     "commits4w": 16,
     "commits1w": 0,
-    "fetchedAt": "2026-12-07T09:51:57.650Z"
+    "fetchedAt": "2026-12-08T11:53:43.928Z"
   },
   "releases": [
     {
