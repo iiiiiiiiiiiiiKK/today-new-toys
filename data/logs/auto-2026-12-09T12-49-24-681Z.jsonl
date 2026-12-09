@@ -1,0 +1,33 @@
+{"at":"2026-12-09T12:49:24.682Z","event":"run_start","name":"auto","startedAt":"2026-12-09T12:49:24.682Z","cwd":"/home/runner/work/today-new-toys/today-new-toys","node":"v20.20.2"}
+{"at":"2026-12-09T12:49:24.691Z","event":"existing","detail":"catalogue has 97 projects","level":"info"}
+{"at":"2026-12-09T12:49:25.289Z","level":"debug","event":"http_ok","url":"https://api.github.com/search/repositories?q=topic%3Allm%20stars%3A%3E3000%20pushed%3A%3E2026-08-11%20archived%3Afalse%20fork%3Afalse&sort=stars&order=desc&per_page=8&page=1","status":200,"remaining":29,"ms":598}
+{"at":"2026-12-09T12:49:25.289Z","event":"search","detail":"ai-tools: 8 hits (quota 29)","level":"info"}
+{"at":"2026-12-09T12:49:26.907Z","level":"debug","event":"http_ok","url":"https://api.github.com/search/repositories?q=topic%3Adeveloper-tools%20stars%3A%3E2000%20pushed%3A%3E2026-08-11%20archived%3Afalse%20fork%3Afalse&sort=stars&order=desc&per_page=8&page=1","status":200,"remaining":28,"ms":417}
+{"at":"2026-12-09T12:49:26.907Z","event":"search","detail":"dev-tools: 8 hits (quota 28)","level":"info"}
+{"at":"2026-12-09T12:49:28.683Z","level":"debug","event":"http_ok","url":"https://api.github.com/search/repositories?q=topic%3Aproductivity%20stars%3A%3E1500%20pushed%3A%3E2026-08-11%20archived%3Afalse%20fork%3Afalse&sort=stars&order=desc&per_page=8&page=1","status":200,"remaining":27,"ms":574}
+{"at":"2026-12-09T12:49:28.683Z","event":"search","detail":"productivity: 8 hits (quota 27)","level":"info"}
+{"at":"2026-12-09T12:49:30.391Z","level":"debug","event":"http_ok","url":"https://api.github.com/search/repositories?q=topic%3Adata-visualization%20stars%3A%3E800%20pushed%3A%3E2026-08-11%20archived%3Afalse%20fork%3Afalse&sort=stars&order=desc&per_page=8&page=1","status":200,"remaining":26,"ms":507}
+{"at":"2026-12-09T12:49:30.391Z","event":"search","detail":"data-viz: 8 hits (quota 26)","level":"info"}
+{"at":"2026-12-09T12:49:32.072Z","level":"debug","event":"http_ok","url":"https://api.github.com/search/repositories?q=topic%3Acreative-coding%20stars%3A%3E800%20pushed%3A%3E2026-08-11%20archived%3Afalse%20fork%3Afalse&sort=stars&order=desc&per_page=8&page=1","status":200,"remaining":25,"ms":480}
+{"at":"2026-12-09T12:49:32.073Z","event":"search","detail":"creative: 8 hits (quota 25)","level":"info"}
+{"at":"2026-12-09T12:49:33.797Z","level":"debug","event":"http_ok","url":"https://api.github.com/search/repositories?q=topic%3Atutorial%20stars%3A%3E3000%20pushed%3A%3E2026-08-11%20archived%3Afalse%20fork%3Afalse&sort=stars&order=desc&per_page=8&page=1","status":200,"remaining":24,"ms":524}
+{"at":"2026-12-09T12:49:33.797Z","event":"search","detail":"learning: 8 hits (quota 24)","level":"info"}
+{"at":"2026-12-09T12:49:35.544Z","level":"debug","event":"http_ok","url":"https://api.github.com/search/repositories?q=topic%3Afirmware%20stars%3A%3E1000%20pushed%3A%3E2026-08-11%20archived%3Afalse%20fork%3Afalse&sort=stars&order=desc&per_page=8&page=1","status":200,"remaining":23,"ms":546}
+{"at":"2026-12-09T12:49:35.544Z","event":"search","detail":"hardware: 8 hits (quota 23)","level":"info"}
+{"at":"2026-12-09T12:49:37.215Z","level":"debug","event":"http_ok","url":"https://api.github.com/search/repositories?q=topic%3Awebapp%20stars%3A%3E1500%20pushed%3A%3E2026-08-11%20archived%3Afalse%20fork%3Afalse&sort=stars&order=desc&per_page=8&page=1","status":200,"remaining":22,"ms":470}
+{"at":"2026-12-09T12:49:37.215Z","event":"search","detail":"internet-toys: 8 hits (quota 22)","level":"info"}
+{"at":"2026-12-09T12:49:38.947Z","level":"debug","event":"http_ok","url":"https://api.github.com/search/repositories?q=topic%3Aself-hosted%20stars%3A%3E2000%20pushed%3A%3E2026-08-11%20archived%3Afalse%20fork%3Afalse&sort=stars&order=desc&per_page=8&page=1","status":200,"remaining":21,"ms":531}
+{"at":"2026-12-09T12:49:38.947Z","event":"search","detail":"self-hosted: 8 hits (quota 21)","level":"info"}
+{"at":"2026-12-09T12:49:40.690Z","level":"debug","event":"http_ok","url":"https://api.github.com/search/repositories?q=topic%3Aethereum%20stars%3A%3E1000%20pushed%3A%3E2026-08-11%20archived%3Afalse%20fork%3Afalse&sort=stars&order=desc&per_page=8&page=1","status":200,"remaining":20,"ms":542}
+{"at":"2026-12-09T12:49:40.691Z","event":"search","detail":"web3: 8 hits (quota 20)","level":"info"}
+{"at":"2026-12-09T12:49:41.893Z","event":"picked","detail":"nateherkai/scroll-craft (creative, ★5982)","level":"info"}
+{"at":"2026-12-09T12:49:42.154Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/nateherkai/scroll-craft","status":200,"remaining":4512,"ms":261}
+{"at":"2026-12-09T12:49:42.340Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/nateherkai/scroll-craft/readme","status":200,"remaining":4511,"ms":186}
+{"at":"2026-12-09T12:49:42.500Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/nateherkai/scroll-craft/stats/participation","status":200,"remaining":4510,"ms":160}
+{"at":"2026-12-09T12:49:42.578Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/nateherkai/scroll-craft/releases?per_page=5","status":200,"remaining":4509,"ms":237}
+{"at":"2026-12-09T12:49:42.703Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/nateherkai/scroll-craft/commits?per_page=1","status":200,"remaining":4508,"ms":361}
+{"at":"2026-12-09T12:49:42.704Z","event":"saved","detail":"scroll-craft ★5982 MIT README=9953 字","level":"info"}
+{"at":"2026-12-09T12:49:56.639Z","event":"shot","detail":"scroll-craft -> /shots/scroll-craft.jpg","level":"info"}
+{"at":"2026-12-09T12:49:56.651Z","event":"published","detail":"scroll-craft (creative) ★5982","level":"info"}
+{"at":"2026-12-09T12:49:56.706Z","event":"rebuilt","detail":"[data:build] 98 个项目 → public/data/projects.json","level":"info"}
+{"at":"2026-12-09T12:49:56.706Z","event":"run_end","level":"info","detail":"{\"ranAt\":\"2026-12-09T12:49:24.683Z\",\"auth\":\"token\",\"searched\":10,\"picked\":[{\"repo\":\"nateherkai/scroll-craft\",\"category\":\"creative\"}],\"added\":[{\"slug\":\"scroll-craft\",\"repo\":\"nateherkai/scroll-craft\",\"category\":\"creative\",\"stars\":5982,\"shot\":true}]}"}

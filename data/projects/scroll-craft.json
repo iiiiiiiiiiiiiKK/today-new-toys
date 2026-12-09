@@ -1,0 +1,76 @@
+{
+  "slug": "scroll-craft",
+  "name": "scroll-craft",
+  "tagline": "创意与设计 · An agent skill for building premium, immersiv…",
+  "summary": "（自动整理，未经人工校对）scroll-craft 是一个用 JavaScript 写的开源项目。仓库自述「An agent skill for building premium, immersive, scroll-driven websites. Works with Codex, Claude Code, and other coding agents. Also available as a Claude Code plugin」。已抓取 README 约 9,953 字；其中有「scroll-craft」「See the worked examples in motion」「Nate Herk · a creator portfolio」「PERKFORM · a protein coffee」「What it actually does」等章节可对应到具体能力。自动整理只复述 README 能核实的内容，没有推测功能，也没有补充未取得的数据。",
+  "category": "creative",
+  "tags": [
+    "创意与设计",
+    "MIT",
+    "accessibility",
+    "agent-skills",
+    "ai-web-design"
+  ],
+  "aliases": [
+    "nateherkai/scroll-craft"
+  ],
+  "audience": "开发者",
+  "audienceFor": [
+    "想找一个能跑起来的新工具的人（自动收录，未细分人群）",
+    "愿意自己读 README 确认细节的开发者"
+  ],
+  "features": [
+    {
+      "title": "See the worked examples ",
+      "detail": "（自动整理）README 中有「See the worked examples in motion」章节，此处只标注来源，未展开复述。"
+    },
+    {
+      "title": "Nate Herk · a creator po",
+      "detail": "（自动整理）README 中有「Nate Herk · a creator portfolio」章节，此处只标注来源，未展开复述。"
+    },
+    {
+      "title": "PERKFORM · a protein cof",
+      "detail": "（自动整理）README 中有「PERKFORM · a protein coffee」章节，此处只标注来源，未展开复述。"
+    },
+    {
+      "title": "What it actually does",
+      "detail": "（自动整理）README 中有「What it actually does」章节，此处只标注来源，未展开复述。"
+    }
+  ],
+  "contentBasis": "自动整理：依据 GitHub API 元信息与 README（README.md，约 9953 字，抓取于 2026-12-09）汇总；未经人工校对，页面上已标注「自动收录」。",
+  "setup": {
+    "effort": "低门槛",
+    "effortNote": "门槛未评估：请以 README 的安装说明为准",
+    "requires": [],
+    "steps": [
+      {
+        "title": "阅读安装章节",
+        "detail": "（自动整理）README 未提供可识别的安装命令。"
+      }
+    ],
+    "cost": "开源免费（以仓库许可证为准）"
+  },
+  "officialUrl": "https://github.com/nateherkai/scroll-craft",
+  "demoUrl": null,
+  "linkStatus": "unchecked",
+  "linkCheckedAt": null,
+  "featured": false,
+  "screenshots": [
+    {
+      "src": "/shots/scroll-craft.jpg",
+      "alt": "scroll-craft 的官方站点截图",
+      "origin": "live",
+      "capturedAt": "2026-12-09T12:49:24.683Z",
+      "credit": "页面截图：https://github.com/nateherkai/scroll-craft",
+      "synthetic": false
+    }
+  ],
+  "addedAt": "2026-12-09",
+  "review": {
+    "status": "published",
+    "mode": "auto",
+    "reviewedBy": "autopipeline",
+    "reviewedAt": "2026-12-09",
+    "todo": "自动收录：中文文案由 README 规则生成，建议人工润色"
+  }
+}

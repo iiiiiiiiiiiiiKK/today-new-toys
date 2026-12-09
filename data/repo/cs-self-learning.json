@@ -1,7 +1,7 @@
 {
   "slug": "cs-self-learning",
   "repoInput": "PKUFlyingPig/cs-self-learning",
-  "fetchedAt": "2026-12-08T11:53:14.360Z",
+  "fetchedAt": "2026-12-09T12:48:10.888Z",
   "github": {
     "owner": "PKUFlyingPig",
     "name": "cs-self-learning",
@@ -9,9 +9,9 @@
     "url": "https://github.com/PKUFlyingPig/cs-self-learning",
     "homepage": "https://csdiy.wiki",
     "description": "计算机自学指南",
-    "stars": 77011,
-    "forks": 8044,
-    "openIssues": 170,
+    "stars": 77025,
+    "forks": 8045,
+    "openIssues": 169,
     "language": "HTML",
     "topics": [],
     "license": {
@@ -20,9 +20,9 @@
       "url": null
     },
     "createdAt": "2021-10-20T13:43:42Z",
-    "pushedAt": "2026-09-17T02:11:53Z",
+    "pushedAt": "2026-12-09T02:32:32Z",
     "archived": false,
-    "fetchedAt": "2026-12-08T11:53:14.360Z",
+    "fetchedAt": "2026-12-09T12:48:10.888Z",
     "source": "api",
     "warnings": []
   },
@@ -39,8 +39,7 @@
       2,
       0,
       0,
-      4,
-      1,
+      5,
       0,
       0,
       0,
@@ -64,12 +63,13 @@
       3,
       0,
       0,
-      1,
-      0,
       0,
       1,
       0,
-      2,
+      0,
+      1,
+      1,
+      1,
       0,
       0,
       0,
@@ -85,7 +85,7 @@
     "commits52w": 17,
     "commits4w": 0,
     "commits1w": 0,
-    "fetchedAt": "2026-12-08T11:53:14.866Z"
+    "fetchedAt": "2026-12-09T12:48:11.303Z"
   },
   "releases": [
     {
@@ -129,7 +129,7 @@
       "draft": false
     }
   ],
-  "commitTotal": 576,
+  "commitTotal": 577,
   "readme": {
     "path": "README.md",
     "via": "api",

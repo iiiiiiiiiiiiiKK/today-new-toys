@@ -818,5 +818,13 @@
     "title": "ShareX",
     "capturedAt": "2026-11-25T09:54:14.942Z",
     "auto": true
+  },
+  "scroll-craft": {
+    "src": "/shots/scroll-craft.jpg",
+    "captureUrl": "https://github.com/nateherkai/scroll-craft",
+    "origin": "live",
+    "title": "scroll-craft",
+    "capturedAt": "2026-12-09T12:49:56.639Z",
+    "auto": true
   }
 }

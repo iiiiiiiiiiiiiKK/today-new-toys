@@ -1,6 +1,20 @@
 {
-  "ranAt": "2026-12-08T11:54:27.308Z",
-  "picked": [],
-  "added": [],
-  "skipped": "no fresh candidates passed the filters"
+  "ranAt": "2026-12-09T12:49:24.683Z",
+  "auth": "token",
+  "searched": 10,
+  "picked": [
+    {
+      "repo": "nateherkai/scroll-craft",
+      "category": "creative"
+    }
+  ],
+  "added": [
+    {
+      "slug": "scroll-craft",
+      "repo": "nateherkai/scroll-craft",
+      "category": "creative",
+      "stars": 5982,
+      "shot": true
+    }
+  ]
 }

@@ -1,7 +1,7 @@
 {
   "slug": "dsh-our-free-model",
   "repoInput": "Ebony-Vinyl/dsh-our-free-model",
-  "fetchedAt": "2026-12-08T11:53:19.195Z",
+  "fetchedAt": "2026-12-09T12:48:15.994Z",
   "github": {
     "owner": "Ebony-Vinyl",
     "name": "dsh-our-free-model",
@@ -9,9 +9,9 @@
     "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
     "homepage": null,
     "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-    "stars": 95929,
-    "forks": 2746,
-    "openIssues": 120,
+    "stars": 96332,
+    "forks": 2763,
+    "openIssues": 176,
     "language": "JavaScript",
     "topics": [
       "ai-agents",
@@ -32,9 +32,9 @@
       "url": null
     },
     "createdAt": "2026-09-24T16:17:19Z",
-    "pushedAt": "2026-12-08T08:36:24Z",
+    "pushedAt": "2026-12-09T12:47:28Z",
     "archived": false,
-    "fetchedAt": "2026-12-08T11:53:19.195Z",
+    "fetchedAt": "2026-12-09T12:48:15.994Z",
     "source": "api",
     "warnings": [
       "仓库未声明可识别的开源许可证"
@@ -85,21 +85,21 @@
       0,
       0,
       34,
-      171,
-      211,
-      121,
-      156,
-      99,
-      65,
-      29,
+      202,
+      185,
+      143,
+      150,
+      79,
       70,
-      136,
-      165
+      32,
+      80,
+      124,
+      210
     ],
-    "commits52w": 1257,
-    "commits4w": 400,
-    "commits1w": 165,
-    "fetchedAt": "2026-12-08T11:53:19.553Z"
+    "commits52w": 1309,
+    "commits4w": 446,
+    "commits1w": 210,
+    "fetchedAt": "2026-12-09T12:48:16.388Z"
   },
   "releases": [
     {
@@ -143,11 +143,11 @@
       "draft": false
     }
   ],
-  "commitTotal": 1297,
+  "commitTotal": 1332,
   "readme": {
     "path": "README.md",
     "via": "api",
-    "chars": 7500,
+    "chars": 7530,
     "headings": [
       "dsh-our-free-model",
       "🙏 赞助商",
@@ -175,7 +175,7 @@
       "贡献者",
       "Star 趋势"
     ],
-    "excerpt": "dsh-our-free-model 简体中文 English Trendshift JavaScript 周榜第 1 · 2026-10-05 至 2026-10-11 · 更新中，截至 2026-10-11 QQ 群：1070120658（OFM技术交流[20]） 扫码加入群聊，交流插件使用心得、反馈问题与分享玩法。 在 dsh 里装上插件即可使用免费车道，无需登录、注册或填写 API Key。 Install the plugin in dsh to use the free lane without signing in, creating an account, or entering an API key. 模型清单跟随上游刷新，可用性由 你自己这台机器的网络出口 实测得出， 思考强度下发的是真实预算而不是提示词，另附一个 OpenAI 兼容的本地转发端口。 纯插件挂载：不改内核、无构建步骤、零依赖。 --- 🙏 赞助商 北辰 API 感谢 北辰 API 赞助本项目！北辰 API 是 OFM 官方合作中转站，面向开发者与团队提供稳定、开放、高性价比的多模型 API 聚合服务，支持 Claude、ChatGPT、Grok、Gemini、智谱 GLM、Kimi、DeepSeek 等主流模型，适合在 Codex、Gemini CLI、Claude Code 及其他开发工具中统一配置使用。 🎁 通过专属邀请链接注册，邀请好友可享 10% 返现，同时支持 OFM 免费服务的持续运维。 --- 目录 开始使用 功能 开发与社区 :--- :--- :--- 赞助商 下载 这是什么 核心能力 快速开始 模型从哪里来 界面 功能详解 已知边界 网络与隐私 开发与贡献 贡献者 文档索引 许可证 致谢 Star 趋势 下载 ⬇️ Windows 桌面版 + 插件安装包 插件版与桌面版的最新发行版，含校验和文件 产物 说明 下载 :--- :--- :--- Windows 桌面版 `Our.Free.Model x64-setup.exe`，自带运行时，装完即用 下载 插件安装包 `dsh-our-free-model- .tgz`，装进已有的 dsh 下载 macOS 社区构建 `Our.Free.Model aarch64.dmg`，Apple Silicon，未签名 查看 版本号由 shields.io 实时读取最新 Release， 发版后本节无需修改 。macOS 包单独发在 `-macos-unofficial` Release 里，首次启动需放行 Gatekeeper，见安装说明。 这是什么 dsh-our-free-model 是 DeepSeek Harness（dsh）的一个模型 provider 插件。装上之后，输入框的模型选择器里会多出几组模型，其中免费车道不需要账号、Key 或后台配额。 插件以纯挂载方式运行：不改内核，没有构建步骤，零运行时依赖。模型清单在每次刷新时向上游重新拉取，可用性由本机网络出口实测，插件内不保存静态快照。 除免费车道之外，同一个选择器里还能出现你自己账号的模型、你自己 Key 的模型，以及把它们串起来的降级链。全部十三个设置页、本地网关、用量看板都在插件内，不需要另装服务。 核心能力 你想做的事 OFM",
+    "excerpt": "dsh-our-free-model 简体中文 English Trendshift JavaScript 周榜第 1 · 2026-10-05 至 2026-10-11 · 更新中，截至 2026-10-11 QQ 群：1073656316（OFM技术交流[3群]） 扫码加入群聊，交流插件使用心得、反馈问题与分享玩法。 在 dsh 里装上插件即可使用免费车道，无需登录、注册或填写 API Key。 Install the plugin in dsh to use the free lane without signing in, creating an account, or entering an API key. 模型清单跟随上游刷新，可用性由 你自己这台机器的网络出口 实测得出， 思考强度下发的是真实预算而不是提示词，另附一个 OpenAI 兼容的本地转发端口。 纯插件挂载：不改内核、无构建步骤、零依赖。 --- 🙏 赞助商 北辰 API 感谢 北辰 API 赞助本项目！北辰 API 是 OFM 官方合作中转站，面向开发者与团队提供稳定、开放、高性价比的多模型 API 聚合服务，支持 Claude、ChatGPT、Grok、Gemini、智谱 GLM、Kimi、DeepSeek 等主流模型，适合在 Codex、Gemini CLI、Claude Code 及其他开发工具中统一配置使用。 🎁 通过专属邀请链接注册，邀请好友可享 10% 返现，同时支持 OFM 免费服务的持续运维。 --- 目录 开始使用 功能 开发与社区 :--- :--- :--- 赞助商 下载 这是什么 核心能力 快速开始 模型从哪里来 界面 功能详解 已知边界 网络与隐私 开发与贡献 贡献者 文档索引 许可证 致谢 Star 趋势 下载 ⬇️ Windows 桌面版 + 插件安装包 插件版与桌面版的最新发行版，含校验和文件 产物 说明 下载 :--- :--- :--- Windows 桌面版 `Our.Free.Model x64-setup.exe`，自带运行时，装完即用 下载 插件安装包 `dsh-our-free-model- .tgz`，装进已有的 dsh 下载 macOS 社区构建 `Our.Free.Model aarch64.dmg`，Apple Silicon，未签名 查看 版本号由 shields.io 实时读取最新 Release， 发版后本节无需修改 。macOS 包单独发在 `-macos-unofficial` Release 里，首次启动需放行 Gatekeeper，见安装说明。 这是什么 dsh-our-free-model 是 DeepSeek Harness（dsh）的一个模型 provider 插件。装上之后，输入框的模型选择器里会多出几组模型，其中免费车道不需要账号、Key 或后台配额。 插件以纯挂载方式运行：不改内核，没有构建步骤，零运行时依赖。模型清单在每次刷新时向上游重新拉取，可用性由本机网络出口实测，插件内不保存静态快照。 除免费车道之外，同一个选择器里还能出现你自己账号的模型、你自己 Key 的模型，以及把它们串起来的降级链。全部十三个设置页、本地网关、用量看板都在插件内，不需要另装服务。 核心能力 你想做的事 OFM",
     "truncated": true,
     "rawFile": "data/readme/dsh-our-free-model.md"
   }

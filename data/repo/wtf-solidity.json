@@ -1,7 +1,7 @@
 {
   "slug": "wtf-solidity",
   "repoInput": "AmazingAng/WTF-Solidity",
-  "fetchedAt": "2026-12-08T11:54:25.823Z",
+  "fetchedAt": "2026-12-09T12:49:23.301Z",
   "github": {
     "owner": "AmazingAng",
     "name": "WTF-Solidity",
@@ -9,7 +9,7 @@
     "url": "https://github.com/AmazingAng/WTF-Solidity",
     "homepage": "https://wtf.academy",
     "description": "WTF Solidity 极简入门教程，供小白们使用。Now supports English! 官网: https://wtf.academy",
-    "stars": 14075,
+    "stars": 14076,
     "forks": 2431,
     "openIssues": 27,
     "language": "Solidity",
@@ -41,7 +41,7 @@
     "createdAt": "2022-04-02T05:33:11Z",
     "pushedAt": "2026-11-25T10:18:37Z",
     "archived": false,
-    "fetchedAt": "2026-12-08T11:54:25.823Z",
+    "fetchedAt": "2026-12-09T12:49:23.301Z",
     "source": "api",
     "warnings": [
       "仓库未声明可识别的开源许可证"
@@ -71,8 +71,8 @@
       0,
       0,
       1,
-      1,
-      4,
+      2,
+      3,
       0,
       0,
       0,
@@ -99,14 +99,14 @@
       0,
       0,
       0,
-      0,
-      3,
+      2,
+      1,
       0
     ],
     "commits52w": 76,
     "commits4w": 3,
     "commits1w": 0,
-    "fetchedAt": "2026-12-08T11:54:26.243Z"
+    "fetchedAt": "2026-12-09T12:49:23.765Z"
   },
   "releases": [],
   "commitTotal": 2506,

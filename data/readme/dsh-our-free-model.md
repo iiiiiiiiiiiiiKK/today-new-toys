@@ -19,9 +19,9 @@
 </div>
 
 <div align="center">
-  <img src="docs/images/qq-group-1070120658.jpg" alt="OFM技术交流[20]入群二维码（群号：1070120658）" width="220">
+  <img src="docs/images/qq-group-1073656316.jpg" alt="OFM技术交流[3群]入群二维码（群号：1073656316）" width="220">
   <br>
-  <b>QQ 群：1070120658（OFM技术交流[20]）</b>
+  <b>QQ 群：1073656316（OFM技术交流[3群]）</b>
   <br>
   扫码加入群聊，交流插件使用心得、反馈问题与分享玩法。
 </div>
@@ -214,7 +214,7 @@ npm run start:standalone
 - [聚合渠道](docs/features.md#聚合渠道)
 - [省 Token](docs/features.md#省-token)
 - [路由](docs/features.md#路由)
-- [本地网关](docs/features.md#本地网关)
+- [本地网关](docs/features.md#本地网关) · 渠道网关断流时，中继会关闭连接，让调用方收到传输错误。
 - [插件中心](docs/features.md#插件中心)
 - [公告与升级](docs/features.md#公告与升级)：自管安装默认每 6 小时检查更新一次，公告单独轮询。
 - [看板与界面](docs/features.md#看板与界面)
