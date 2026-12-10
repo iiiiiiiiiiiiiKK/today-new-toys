@@ -1,7 +1,7 @@
 {
   "slug": "rea",
   "repoInput": "morluto/rea",
-  "fetchedAt": "2026-12-09T12:49:05.159Z",
+  "fetchedAt": "2026-12-10T15:25:21.019Z",
   "github": {
     "owner": "morluto",
     "name": "rea",
@@ -9,9 +9,9 @@
     "url": "https://github.com/morluto/rea",
     "homepage": "https://rea.tools",
     "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-    "stars": 494274,
-    "forks": 119075,
-    "openIssues": 1301,
+    "stars": 495435,
+    "forks": 119243,
+    "openIssues": 1295,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -41,9 +41,9 @@
       "url": null
     },
     "createdAt": "2026-04-14T00:51:32Z",
-    "pushedAt": "2026-12-09T12:48:38Z",
+    "pushedAt": "2026-12-10T15:00:02Z",
     "archived": false,
-    "fetchedAt": "2026-12-09T12:49:05.159Z",
+    "fetchedAt": "2026-12-10T15:25:21.019Z",
     "source": "api",
     "warnings": []
   },
@@ -80,35 +80,43 @@
       0,
       0,
       0,
-      303,
-      204,
-      162,
-      36,
-      11,
+      333,
+      215,
+      140,
+      18,
+      10,
       1,
       0,
       1,
       1,
       0,
       0,
-      98,
-      239,
-      1872,
-      1015,
-      2077,
-      409,
-      569,
-      1186,
-      2004,
-      971,
-      2231
+      99,
+      519,
+      1866,
+      888,
+      2083,
+      351,
+      820,
+      1048,
+      1978,
+      1150,
+      2129
     ],
-    "commits52w": 13391,
-    "commits4w": 6392,
-    "commits1w": 2231,
-    "fetchedAt": "2026-12-09T12:49:05.527Z"
+    "commits52w": 13651,
+    "commits4w": 6305,
+    "commits1w": 2129,
+    "fetchedAt": "2026-12-10T15:25:21.466Z"
   },
   "releases": [
+    {
+      "tag": "rea-agents-7.1.0",
+      "name": "rea-agents: v7.1.0",
+      "url": "https://github.com/morluto/rea/releases/tag/rea-agents-7.1.0",
+      "publishedAt": "2026-12-09T23:54:16Z",
+      "prerelease": false,
+      "draft": false
+    },
     {
       "tag": "rea-agents-7.0.0",
       "name": "rea-agents: v7.0.0",
@@ -140,17 +148,9 @@
       "publishedAt": "2026-11-12T08:59:13Z",
       "prerelease": false,
       "draft": false
-    },
-    {
-      "tag": "rea-agents-6.8.0",
-      "name": "rea-agents: v6.8.0",
-      "url": "https://github.com/morluto/rea/releases/tag/rea-agents-6.8.0",
-      "publishedAt": "2026-10-25T08:36:02Z",
-      "prerelease": false,
-      "draft": false
     }
   ],
-  "commitTotal": 13509,
+  "commitTotal": 13798,
   "readme": {
     "path": "README.md",
     "via": "api",

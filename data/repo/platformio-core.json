@@ -1,7 +1,7 @@
 {
   "slug": "platformio-core",
   "repoInput": "platformio/platformio-core",
-  "fetchedAt": "2026-12-09T12:48:59.642Z",
+  "fetchedAt": "2026-12-10T15:25:14.664Z",
   "github": {
     "owner": "platformio",
     "name": "platformio-core",
@@ -9,8 +9,8 @@
     "url": "https://github.com/platformio/platformio-core",
     "homepage": "https://platformio.org",
     "description": "Your Gateway to Embedded Software Development Excellence :alien:",
-    "stars": 9668,
-    "forks": 923,
+    "stars": 9678,
+    "forks": 926,
     "openIssues": 299,
     "language": "Python",
     "topics": [
@@ -41,9 +41,9 @@
       "url": null
     },
     "createdAt": "2014-05-09T09:38:42Z",
-    "pushedAt": "2026-12-08T14:35:30Z",
+    "pushedAt": "2026-12-10T13:04:13Z",
     "archived": false,
-    "fetchedAt": "2026-12-09T12:48:59.642Z",
+    "fetchedAt": "2026-12-10T15:25:14.664Z",
     "source": "api",
     "warnings": []
   },
@@ -57,8 +57,8 @@
       0,
       5,
       0,
-      16,
-      6,
+      22,
+      0,
       0,
       3,
       0,
@@ -79,8 +79,8 @@
       12,
       3,
       0,
-      0,
       4,
+      0,
       0,
       0,
       0,
@@ -106,7 +106,7 @@
     "commits52w": 142,
     "commits4w": 23,
     "commits1w": 23,
-    "fetchedAt": "2026-12-09T12:48:59.987Z"
+    "fetchedAt": "2026-12-10T15:25:15.162Z"
   },
   "releases": [
     {
@@ -150,7 +150,7 @@
       "draft": false
     }
   ],
-  "commitTotal": 6790,
+  "commitTotal": 6792,
   "readme": {
     "path": "README.rst",
     "via": "api",

@@ -204,6 +204,15 @@ Copy or symlink `skills/diagram-design/` to `.opencode/skills/diagram-design` in
 </details>
 
 <details>
+<summary><b>Troubleshooting an install</b></summary>
+
+If PNG export silently fails or the skill won't load after installing, run the doctor: `/diagram-design:doctor` in Claude Code or Codex, `/doctor` in Pi, or ask `run diagram-design doctor` in any host. It is read-only (it never installs packages or edits files) and prints a one-shot `Next actions` list.
+
+The doctor is host-aware. It auto-detects the host it runs under, or you can force a profile with `--host claude-code|cowork|codex|cursor|pi`. Beyond the Python and Playwright+Chromium checks for PNG export, it detects how Diagram Design was installed (marketplace, git, or copied) and prints the matching update or reinstall recipe from this section; advises confirming the active marketplace plugin version against the installed plugin manifest's full version, checking `SKILL.md` `metadata.version` against it at MAJOR.MINOR only; warns when a Pi git install tracks an unpinned branch; and, under Cowork, checks that the install goes through a private organization mirror rather than the public repository. Add `--strict` to turn warnings into a failing exit and `--json` for a machine-readable report. The full contract lives in [`references/doctor.md`](skills/diagram-design/references/doctor.md).
+
+</details>
+
+<details>
 <summary><b>Editable install</b> (customize the style guide in a clone)</summary>
 
 Managed installs are convenient, but changes to `references/style-guide.md` may be replaced by package updates. Saved profiles in `~/.diagram-design/profiles/` survive updates, and projects with a `.diagram-design` marker are unaffected. Clone the repo and install the local path if you plan to customize the working style guide directly:
@@ -810,19 +819,4 @@ At startup, the agent sees only the skill name and description. When a request m
 | "Animate that policy trace" | Prior selection + `references/animation.md` |
 | "Onboard this skill to my site" | `SKILL.md` + `references/onboarding.md` + `references/style-guide.md` |
 | "Use my saved Acme client profile" | `SKILL.md` + `references/profiles.md` + `~/.diagram-design/profiles/acme.md` |
-| "Add an editorial callout to this diagram" | `SKILL.md` + `references/primitive-annotation.md` |
-| "Give me a hand-drawn version" | `SKILL.md` + `references/primitive-sketchy.md` |
-| "Give me a terminal / CLI-window version" | `SKILL.md` + `references/primitive-terminal.md` |
-| "Redraw this .drawio file for my deck" | `SKILL.md` + `references/import-drawio.md` + `references/output-spec.md` + the chosen type's reference |
-| "Redraw this Mermaid block for my deck" | `SKILL.md` + `references/import-mermaid.md` + `references/output-spec.md` + the chosen type's reference |
-| "Redraw this Excalidraw sketch for my deck" | `SKILL.md` + `references/import-excalidraw.md` + `references/output-spec.md` + the chosen type's reference |
-| "Redraw this PlantUML sequence for my deck" | `SKILL.md` + `references/import-plantuml.md` + `references/output-spec.md` + the chosen type's reference |
-| Routine static diagram-making (any visual type) | `SKILL.md` + that one type's reference, plus `references/primitives-core.md` or `references/layout-budget.md` only when it needs exact markup or a per-type budget row |
-
-No matter how many types exist, the agent only reads the one you need. Add a new type tomorrow and nothing else changes.
-
----
-
-## It's working if…
-
-- A routine request ("make me a flowcha
+| "Add an ed
