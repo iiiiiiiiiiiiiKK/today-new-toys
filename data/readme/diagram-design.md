@@ -468,6 +468,10 @@ cp skills/diagram-design/assets/template-full.html my-diagram.html   # editorial
 cp skills/diagram-design/assets/template-motion.html my-diagram.html # optional accessible motion
 ```
 
+### Interactive architecture and data-flow documents
+
+Ask the skill to “generate an interactive architecture document from this project” or “explore the connections between services”. Open the generated HTML locally. Focus or hover over a service to trace its incoming and outgoing links, then click or press Enter to pin it. Select a neighbor to continue tracing. Filter by connection type or press Escape to clear the selection. The full topology and service descriptions are available for print and offline reading. [Open the working example](skills/diagram-design/assets/template-explore.html).
+
 ### Semantic patterns and optional motion
 
 When behavior matters, the skill chooses a semantic pattern first and a visual type second. The nine routed patterns cover fan-in queues and bottlenecks, repeated stage slots, unstructured-input transformation, paired policy traces, secure paved roads, governance catalogs, compensating security layers, traceable block decomposition, and lifecycle phase maps. Each pattern defines its triggers, primitives, budget, anti-patterns, static fallback, and nearest visual type in [`semantic-patterns.md`](skills/diagram-design/references/semantic-patterns.md).
@@ -813,10 +817,4 @@ At startup, the agent sees only the skill name and description. When a request m
 | "Show nested admin vs traffic scopes" | `SKILL.md` + `references/type-architecture.md` |
 | "Show what was added, removed, changed, moved, or rewired in this migration" | `SKILL.md` + `references/type-architecture-delta.md` |
 | "Show what's inside this device, exploded" | `SKILL.md` + `references/type-exploded.md` |
-| "Draw our office floor plan" | `SKILL.md` + `references/type-axonometric-plan.md` |
-| "Show how beta-carotene is cleaved in cytosol" | `SKILL.md` + `references/type-sbgn.md` |
-| "Compare why these two policy requests differ" | `SKILL.md` + `references/semantic-patterns.md` + `references/type-flowchart.md` |
-| "Animate that policy trace" | Prior selection + `references/animation.md` |
-| "Onboard this skill to my site" | `SKILL.md` + `references/onboarding.md` + `references/style-guide.md` |
-| "Use my saved Acme client profile" | `SKILL.md` + `references/profiles.md` + `~/.diagram-design/profiles/acme.md` |
-| "Add an ed
+| "Draw our office floor pl
