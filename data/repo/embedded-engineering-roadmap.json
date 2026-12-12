@@ -1,7 +1,7 @@
 {
   "slug": "embedded-engineering-roadmap",
   "repoInput": "m3y54m/Embedded-Engineering-Roadmap",
-  "fetchedAt": "2026-12-11T16:26:12.156Z",
+  "fetchedAt": "2026-12-12T15:37:17.913Z",
   "github": {
     "owner": "m3y54m",
     "name": "Embedded-Engineering-Roadmap",
@@ -9,8 +9,8 @@
     "url": "https://github.com/m3y54m/Embedded-Engineering-Roadmap",
     "homepage": "https://m3y54m.github.io/Embedded-Engineering-Roadmap/",
     "description": "Comprehensive roadmap for aspiring Embedded Systems Engineers, featuring a curated list of learning resources",
-    "stars": 14127,
-    "forks": 1376,
+    "stars": 14130,
+    "forks": 1375,
     "openIssues": 2,
     "language": "JavaScript",
     "topics": [
@@ -35,7 +35,7 @@
     "createdAt": "2023-07-25T14:14:27Z",
     "pushedAt": "2026-12-09T23:42:20Z",
     "archived": false,
-    "fetchedAt": "2026-12-11T16:26:12.156Z",
+    "fetchedAt": "2026-12-12T15:37:17.913Z",
     "source": "api",
     "warnings": []
   },
@@ -50,12 +50,12 @@
       0,
       0,
       0,
-      0,
-      2,
       2,
       0,
       2,
-      5,
+      0,
+      4,
+      3,
       0,
       0,
       0,
@@ -71,8 +71,8 @@
       0,
       1,
       0,
-      0,
-      4,
+      2,
+      2,
       2,
       0,
       0,
@@ -84,8 +84,8 @@
       0,
       0,
       0,
-      3,
-      70,
+      32,
+      41,
       0,
       0,
       1,
@@ -98,7 +98,7 @@
     "commits52w": 106,
     "commits4w": 6,
     "commits1w": 3,
-    "fetchedAt": "2026-12-11T16:26:12.703Z"
+    "fetchedAt": "2026-12-12T15:37:18.343Z"
   },
   "releases": [
     {

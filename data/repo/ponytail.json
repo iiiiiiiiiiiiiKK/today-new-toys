@@ -1,7 +1,7 @@
 {
   "slug": "ponytail",
   "repoInput": "DietrichGebert/ponytail",
-  "fetchedAt": "2026-12-11T16:27:00.639Z",
+  "fetchedAt": "2026-12-12T15:37:53.957Z",
   "github": {
     "owner": "DietrichGebert",
     "name": "ponytail",
@@ -9,9 +9,9 @@
     "url": "https://github.com/DietrichGebert/ponytail",
     "homepage": "https://ponytail.dev",
     "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-    "stars": 209064,
-    "forks": 12174,
-    "openIssues": 341,
+    "stars": 210148,
+    "forks": 12356,
+    "openIssues": 343,
     "language": "JavaScript",
     "topics": [
       "agent-skills",
@@ -31,9 +31,9 @@
       "url": null
     },
     "createdAt": "2026-06-12T00:52:37Z",
-    "pushedAt": "2026-12-11T16:02:30Z",
+    "pushedAt": "2026-12-12T04:18:38Z",
     "archived": false,
-    "fetchedAt": "2026-12-11T16:27:00.639Z",
+    "fetchedAt": "2026-12-12T15:37:53.957Z",
     "source": "api",
     "warnings": []
   },
@@ -65,40 +65,48 @@
       0,
       0,
       0,
-      0,
-      101,
-      38,
-      23,
-      39,
-      5,
-      0,
+      27,
+      80,
+      40,
+      15,
+      43,
+      1,
       0,
       0,
       4,
       0,
       0,
       0,
-      12,
+      3,
+      9,
       2,
       0,
-      0,
-      91,
-      32,
-      16,
+      8,
+      83,
+      40,
+      8,
       6,
       0,
       0,
       0,
       3,
       0,
-      15
+      19
     ],
-    "commits52w": 387,
-    "commits4w": 18,
-    "commits1w": 15,
-    "fetchedAt": "2026-12-11T16:27:01.075Z"
+    "commits52w": 391,
+    "commits4w": 22,
+    "commits1w": 19,
+    "fetchedAt": "2026-12-12T15:37:54.252Z"
   },
   "releases": [
+    {
+      "tag": "v5.4.0",
+      "name": "v5.4.0",
+      "url": "https://github.com/DietrichGebert/ponytail/releases/tag/v5.4.0",
+      "publishedAt": "2026-12-12T04:23:21Z",
+      "prerelease": false,
+      "draft": false
+    },
     {
       "tag": "v5.3.3",
       "name": "v5.3.3",
@@ -130,21 +138,13 @@
       "publishedAt": "2026-10-16T07:52:12Z",
       "prerelease": false,
       "draft": false
-    },
-    {
-      "tag": "v5.2.0",
-      "name": "v5.2.0",
-      "url": "https://github.com/DietrichGebert/ponytail/releases/tag/v5.2.0",
-      "publishedAt": "2026-10-13T01:48:47Z",
-      "prerelease": false,
-      "draft": false
     }
   ],
-  "commitTotal": 389,
+  "commitTotal": 392,
   "readme": {
     "path": "README.md",
     "via": "api",
-    "chars": 8063,
+    "chars": 8345,
     "headings": [
       "Already built with Ponytail",
       "Numbers",

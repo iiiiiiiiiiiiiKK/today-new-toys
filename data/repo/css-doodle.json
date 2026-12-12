@@ -1,7 +1,7 @@
 {
   "slug": "css-doodle",
   "repoInput": "css-doodle/css-doodle",
-  "fetchedAt": "2026-12-11T16:26:04.155Z",
+  "fetchedAt": "2026-12-12T15:37:12.083Z",
   "github": {
     "owner": "css-doodle",
     "name": "css-doodle",
@@ -9,7 +9,7 @@
     "url": "https://github.com/css-doodle/css-doodle",
     "homepage": "https://css-doodle.com",
     "description": "A web component for visual art and creative coding",
-    "stars": 6087,
+    "stars": 6086,
     "forks": 212,
     "openIssues": 0,
     "language": "JavaScript",
@@ -29,9 +29,9 @@
       "url": null
     },
     "createdAt": "2017-02-14T02:26:31Z",
-    "pushedAt": "2026-12-06T10:48:23Z",
+    "pushedAt": "2026-12-12T11:16:12Z",
     "archived": false,
-    "fetchedAt": "2026-12-11T16:26:04.155Z",
+    "fetchedAt": "2026-12-12T15:37:12.083Z",
     "source": "api",
     "warnings": []
   },
@@ -39,11 +39,11 @@
   "activity": {
     "weekly": [
       1,
-      11,
-      31,
+      14,
+      28,
       0,
-      13,
-      2,
+      14,
+      1,
       1,
       0,
       0,
@@ -66,8 +66,8 @@
       2,
       0,
       0,
-      4,
-      13,
+      17,
+      0,
       0,
       0,
       0,
@@ -75,28 +75,36 @@
       0,
       0,
       0,
-      71,
-      51,
-      16,
-      20,
-      39,
-      129,
-      106,
-      63,
       79,
-      55,
-      61,
-      29,
+      47,
+      13,
+      32,
+      53,
       125,
-      153,
-      40
+      92,
+      88,
+      45,
+      58,
+      60,
+      31,
+      139,
+      147,
+      49
     ],
-    "commits52w": 1135,
-    "commits4w": 347,
-    "commits1w": 40,
-    "fetchedAt": "2026-12-11T16:26:04.969Z"
+    "commits52w": 1156,
+    "commits4w": 366,
+    "commits1w": 49,
+    "fetchedAt": "2026-12-12T15:37:12.771Z"
   },
   "releases": [
+    {
+      "tag": "v0.74.0",
+      "name": null,
+      "url": "https://github.com/css-doodle/css-doodle/releases/tag/v0.74.0",
+      "publishedAt": "2026-12-12T11:17:28Z",
+      "prerelease": false,
+      "draft": false
+    },
     {
       "tag": "v0.73.0",
       "name": null,
@@ -128,17 +136,9 @@
       "publishedAt": "2026-11-22T06:51:43Z",
       "prerelease": false,
       "draft": false
-    },
-    {
-      "tag": "v0.70.1",
-      "name": null,
-      "url": "https://github.com/css-doodle/css-doodle/releases/tag/v0.70.1",
-      "publishedAt": "2026-11-20T01:59:13Z",
-      "prerelease": false,
-      "draft": false
     }
   ],
-  "commitTotal": 2398,
+  "commitTotal": 2434,
   "readme": {
     "path": "README.md",
     "via": "api",

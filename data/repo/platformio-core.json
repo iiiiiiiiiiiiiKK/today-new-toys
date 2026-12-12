@@ -1,7 +1,7 @@
 {
   "slug": "platformio-core",
   "repoInput": "platformio/platformio-core",
-  "fetchedAt": "2026-12-11T16:26:59.657Z",
+  "fetchedAt": "2026-12-12T15:37:53.332Z",
   "github": {
     "owner": "platformio",
     "name": "platformio-core",
@@ -41,9 +41,9 @@
       "url": null
     },
     "createdAt": "2014-05-09T09:38:42Z",
-    "pushedAt": "2026-12-11T16:16:27Z",
+    "pushedAt": "2026-12-12T15:26:30Z",
     "archived": false,
-    "fetchedAt": "2026-12-11T16:26:59.657Z",
+    "fetchedAt": "2026-12-12T15:37:53.332Z",
     "source": "api",
     "warnings": []
   },
@@ -51,7 +51,7 @@
   "activity": {
     "weekly": [
       1,
-      1,
+      0,
       4,
       0,
       5,
@@ -64,8 +64,8 @@
       0,
       0,
       0,
-      3,
-      5,
+      8,
+      0,
       0,
       6,
       2,
@@ -83,15 +83,14 @@
       0,
       0,
       0,
-      0,
-      3,
-      0,
-      13,
+      1,
       2,
-      20,
+      0,
+      14,
+      9,
+      12,
       3,
       4,
-      0,
       0,
       0,
       1,
@@ -101,12 +100,13 @@
       0,
       0,
       0,
-      25
+      0,
+      26
     ],
     "commits52w": 142,
-    "commits4w": 25,
-    "commits1w": 25,
-    "fetchedAt": "2026-12-11T16:27:00.335Z"
+    "commits4w": 26,
+    "commits1w": 26,
+    "fetchedAt": "2026-12-12T15:37:53.681Z"
   },
   "releases": [
     {
@@ -150,13 +150,21 @@
       "draft": false
     }
   ],
-  "commitTotal": 6793,
+  "commitTotal": 6800,
   "readme": {
-    "path": "README.rst",
+    "path": "README.md",
     "via": "api",
-    "chars": 3145,
-    "headings": [],
-    "excerpt": "PlatformIO Core =============== .. image:: https://github.com/platformio/platformio-core/workflows/Core/badge.svg :target: https://docs.platformio.org/en/latest/core/index.html :alt: CI Build for PlatformIO Core .. image:: https://github.com/platformio/platformio-core/workflows/Docs/badge.svg :target: https://docs.platformio.org?utm source=github&utm medium=core :alt: CI Build for Docs .. image:: https://github.com/platformio/platformio-core/workflows/Examples/badge.svg :target: https://github.com/platformio/platformio-examples :alt: CI Build for dev-platform examples .. image:: https://github.com/platformio/platformio-core/workflows/Projects/badge.svg :target: https://docs.platformio.org/en/latest/tutorials/index.html#projects :alt: CI Build for the Community Projects .. image:: https://img.shields.io/pypi/v/platformio.svg :target: https://pypi.python.org/pypi/platformio/ :alt: Latest Version .. image:: https://img.shields.io/badge/PlatformIO-Labs-orange.svg :alt: PlatformIO Labs :target: https://piolabs.com/?utm source=github&utm medium=core Quick Links: `Homepage ` `PlatformIO IDE ` `Registry ` `Project Examples ` `Docs ` `Donate ` `Contact Us ` Social: `LinkedIn ` `Twitter ` `Facebook ` `Community Forums ` .. image:: https://raw.githubusercontent.com/platformio/platformio-web/develop/app/images/platformio-ide-laptop.png :target: https://platformio.org?utm source=github&utm ",
+    "chars": 1452,
+    "headings": [
+      "PlatformIO Core",
+      "Get Started",
+      "Solutions",
+      "Registry",
+      "Contributing",
+      "Telemetry / Privacy Policy",
+      "License"
+    ],
+    "excerpt": "PlatformIO Core Quick Links: Homepage PlatformIO IDE Registry Project Examples Docs Donate Contact Us Social: LinkedIn Twitter Facebook Community Forums PlatformIO: Your Gateway to Embedded Software Development Excellence. Unlock the true potential of embedded software development with PlatformIO's collaborative ecosystem, embracing declarative principles, test-driven methodologies, and modern toolchains for unrivaled success. - Open source, maximum permissive Apache 2.0 license - Cross-platform IDE and Unified Debugger - Static Code Analyzer and Remote Unit Testing - Multi-platform and Multi-architecture Build System - Firmware File Explorer and Memory Inspection Get Started - What is PlatformIO? - PlatformIO IDE - PlatformIO Core (CLI) - Project Examples Solutions - Library Management - Desktop IDEs Integration - Continuous Integration Advanced - Debugging - Unit Testing - Static Code Analysis - Remote Development Registry - Libraries - Development Platforms - Development Tools Contributing See contributing guidelines. Telemetry / Privacy Policy Share minimal diagnostics and usage information to help us make PlatformIO better. It is enabled by default. For more information see: - Telemetry Setting License Copyright (c) 2014-present PlatformIO The PlatformIO is licensed under the permissive Apache 2.0 license, so you can use it in both commercial and personal projects with con",
     "truncated": true,
     "rawFile": "data/readme/platformio-core.md"
   }

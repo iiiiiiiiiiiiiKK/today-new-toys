@@ -1,7 +1,7 @@
 {
   "slug": "dockge",
   "repoInput": "louislam/dockge",
-  "fetchedAt": "2026-12-11T16:26:08.493Z",
+  "fetchedAt": "2026-12-12T15:37:15.108Z",
   "github": {
     "owner": "louislam",
     "name": "dockge",
@@ -9,8 +9,8 @@
     "url": "https://github.com/louislam/dockge",
     "homepage": "https://dockge.kuma.pet",
     "description": "A fancy, easy-to-use and reactive self-hosted docker compose.yaml stack-oriented manager",
-    "stars": 25000,
-    "forks": 881,
+    "stars": 25010,
+    "forks": 882,
     "openIssues": 178,
     "language": "TypeScript",
     "topics": [
@@ -36,15 +36,15 @@
     "createdAt": "2023-10-23T11:18:20Z",
     "pushedAt": "2026-10-23T06:35:35Z",
     "archived": false,
-    "fetchedAt": "2026-12-11T16:26:08.493Z",
+    "fetchedAt": "2026-12-12T15:37:15.108Z",
     "source": "api",
     "warnings": []
   },
   "defaultBranch": "master",
   "activity": {
     "weekly": [
-      0,
-      8,
+      1,
+      7,
       0,
       0,
       0,
@@ -59,10 +59,9 @@
       0,
       0,
       0,
-      0,
-      6,
       2,
-      0,
+      4,
+      2,
       0,
       0,
       0,
@@ -94,12 +93,13 @@
       0,
       0,
       0,
+      0,
       0
     ],
     "commits52w": 19,
     "commits4w": 0,
     "commits1w": 0,
-    "fetchedAt": "2026-12-11T16:26:09.004Z"
+    "fetchedAt": "2026-12-12T15:37:15.563Z"
   },
   "releases": [
     {
