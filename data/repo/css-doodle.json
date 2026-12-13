@@ -1,7 +1,7 @@
 {
   "slug": "css-doodle",
   "repoInput": "css-doodle/css-doodle",
-  "fetchedAt": "2026-12-12T15:37:12.083Z",
+  "fetchedAt": "2026-12-13T14:28:10.702Z",
   "github": {
     "owner": "css-doodle",
     "name": "css-doodle",
@@ -9,7 +9,7 @@
     "url": "https://github.com/css-doodle/css-doodle",
     "homepage": "https://css-doodle.com",
     "description": "A web component for visual art and creative coding",
-    "stars": 6086,
+    "stars": 6088,
     "forks": 212,
     "openIssues": 0,
     "language": "JavaScript",
@@ -29,9 +29,9 @@
       "url": null
     },
     "createdAt": "2017-02-14T02:26:31Z",
-    "pushedAt": "2026-12-12T11:16:12Z",
+    "pushedAt": "2026-12-13T05:27:00Z",
     "archived": false,
-    "fetchedAt": "2026-12-12T15:37:12.083Z",
+    "fetchedAt": "2026-12-13T14:28:10.702Z",
     "source": "api",
     "warnings": []
   },
@@ -39,12 +39,12 @@
   "activity": {
     "weekly": [
       1,
-      14,
-      28,
+      17,
+      25,
       0,
       14,
-      1,
-      1,
+      2,
+      0,
       0,
       0,
       0,
@@ -61,8 +61,8 @@
       0,
       0,
       0,
-      0,
-      6,
+      5,
+      1,
       2,
       0,
       0,
@@ -74,27 +74,27 @@
       1,
       0,
       0,
-      0,
-      79,
+      13,
+      68,
       47,
       13,
-      32,
-      53,
-      125,
-      92,
-      88,
-      45,
+      30,
+      81,
+      100,
+      98,
+      91,
+      42,
+      52,
       58,
-      60,
-      31,
-      139,
-      147,
-      49
+      38,
+      176,
+      109,
+      57
     ],
-    "commits52w": 1156,
-    "commits4w": 366,
-    "commits1w": 49,
-    "fetchedAt": "2026-12-12T15:37:12.771Z"
+    "commits52w": 1171,
+    "commits4w": 380,
+    "commits1w": 57,
+    "fetchedAt": "2026-12-13T14:28:11.297Z"
   },
   "releases": [
     {
@@ -138,7 +138,7 @@
       "draft": false
     }
   ],
-  "commitTotal": 2434,
+  "commitTotal": 2439,
   "readme": {
     "path": "README.md",
     "via": "api",

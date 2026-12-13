@@ -1,7 +1,7 @@
 {
   "slug": "scroll-craft",
   "repoInput": "nateherkai/scroll-craft",
-  "fetchedAt": "2026-12-12T15:38:01.476Z",
+  "fetchedAt": "2026-12-13T14:29:05.769Z",
   "github": {
     "owner": "nateherkai",
     "name": "scroll-craft",
@@ -9,8 +9,8 @@
     "url": "https://github.com/nateherkai/scroll-craft",
     "homepage": "https://github.com/nateherkai/scroll-craft",
     "description": "An agent skill for building premium, immersive, scroll-driven websites. Works with Codex, Claude Code, and other coding agents. Also available as a Claude Code plugin.",
-    "stars": 6288,
-    "forks": 881,
+    "stars": 6331,
+    "forks": 884,
     "openIssues": 34,
     "language": "JavaScript",
     "topics": [
@@ -38,7 +38,7 @@
     "createdAt": "2026-08-22T15:25:08Z",
     "pushedAt": "2026-09-30T13:31:42Z",
     "archived": false,
-    "fetchedAt": "2026-12-12T15:38:01.476Z",
+    "fetchedAt": "2026-12-13T14:29:05.769Z",
     "source": "api",
     "warnings": []
   },
@@ -80,8 +80,8 @@
       0,
       0,
       0,
-      0,
-      8,
+      7,
+      1,
       7,
       0,
       0,
@@ -101,7 +101,7 @@
     "commits52w": 16,
     "commits4w": 0,
     "commits1w": 0,
-    "fetchedAt": "2026-12-12T15:38:01.803Z"
+    "fetchedAt": "2026-12-13T14:29:06.101Z"
   },
   "releases": [],
   "commitTotal": 16,

@@ -1,7 +1,7 @@
 {
   "slug": "reflex",
   "repoInput": "reflex-dev/reflex",
-  "fetchedAt": "2026-12-12T15:37:58.616Z",
+  "fetchedAt": "2026-12-13T14:29:02.461Z",
   "github": {
     "owner": "reflex-dev",
     "name": "reflex",
@@ -9,9 +9,9 @@
     "url": "https://github.com/reflex-dev/reflex",
     "homepage": "https://reflex.dev",
     "description": "🕸️ Web apps in pure Python 🐍",
-    "stars": 29091,
-    "forks": 1867,
-    "openIssues": 355,
+    "stars": 29092,
+    "forks": 1869,
+    "openIssues": 359,
     "language": "Python",
     "topics": [
       "dashboard",
@@ -32,17 +32,17 @@
       "url": null
     },
     "createdAt": "2022-10-25T03:08:48Z",
-    "pushedAt": "2026-12-12T15:35:57Z",
+    "pushedAt": "2026-12-13T05:28:14Z",
     "archived": false,
-    "fetchedAt": "2026-12-12T15:37:58.616Z",
+    "fetchedAt": "2026-12-13T14:29:02.461Z",
     "source": "api",
     "warnings": []
   },
   "defaultBranch": "main",
   "activity": {
     "weekly": [
-      15,
-      4,
+      16,
+      3,
       0,
       5,
       4,
@@ -55,14 +55,14 @@
       5,
       4,
       8,
+      10,
+      16,
+      30,
       9,
-      13,
-      34,
-      8,
       25,
-      36,
+      35,
+      25,
       24,
-      25,
       32,
       11,
       24,
@@ -72,16 +72,16 @@
       13,
       16,
       18,
-      11,
-      21,
-      22,
-      17,
-      17,
+      12,
+      20,
+      23,
+      19,
+      14,
       54,
-      28,
       29,
-      73,
-      33,
+      28,
+      76,
+      30,
       60,
       93,
       33,
@@ -92,12 +92,12 @@
       38,
       49,
       71,
-      80
+      86
     ],
-    "commits52w": 1311,
-    "commits4w": 238,
-    "commits1w": 80,
-    "fetchedAt": "2026-12-12T15:37:58.913Z"
+    "commits52w": 1317,
+    "commits4w": 244,
+    "commits1w": 86,
+    "fetchedAt": "2026-12-13T14:29:02.920Z"
   },
   "releases": [
     {
@@ -141,7 +141,7 @@
       "draft": false
     }
   ],
-  "commitTotal": 4159,
+  "commitTotal": 4164,
   "readme": {
     "path": "README.md",
     "via": "api",

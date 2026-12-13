@@ -1,7 +1,7 @@
 {
   "slug": "ponytail",
   "repoInput": "DietrichGebert/ponytail",
-  "fetchedAt": "2026-12-12T15:37:53.957Z",
+  "fetchedAt": "2026-12-13T14:28:57.121Z",
   "github": {
     "owner": "DietrichGebert",
     "name": "ponytail",
@@ -9,9 +9,9 @@
     "url": "https://github.com/DietrichGebert/ponytail",
     "homepage": "https://ponytail.dev",
     "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-    "stars": 210148,
-    "forks": 12356,
-    "openIssues": 343,
+    "stars": 211386,
+    "forks": 12646,
+    "openIssues": 357,
     "language": "JavaScript",
     "topics": [
       "agent-skills",
@@ -31,9 +31,9 @@
       "url": null
     },
     "createdAt": "2026-06-12T00:52:37Z",
-    "pushedAt": "2026-12-12T04:18:38Z",
+    "pushedAt": "2026-12-13T04:58:39Z",
     "archived": false,
-    "fetchedAt": "2026-12-12T15:37:53.957Z",
+    "fetchedAt": "2026-12-13T14:28:57.121Z",
     "source": "api",
     "warnings": []
   },
@@ -65,9 +65,9 @@
       0,
       0,
       0,
-      27,
-      80,
-      40,
+      36,
+      75,
+      36,
       15,
       43,
       1,
@@ -81,22 +81,22 @@
       9,
       2,
       0,
-      8,
-      83,
-      40,
-      8,
+      33,
+      62,
+      38,
+      6,
       6,
       0,
       0,
+      1,
+      2,
       0,
-      3,
-      0,
-      19
+      22
     ],
-    "commits52w": 391,
-    "commits4w": 22,
-    "commits1w": 19,
-    "fetchedAt": "2026-12-12T15:37:54.252Z"
+    "commits52w": 394,
+    "commits4w": 25,
+    "commits1w": 22,
+    "fetchedAt": "2026-12-13T14:28:57.472Z"
   },
   "releases": [
     {
@@ -140,17 +140,18 @@
       "draft": false
     }
   ],
-  "commitTotal": 392,
+  "commitTotal": 395,
   "readme": {
     "path": "README.md",
     "via": "api",
-    "chars": 8345,
+    "chars": 9499,
     "headings": [
       "Already built with Ponytail",
       "Numbers",
       "Before / after",
       "The review, rebuilt",
       "The audit, rebuilt",
+      "New in 5.4: task to PR",
       "New in 5.3: the band",
       "How it works",
       "The prompt",
