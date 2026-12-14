@@ -826,5 +826,13 @@
     "title": "scroll-craft",
     "capturedAt": "2026-12-09T12:49:56.639Z",
     "auto": true
+  },
+  "profile-summary-for-github": {
+    "src": "/shots/profile-summary-for-github.jpg",
+    "captureUrl": "https://profile-summary-for-github.com/",
+    "origin": "live",
+    "title": "profile-summary-for-github",
+    "capturedAt": "2026-12-14T15:42:39.181Z",
+    "auto": true
   }
 }
