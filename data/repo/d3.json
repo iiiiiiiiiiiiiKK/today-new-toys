@@ -1,7 +1,7 @@
 {
   "slug": "d3",
   "repoInput": "d3/d3",
-  "fetchedAt": "2026-12-13T14:28:11.665Z",
+  "fetchedAt": "2026-12-14T15:40:37.071Z",
   "github": {
     "owner": "d3",
     "name": "d3",
@@ -9,9 +9,9 @@
     "url": "https://github.com/d3/d3",
     "homepage": "https://d3js.org",
     "description": "Bring data to life with SVG, Canvas and HTML. :bar_chart::chart_with_upwards_trend::tada:",
-    "stars": 114126,
-    "forks": 22643,
-    "openIssues": 29,
+    "stars": 114135,
+    "forks": 22645,
+    "openIssues": 30,
     "language": "Shell",
     "topics": [
       "chart",
@@ -29,7 +29,7 @@
     "createdAt": "2010-09-27T17:22:42Z",
     "pushedAt": "2026-12-12T15:56:38Z",
     "archived": false,
-    "fetchedAt": "2026-12-13T14:28:11.665Z",
+    "fetchedAt": "2026-12-14T15:40:37.071Z",
     "source": "api",
     "warnings": []
   },
@@ -92,7 +92,7 @@
     "commits52w": 7,
     "commits4w": 2,
     "commits1w": 1,
-    "fetchedAt": "2026-12-13T14:28:11.996Z"
+    "fetchedAt": "2026-12-14T15:40:37.614Z"
   },
   "releases": [
     {

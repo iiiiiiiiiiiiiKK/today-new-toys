@@ -1,7 +1,7 @@
 {
   "slug": "pygwalker",
   "repoInput": "Kanaries/pygwalker",
-  "fetchedAt": "2026-12-13T14:28:59.375Z",
+  "fetchedAt": "2026-12-14T15:41:44.708Z",
   "github": {
     "owner": "Kanaries",
     "name": "pygwalker",
@@ -30,9 +30,9 @@
       "url": null
     },
     "createdAt": "2023-02-16T05:17:24Z",
-    "pushedAt": "2026-12-13T13:24:28Z",
+    "pushedAt": "2026-12-14T05:16:21Z",
     "archived": false,
-    "fetchedAt": "2026-12-13T14:28:59.375Z",
+    "fetchedAt": "2026-12-14T15:41:44.708Z",
     "source": "api",
     "warnings": []
   },
@@ -49,8 +49,8 @@
       0,
       0,
       0,
-      1,
-      4,
+      3,
+      2,
       0,
       0,
       0,
@@ -65,8 +65,8 @@
       0,
       0,
       4,
-      119,
-      9,
+      120,
+      8,
       1,
       0,
       0,
@@ -89,13 +89,13 @@
       0,
       0,
       5,
-      1,
-      2
+      3,
+      0
     ],
     "commits52w": 158,
     "commits4w": 8,
-    "commits1w": 2,
-    "fetchedAt": "2026-12-13T14:28:59.797Z"
+    "commits1w": 0,
+    "fetchedAt": "2026-12-14T15:41:45.262Z"
   },
   "releases": [
     {

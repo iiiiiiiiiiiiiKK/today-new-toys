@@ -1,6 +1,20 @@
 {
-  "ranAt": "2026-12-13T14:29:21.142Z",
-  "picked": [],
-  "added": [],
-  "skipped": "no fresh candidates passed the filters"
+  "ranAt": "2026-12-14T15:42:14.778Z",
+  "auth": "token",
+  "searched": 10,
+  "picked": [
+    {
+      "repo": "tipsy/profile-summary-for-github",
+      "category": "internet-toys"
+    }
+  ],
+  "added": [
+    {
+      "slug": "profile-summary-for-github",
+      "repo": "tipsy/profile-summary-for-github",
+      "category": "internet-toys",
+      "stars": 19942,
+      "shot": true
+    }
+  ]
 }

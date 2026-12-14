@@ -1,7 +1,7 @@
 {
   "slug": "pixijs",
   "repoInput": "pixijs/pixijs",
-  "fetchedAt": "2026-12-13T14:28:55.424Z",
+  "fetchedAt": "2026-12-14T15:41:39.069Z",
   "github": {
     "owner": "pixijs",
     "name": "pixijs",
@@ -9,9 +9,9 @@
     "url": "https://github.com/pixijs/pixijs",
     "homepage": "http://pixijs.com",
     "description": "The HTML5 Creation Engine: Create beautiful digital content with the fastest, most flexible 2D WebGL renderer.",
-    "stars": 49102,
-    "forks": 5218,
-    "openIssues": 515,
+    "stars": 49120,
+    "forks": 5221,
+    "openIssues": 522,
     "language": "TypeScript",
     "topics": [
       "canvas",
@@ -34,9 +34,9 @@
       "url": null
     },
     "createdAt": "2013-01-21T22:40:50Z",
-    "pushedAt": "2026-12-10T22:11:37Z",
+    "pushedAt": "2026-12-13T16:08:17Z",
     "archived": false,
-    "fetchedAt": "2026-12-13T14:28:55.424Z",
+    "fetchedAt": "2026-12-14T15:41:39.069Z",
     "source": "api",
     "warnings": []
   },
@@ -49,8 +49,8 @@
       1,
       5,
       0,
-      12,
-      17,
+      14,
+      15,
       16,
       0,
       6,
@@ -99,7 +99,7 @@
     "commits52w": 285,
     "commits4w": 25,
     "commits1w": 5,
-    "fetchedAt": "2026-12-13T14:28:55.770Z"
+    "fetchedAt": "2026-12-14T15:41:39.684Z"
   },
   "releases": [
     {

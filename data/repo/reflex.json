@@ -1,7 +1,7 @@
 {
   "slug": "reflex",
   "repoInput": "reflex-dev/reflex",
-  "fetchedAt": "2026-12-13T14:29:02.461Z",
+  "fetchedAt": "2026-12-14T15:41:49.247Z",
   "github": {
     "owner": "reflex-dev",
     "name": "reflex",
@@ -9,9 +9,9 @@
     "url": "https://github.com/reflex-dev/reflex",
     "homepage": "https://reflex.dev",
     "description": "🕸️ Web apps in pure Python 🐍",
-    "stars": 29092,
-    "forks": 1869,
-    "openIssues": 359,
+    "stars": 29088,
+    "forks": 1870,
+    "openIssues": 362,
     "language": "Python",
     "topics": [
       "dashboard",
@@ -32,9 +32,9 @@
       "url": null
     },
     "createdAt": "2022-10-25T03:08:48Z",
-    "pushedAt": "2026-12-13T05:28:14Z",
+    "pushedAt": "2026-12-14T05:32:38Z",
     "archived": false,
-    "fetchedAt": "2026-12-13T14:29:02.461Z",
+    "fetchedAt": "2026-12-14T15:41:49.247Z",
     "source": "api",
     "warnings": []
   },
@@ -87,8 +87,8 @@
       33,
       41,
       37,
-      41,
-      63,
+      43,
+      61,
       38,
       49,
       71,
@@ -97,7 +97,7 @@
     "commits52w": 1317,
     "commits4w": 244,
     "commits1w": 86,
-    "fetchedAt": "2026-12-13T14:29:02.920Z"
+    "fetchedAt": "2026-12-14T15:41:49.800Z"
   },
   "releases": [
     {
@@ -141,7 +141,7 @@
       "draft": false
     }
   ],
-  "commitTotal": 4164,
+  "commitTotal": 4165,
   "readme": {
     "path": "README.md",
     "via": "api",

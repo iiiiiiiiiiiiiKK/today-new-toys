@@ -1,7 +1,7 @@
 {
   "slug": "openframeworks",
   "repoInput": "openframeworks/openFrameworks",
-  "fetchedAt": "2026-12-13T14:28:50.668Z",
+  "fetchedAt": "2026-12-14T15:41:32.684Z",
   "github": {
     "owner": "openframeworks",
     "name": "openFrameworks",
@@ -10,7 +10,7 @@
     "homepage": "http://openframeworks.cc",
     "description": "openFrameworks is a community-developed cross platform toolkit for creative coding in C++.",
     "stars": 10479,
-    "forks": 2566,
+    "forks": 2567,
     "openIssues": 1040,
     "language": "C++",
     "topics": [
@@ -37,9 +37,9 @@
       "url": null
     },
     "createdAt": "2009-10-21T21:55:54Z",
-    "pushedAt": "2026-12-13T07:04:03Z",
+    "pushedAt": "2026-12-14T07:10:25Z",
     "archived": false,
-    "fetchedAt": "2026-12-13T14:28:50.668Z",
+    "fetchedAt": "2026-12-14T15:41:32.684Z",
     "source": "api",
     "warnings": [
       "仓库未声明可识别的开源许可证"
@@ -81,37 +81,37 @@
       1,
       0,
       2,
-      9,
-      40,
+      18,
+      31,
       0,
       1,
       2,
       7,
       1,
       1,
-      4,
       7,
-      15,
       5,
-      30,
-      7,
-      20,
+      15,
+      11,
+      24,
       12,
+      22,
+      4,
       2,
       0,
       2
     ],
     "commits52w": 203,
-    "commits4w": 16,
+    "commits4w": 8,
     "commits1w": 2,
-    "fetchedAt": "2026-12-13T14:28:51.077Z"
+    "fetchedAt": "2026-12-14T15:41:33.248Z"
   },
   "releases": [
     {
       "tag": "nightly",
       "name": "Nightly Release",
       "url": "https://github.com/openframeworks/openFrameworks/releases/tag/nightly",
-      "publishedAt": "2026-12-13T07:04:03Z",
+      "publishedAt": "2026-12-14T07:10:25Z",
       "prerelease": false,
       "draft": false
     },

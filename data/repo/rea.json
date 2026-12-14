@@ -1,7 +1,7 @@
 {
   "slug": "rea",
   "repoInput": "morluto/rea",
-  "fetchedAt": "2026-12-13T14:29:01.689Z",
+  "fetchedAt": "2026-12-14T15:41:48.220Z",
   "github": {
     "owner": "morluto",
     "name": "rea",
@@ -9,9 +9,9 @@
     "url": "https://github.com/morluto/rea",
     "homepage": "https://rea.tools",
     "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-    "stars": 498032,
-    "forks": 119683,
-    "openIssues": 1270,
+    "stars": 499187,
+    "forks": 119865,
+    "openIssues": 1118,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -41,9 +41,9 @@
       "url": null
     },
     "createdAt": "2026-04-14T00:51:32Z",
-    "pushedAt": "2026-12-13T14:28:30Z",
+    "pushedAt": "2026-12-14T15:28:57Z",
     "archived": false,
-    "fetchedAt": "2026-12-13T14:29:01.689Z",
+    "fetchedAt": "2026-12-14T15:41:48.220Z",
     "source": "api",
     "warnings": []
   },
@@ -79,34 +79,34 @@
       0,
       0,
       0,
-      23,
-      451,
-      161,
-      66,
-      5,
+      110,
+      364,
+      172,
+      56,
       11,
+      4,
       0,
       1,
       0,
       1,
       0,
       0,
-      105,
-      1337,
-      1507,
-      1739,
-      927,
-      410,
-      848,
-      1821,
-      1333,
-      1834,
-      1672
+      107,
+      1590,
+      1312,
+      1746,
+      895,
+      413,
+      1222,
+      1773,
+      991,
+      2136,
+      1511
     ],
-    "commits52w": 14253,
-    "commits4w": 6660,
-    "commits1w": 1672,
-    "fetchedAt": "2026-12-13T14:29:02.069Z"
+    "commits52w": 14416,
+    "commits4w": 6411,
+    "commits1w": 1511,
+    "fetchedAt": "2026-12-14T15:41:48.678Z"
   },
   "releases": [
     {
@@ -150,7 +150,7 @@
       "draft": false
     }
   ],
-  "commitTotal": 14308,
+  "commitTotal": 14543,
   "readme": {
     "path": "README.md",
     "via": "api",

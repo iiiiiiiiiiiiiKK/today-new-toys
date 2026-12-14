@@ -1,7 +1,7 @@
 {
   "slug": "puppeteer",
   "repoInput": "puppeteer/puppeteer",
-  "fetchedAt": "2026-12-13T14:28:58.621Z",
+  "fetchedAt": "2026-12-14T15:41:43.553Z",
   "github": {
     "owner": "puppeteer",
     "name": "puppeteer",
@@ -9,9 +9,9 @@
     "url": "https://github.com/puppeteer/puppeteer",
     "homepage": "https://pptr.dev",
     "description": "JavaScript API for Chrome and Firefox",
-    "stars": 95963,
+    "stars": 95960,
     "forks": 9587,
-    "openIssues": 203,
+    "openIssues": 192,
     "language": "TypeScript",
     "topics": [
       "automation",
@@ -30,9 +30,9 @@
       "url": null
     },
     "createdAt": "2017-05-09T22:16:13Z",
-    "pushedAt": "2026-12-13T13:57:56Z",
+    "pushedAt": "2026-12-14T13:23:58Z",
     "archived": false,
-    "fetchedAt": "2026-12-13T14:28:58.621Z",
+    "fetchedAt": "2026-12-14T15:41:43.553Z",
     "source": "api",
     "warnings": []
   },
@@ -42,9 +42,9 @@
       18,
       0,
       2,
-      9,
+      10,
       14,
-      19,
+      18,
       22,
       25,
       14,
@@ -60,8 +60,8 @@
       12,
       14,
       12,
-      45,
-      31,
+      47,
+      29,
       18,
       8,
       13,
@@ -74,11 +74,11 @@
       16,
       26,
       21,
+      23,
+      13,
       17,
-      19,
-      17,
-      12,
-      16,
+      13,
+      15,
       9,
       23,
       22,
@@ -87,15 +87,15 @@
       25,
       31,
       32,
-      39,
-      28,
+      43,
+      24,
       30,
       21
     ],
     "commits52w": 945,
     "commits4w": 118,
     "commits1w": 21,
-    "fetchedAt": "2026-12-13T14:28:59.039Z"
+    "fetchedAt": "2026-12-14T15:41:44.405Z"
   },
   "releases": [
     {
@@ -139,7 +139,7 @@
       "draft": false
     }
   ],
-  "commitTotal": 6891,
+  "commitTotal": 6900,
   "readme": {
     "path": "README.md",
     "via": "api",

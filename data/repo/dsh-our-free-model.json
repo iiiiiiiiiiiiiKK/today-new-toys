@@ -1,7 +1,7 @@
 {
   "slug": "dsh-our-free-model",
   "repoInput": "Ebony-Vinyl/dsh-our-free-model",
-  "fetchedAt": "2026-12-13T14:28:14.592Z",
+  "fetchedAt": "2026-12-14T15:40:42.155Z",
   "github": {
     "owner": "Ebony-Vinyl",
     "name": "dsh-our-free-model",
@@ -9,9 +9,9 @@
     "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
     "homepage": null,
     "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-    "stars": 97899,
-    "forks": 2830,
-    "openIssues": 145,
+    "stars": 98255,
+    "forks": 2842,
+    "openIssues": 140,
     "language": "JavaScript",
     "topics": [
       "ai-agents",
@@ -32,9 +32,9 @@
       "url": null
     },
     "createdAt": "2026-09-24T16:17:19Z",
-    "pushedAt": "2026-12-13T13:50:08Z",
+    "pushedAt": "2026-12-14T02:54:10Z",
     "archived": false,
-    "fetchedAt": "2026-12-13T14:28:14.592Z",
+    "fetchedAt": "2026-12-14T15:40:42.155Z",
     "source": "api",
     "warnings": [
       "仓库未声明可识别的开源许可证"
@@ -83,23 +83,23 @@
       0,
       0,
       0,
-      26,
-      83,
-      286,
-      109,
-      130,
-      150,
-      61,
-      29,
-      57,
-      82,
-      189,
-      404
+      34,
+      129,
+      248,
+      100,
+      140,
+      136,
+      64,
+      25,
+      71,
+      100,
+      198,
+      435
     ],
-    "commits52w": 1606,
-    "commits4w": 732,
-    "commits1w": 404,
-    "fetchedAt": "2026-12-13T14:28:14.962Z"
+    "commits52w": 1680,
+    "commits4w": 804,
+    "commits1w": 435,
+    "fetchedAt": "2026-12-14T15:40:42.663Z"
   },
   "releases": [
     {
@@ -143,11 +143,11 @@
       "draft": false
     }
   ],
-  "commitTotal": 1615,
+  "commitTotal": 1697,
   "readme": {
     "path": "README.md",
     "via": "api",
-    "chars": 7584,
+    "chars": 8079,
     "headings": [
       "dsh-our-free-model",
       "🙏 赞助商",
@@ -158,6 +158,7 @@
       "核心能力",
       "快速开始",
       "装进 dsh（推荐）",
+      "通过 DSH 插件市场安装",
       "从 npm 装",
       "桌面安装包",
       "手工安装（本地 tarball）",
