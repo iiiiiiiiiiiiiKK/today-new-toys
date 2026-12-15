@@ -1,7 +1,7 @@
 {
   "slug": "up",
   "repoInput": "byoungd/up",
-  "fetchedAt": "2026-12-14T15:42:07.304Z",
+  "fetchedAt": "2026-12-15T20:22:16.948Z",
   "github": {
     "owner": "byoungd",
     "name": "up",
@@ -9,8 +9,8 @@
     "url": "https://github.com/byoungd/up",
     "homepage": "https://byoungd.github.io/up/",
     "description": "中英双语终身学习指南：英语学习、AI 协作、真实项目与成长证据。",
-    "stars": 71463,
-    "forks": 7081,
+    "stars": 71494,
+    "forks": 7079,
     "openIssues": 22,
     "language": "JavaScript",
     "topics": [
@@ -29,9 +29,9 @@
       "url": null
     },
     "createdAt": "2017-05-30T07:18:52Z",
-    "pushedAt": "2026-12-14T08:31:11Z",
+    "pushedAt": "2026-12-15T12:04:12Z",
     "archived": false,
-    "fetchedAt": "2026-12-14T15:42:07.304Z",
+    "fetchedAt": "2026-12-15T20:22:16.948Z",
     "source": "api",
     "warnings": [
       "仓库未声明可识别的开源许可证"
@@ -63,40 +63,40 @@
       0,
       0,
       0,
-      0,
+      1,
       6,
       5,
+      4,
       5,
       3,
-      5,
       0,
       0,
       0,
       0,
       0,
-      0,
+      2,
       6,
-      3,
-      151,
-      3,
+      88,
+      67,
+      0,
       3,
       0,
       11,
+      5,
       3,
-      4,
       3,
-      2,
+      1,
       1,
       2,
+      6,
+      4,
       0,
-      10,
-      0,
-      6
+      8
     ],
-    "commits52w": 241,
-    "commits4w": 16,
-    "commits1w": 6,
-    "fetchedAt": "2026-12-14T15:42:07.786Z"
+    "commits52w": 243,
+    "commits4w": 18,
+    "commits1w": 8,
+    "fetchedAt": "2026-12-15T20:22:17.373Z"
   },
   "releases": [
     {
@@ -108,7 +108,7 @@
       "draft": false
     }
   ],
-  "commitTotal": 551,
+  "commitTotal": 552,
   "readme": {
     "path": "README.md",
     "via": "api",

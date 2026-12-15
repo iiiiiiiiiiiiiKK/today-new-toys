@@ -1,7 +1,7 @@
 {
   "slug": "nannou",
   "repoInput": "nannou-org/nannou",
-  "fetchedAt": "2026-12-14T15:41:24.846Z",
+  "fetchedAt": "2026-12-15T20:21:41.427Z",
   "github": {
     "owner": "nannou-org",
     "name": "nannou",
@@ -25,7 +25,7 @@
     "createdAt": "2017-09-01T13:07:25Z",
     "pushedAt": "2026-12-02T01:50:16Z",
     "archived": false,
-    "fetchedAt": "2026-12-14T15:41:24.846Z",
+    "fetchedAt": "2026-12-15T20:21:41.427Z",
     "source": "api",
     "warnings": [
       "仓库未声明可识别的开源许可证"
@@ -43,10 +43,10 @@
       0,
       0,
       0,
-      0,
       1,
-      6,
-      26,
+      0,
+      17,
+      15,
       0,
       0,
       0,
@@ -58,10 +58,10 @@
       2,
       0,
       0,
-      28,
-      50,
-      32,
-      3,
+      36,
+      42,
+      35,
+      0,
       0,
       0,
       5,
@@ -79,9 +79,9 @@
       0,
       0,
       0,
-      0,
       1,
       3,
+      0,
       0,
       1,
       1,
@@ -90,7 +90,7 @@
     "commits52w": 166,
     "commits4w": 2,
     "commits1w": 0,
-    "fetchedAt": "2026-12-14T15:41:25.381Z"
+    "fetchedAt": "2026-12-15T20:21:41.900Z"
   },
   "releases": [
     {

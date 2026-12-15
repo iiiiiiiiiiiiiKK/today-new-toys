@@ -1,7 +1,7 @@
 {
   "slug": "ponytail",
   "repoInput": "DietrichGebert/ponytail",
-  "fetchedAt": "2026-12-14T15:41:41.248Z",
+  "fetchedAt": "2026-12-15T20:21:55.063Z",
   "github": {
     "owner": "DietrichGebert",
     "name": "ponytail",
@@ -9,9 +9,9 @@
     "url": "https://github.com/DietrichGebert/ponytail",
     "homepage": "https://ponytail.dev",
     "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-    "stars": 212969,
-    "forks": 12868,
-    "openIssues": 368,
+    "stars": 213827,
+    "forks": 12686,
+    "openIssues": 387,
     "language": "JavaScript",
     "topics": [
       "agent-skills",
@@ -31,9 +31,9 @@
       "url": null
     },
     "createdAt": "2026-06-12T00:52:37Z",
-    "pushedAt": "2026-12-14T15:39:23Z",
+    "pushedAt": "2026-12-14T17:44:57Z",
     "archived": false,
-    "fetchedAt": "2026-12-14T15:41:41.248Z",
+    "fetchedAt": "2026-12-15T20:21:55.063Z",
     "source": "api",
     "warnings": []
   },
@@ -65,11 +65,11 @@
       0,
       0,
       0,
-      44,
-      68,
-      35,
-      15,
-      43,
+      64,
+      49,
+      41,
+      10,
+      41,
       1,
       0,
       0,
@@ -77,13 +77,13 @@
       0,
       0,
       0,
-      3,
-      9,
+      12,
       2,
       0,
-      44,
-      51,
-      44,
+      0,
+      87,
+      21,
+      31,
       0,
       6,
       0,
@@ -91,12 +91,12 @@
       3,
       0,
       0,
-      23
+      24
     ],
-    "commits52w": 395,
-    "commits4w": 26,
-    "commits1w": 23,
-    "fetchedAt": "2026-12-14T15:41:41.716Z"
+    "commits52w": 396,
+    "commits4w": 27,
+    "commits1w": 24,
+    "fetchedAt": "2026-12-15T20:21:55.462Z"
   },
   "releases": [
     {
@@ -140,11 +140,11 @@
       "draft": false
     }
   ],
-  "commitTotal": 395,
+  "commitTotal": 396,
   "readme": {
     "path": "README.md",
     "via": "api",
-    "chars": 9499,
+    "chars": 9625,
     "headings": [
       "Already built with Ponytail",
       "Numbers",
