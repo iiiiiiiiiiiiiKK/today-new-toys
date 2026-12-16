@@ -1,7 +1,7 @@
 {
   "slug": "dsh-our-free-model",
   "repoInput": "Ebony-Vinyl/dsh-our-free-model",
-  "fetchedAt": "2026-12-15T20:21:08.971Z",
+  "fetchedAt": "2026-12-16T12:26:31.670Z",
   "github": {
     "owner": "Ebony-Vinyl",
     "name": "dsh-our-free-model",
@@ -9,9 +9,9 @@
     "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
     "homepage": null,
     "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-    "stars": 98685,
-    "forks": 2854,
-    "openIssues": 152,
+    "stars": 98925,
+    "forks": 2864,
+    "openIssues": 145,
     "language": "JavaScript",
     "topics": [
       "ai-agents",
@@ -32,9 +32,9 @@
       "url": null
     },
     "createdAt": "2026-09-24T16:17:19Z",
-    "pushedAt": "2026-12-15T16:21:38Z",
+    "pushedAt": "2026-12-16T11:34:43Z",
     "archived": false,
-    "fetchedAt": "2026-12-15T20:21:08.971Z",
+    "fetchedAt": "2026-12-16T12:26:31.670Z",
     "source": "api",
     "warnings": [
       "仓库未声明可识别的开源许可证"
@@ -84,24 +84,32 @@
       0,
       0,
       34,
-      171,
-      211,
-      121,
-      156,
-      99,
-      65,
-      29,
+      202,
+      185,
+      143,
+      150,
+      79,
       70,
-      136,
-      181,
-      424
+      32,
+      80,
+      132,
+      215,
+      415
     ],
-    "commits52w": 1697,
-    "commits4w": 811,
-    "commits1w": 424,
-    "fetchedAt": "2026-12-15T20:21:09.341Z"
+    "commits52w": 1737,
+    "commits4w": 842,
+    "commits1w": 415,
+    "fetchedAt": "2026-12-16T12:26:32.126Z"
   },
   "releases": [
+    {
+      "tag": "v3.1.2",
+      "name": "v3.1.2",
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/tag/v3.1.2",
+      "publishedAt": "2026-12-16T11:20:06Z",
+      "prerelease": false,
+      "draft": false
+    },
     {
       "tag": "v3.1.0",
       "name": "v3.1.0",
@@ -133,21 +141,13 @@
       "publishedAt": "2026-12-11T06:34:51Z",
       "prerelease": false,
       "draft": false
-    },
-    {
-      "tag": "v3.0.4",
-      "name": "3.0.4 — EAC 走插件出口，模型工作台签名校验修复",
-      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/tag/v3.0.4",
-      "publishedAt": "2026-12-11T06:27:12Z",
-      "prerelease": false,
-      "draft": false
     }
   ],
-  "commitTotal": 1737,
+  "commitTotal": 1820,
   "readme": {
     "path": "README.md",
     "via": "api",
-    "chars": 8282,
+    "chars": 8343,
     "headings": [
       "Our Free Model (OFM)",
       "🙏 赞助商",
