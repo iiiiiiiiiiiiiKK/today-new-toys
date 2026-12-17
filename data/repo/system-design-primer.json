@@ -1,7 +1,7 @@
 {
   "slug": "system-design-primer",
   "repoInput": "donnemartin/system-design-primer",
-  "fetchedAt": "2026-12-16T12:27:27.708Z",
+  "fetchedAt": "2026-12-17T07:20:27.618Z",
   "github": {
     "owner": "donnemartin",
     "name": "system-design-primer",
@@ -9,8 +9,8 @@
     "url": "https://github.com/donnemartin/system-design-primer",
     "homepage": null,
     "description": "Learn how to design large-scale systems. Prep for the system design interview.  Includes Anki flashcards.",
-    "stars": 380562,
-    "forks": 59539,
+    "stars": 380644,
+    "forks": 59540,
     "openIssues": 658,
     "language": "Python",
     "topics": [
@@ -37,7 +37,7 @@
     "createdAt": "2017-02-26T16:15:28Z",
     "pushedAt": "2026-09-15T01:10:09Z",
     "archived": false,
-    "fetchedAt": "2026-12-16T12:27:27.708Z",
+    "fetchedAt": "2026-12-17T07:20:27.618Z",
     "source": "api",
     "warnings": [
       "仓库未声明可识别的开源许可证"
@@ -57,8 +57,8 @@
       0,
       0,
       0,
-      2,
-      4,
+      3,
+      3,
       1,
       0,
       0,
@@ -102,7 +102,7 @@
     "commits52w": 7,
     "commits4w": 0,
     "commits1w": 0,
-    "fetchedAt": "2026-12-16T12:27:28.076Z"
+    "fetchedAt": "2026-12-17T07:20:27.979Z"
   },
   "releases": [],
   "commitTotal": 343,

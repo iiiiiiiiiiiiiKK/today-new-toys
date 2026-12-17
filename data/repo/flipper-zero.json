@@ -1,7 +1,7 @@
 {
   "slug": "flipper-zero",
   "repoInput": "flipperdevices/flipperzero-firmware",
-  "fetchedAt": "2026-12-16T12:26:41.887Z",
+  "fetchedAt": "2026-12-17T07:19:42.211Z",
   "github": {
     "owner": "flipperdevices",
     "name": "flipperzero-firmware",
@@ -9,8 +9,8 @@
     "url": "https://github.com/flipperdevices/flipperzero-firmware",
     "homepage": "https://flipper.net",
     "description": "Flipper Zero firmware source code",
-    "stars": 17193,
-    "forks": 3597,
+    "stars": 17199,
+    "forks": 3599,
     "openIssues": 290,
     "language": "C",
     "topics": [
@@ -34,7 +34,7 @@
     "createdAt": "2020-07-31T21:43:20Z",
     "pushedAt": "2026-12-16T11:38:01Z",
     "archived": false,
-    "fetchedAt": "2026-12-16T12:26:41.887Z",
+    "fetchedAt": "2026-12-17T07:19:42.211Z",
     "source": "api",
     "warnings": []
   },
@@ -68,9 +68,9 @@
       0,
       0,
       0,
-      25,
+      26,
       5,
-      2,
+      1,
       0,
       10,
       3,
@@ -82,8 +82,8 @@
       0,
       0,
       0,
-      2,
-      12,
+      8,
+      6,
       1,
       1,
       1,
@@ -92,12 +92,12 @@
       2,
       2,
       1,
-      8
+      9
     ],
-    "commits52w": 84,
-    "commits4w": 13,
-    "commits1w": 8,
-    "fetchedAt": "2026-12-16T12:26:42.235Z"
+    "commits52w": 85,
+    "commits4w": 14,
+    "commits1w": 9,
+    "fetchedAt": "2026-12-17T07:19:42.708Z"
   },
   "releases": [
     {

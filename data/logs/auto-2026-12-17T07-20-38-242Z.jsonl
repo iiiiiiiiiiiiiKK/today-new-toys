@@ -1,0 +1,24 @@
+{"at":"2026-12-17T07:20:38.242Z","event":"run_start","name":"auto","startedAt":"2026-12-17T07:20:38.242Z","cwd":"/home/runner/work/today-new-toys/today-new-toys","node":"v20.20.2"}
+{"at":"2026-12-17T07:20:38.256Z","event":"existing","detail":"catalogue has 99 projects","level":"info"}
+{"at":"2026-12-17T07:20:38.775Z","level":"debug","event":"http_ok","url":"https://api.github.com/search/repositories?q=topic%3Allm%20stars%3A%3E3000%20pushed%3A%3E2026-08-19%20archived%3Afalse%20fork%3Afalse&sort=stars&order=desc&per_page=8&page=1","status":200,"remaining":29,"ms":519}
+{"at":"2026-12-17T07:20:38.775Z","event":"search","detail":"ai-tools: 8 hits (quota 29)","level":"info"}
+{"at":"2026-12-17T07:20:40.332Z","level":"debug","event":"http_ok","url":"https://api.github.com/search/repositories?q=topic%3Adeveloper-tools%20stars%3A%3E2000%20pushed%3A%3E2026-08-19%20archived%3Afalse%20fork%3Afalse&sort=stars&order=desc&per_page=8&page=1","status":200,"remaining":28,"ms":356}
+{"at":"2026-12-17T07:20:40.332Z","event":"search","detail":"dev-tools: 8 hits (quota 28)","level":"info"}
+{"at":"2026-12-17T07:20:41.921Z","level":"debug","event":"http_ok","url":"https://api.github.com/search/repositories?q=topic%3Aproductivity%20stars%3A%3E1500%20pushed%3A%3E2026-08-19%20archived%3Afalse%20fork%3Afalse&sort=stars&order=desc&per_page=8&page=1","status":200,"remaining":27,"ms":388}
+{"at":"2026-12-17T07:20:41.921Z","event":"search","detail":"productivity: 8 hits (quota 27)","level":"info"}
+{"at":"2026-12-17T07:20:43.502Z","level":"debug","event":"http_ok","url":"https://api.github.com/search/repositories?q=topic%3Adata-visualization%20stars%3A%3E800%20pushed%3A%3E2026-08-19%20archived%3Afalse%20fork%3Afalse&sort=stars&order=desc&per_page=8&page=1","status":200,"remaining":26,"ms":381}
+{"at":"2026-12-17T07:20:43.502Z","event":"search","detail":"data-viz: 8 hits (quota 26)","level":"info"}
+{"at":"2026-12-17T07:20:45.184Z","level":"debug","event":"http_ok","url":"https://api.github.com/search/repositories?q=topic%3Acreative-coding%20stars%3A%3E800%20pushed%3A%3E2026-08-19%20archived%3Afalse%20fork%3Afalse&sort=stars&order=desc&per_page=8&page=1","status":200,"remaining":25,"ms":481}
+{"at":"2026-12-17T07:20:45.185Z","event":"search","detail":"creative: 8 hits (quota 25)","level":"info"}
+{"at":"2026-12-17T07:20:46.800Z","level":"debug","event":"http_ok","url":"https://api.github.com/search/repositories?q=topic%3Atutorial%20stars%3A%3E3000%20pushed%3A%3E2026-08-19%20archived%3Afalse%20fork%3Afalse&sort=stars&order=desc&per_page=8&page=1","status":200,"remaining":24,"ms":414}
+{"at":"2026-12-17T07:20:46.800Z","event":"search","detail":"learning: 8 hits (quota 24)","level":"info"}
+{"at":"2026-12-17T07:20:48.419Z","level":"debug","event":"http_ok","url":"https://api.github.com/search/repositories?q=topic%3Afirmware%20stars%3A%3E1000%20pushed%3A%3E2026-08-19%20archived%3Afalse%20fork%3Afalse&sort=stars&order=desc&per_page=8&page=1","status":200,"remaining":23,"ms":419}
+{"at":"2026-12-17T07:20:48.419Z","event":"search","detail":"hardware: 8 hits (quota 23)","level":"info"}
+{"at":"2026-12-17T07:20:49.985Z","level":"debug","event":"http_ok","url":"https://api.github.com/search/repositories?q=topic%3Awebapp%20stars%3A%3E1500%20pushed%3A%3E2026-08-19%20archived%3Afalse%20fork%3Afalse&sort=stars&order=desc&per_page=8&page=1","status":200,"remaining":22,"ms":366}
+{"at":"2026-12-17T07:20:49.985Z","event":"search","detail":"internet-toys: 8 hits (quota 22)","level":"info"}
+{"at":"2026-12-17T07:20:51.630Z","level":"debug","event":"http_ok","url":"https://api.github.com/search/repositories?q=topic%3Aself-hosted%20stars%3A%3E2000%20pushed%3A%3E2026-08-19%20archived%3Afalse%20fork%3Afalse&sort=stars&order=desc&per_page=8&page=1","status":200,"remaining":21,"ms":444}
+{"at":"2026-12-17T07:20:51.631Z","event":"search","detail":"self-hosted: 8 hits (quota 21)","level":"info"}
+{"at":"2026-12-17T07:20:53.224Z","level":"debug","event":"http_ok","url":"https://api.github.com/search/repositories?q=topic%3Aethereum%20stars%3A%3E1000%20pushed%3A%3E2026-08-19%20archived%3Afalse%20fork%3Afalse&sort=stars&order=desc&per_page=8&page=1","status":200,"remaining":20,"ms":393}
+{"at":"2026-12-17T07:20:53.224Z","event":"search","detail":"web3: 8 hits (quota 20)","level":"info"}
+{"at":"2026-12-17T07:20:54.426Z","event":"picked","detail":"none","level":"info"}
+{"at":"2026-12-17T07:20:54.427Z","event":"run_end","level":"info","detail":"{\"ranAt\":\"2026-12-17T07:20:38.245Z\",\"picked\":[],\"added\":[],\"skipped\":\"no fresh candidates passed the filters\"}"}
