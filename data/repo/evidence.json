@@ -1,7 +1,7 @@
 {
   "slug": "evidence",
   "repoInput": "evidence-dev/evidence",
-  "fetchedAt": "2026-12-17T07:19:38.614Z",
+  "fetchedAt": "2026-12-18T06:37:29.213Z",
   "github": {
     "owner": "evidence-dev",
     "name": "evidence",
@@ -9,9 +9,9 @@
     "url": "https://github.com/evidence-dev/evidence",
     "homepage": "https://evidence.dev",
     "description": "Business intelligence as code: build fast, interactive data visualizations in SQL and markdown",
-    "stars": 7198,
-    "forks": 473,
-    "openIssues": 58,
+    "stars": 7200,
+    "forks": 472,
+    "openIssues": 57,
     "language": "TypeScript",
     "topics": [
       "analytics",
@@ -35,9 +35,9 @@
       "url": null
     },
     "createdAt": "2021-05-27T03:50:19Z",
-    "pushedAt": "2026-12-17T02:46:09Z",
+    "pushedAt": "2026-12-17T16:25:45Z",
     "archived": false,
-    "fetchedAt": "2026-12-17T07:19:38.614Z",
+    "fetchedAt": "2026-12-18T06:37:29.213Z",
     "source": "api",
     "warnings": []
   },
@@ -78,29 +78,29 @@
       0,
       0,
       0,
-      0,
-      24,
+      6,
+      18,
       6,
       2,
       7,
-      12,
-      12,
-      11,
       14,
+      14,
+      14,
+      12,
+      5,
+      20,
+      20,
+      18,
+      18,
       9,
+      7,
       15,
-      25,
-      11,
-      25,
-      9,
-      6,
-      10,
-      19
+      15
     ],
-    "commits52w": 238,
-    "commits4w": 44,
-    "commits1w": 19,
-    "fetchedAt": "2026-12-17T07:19:38.972Z"
+    "commits52w": 241,
+    "commits4w": 46,
+    "commits1w": 15,
+    "fetchedAt": "2026-12-18T06:37:29.773Z"
   },
   "releases": [
     {
@@ -144,7 +144,7 @@
       "draft": false
     }
   ],
-  "commitTotal": 10174,
+  "commitTotal": 10176,
   "readme": {
     "path": "README.md",
     "via": "api",

@@ -1,7 +1,7 @@
 {
   "slug": "platformio-core",
   "repoInput": "platformio/platformio-core",
-  "fetchedAt": "2026-12-17T07:20:13.209Z",
+  "fetchedAt": "2026-12-18T06:38:12.572Z",
   "github": {
     "owner": "platformio",
     "name": "platformio-core",
@@ -9,9 +9,9 @@
     "url": "https://github.com/platformio/platformio-core",
     "homepage": "https://platformio.org",
     "description": "Your Gateway to Embedded Software Development Excellence :alien:",
-    "stars": 9699,
+    "stars": 9708,
     "forks": 927,
-    "openIssues": 307,
+    "openIssues": 308,
     "language": "Python",
     "topics": [
       "arduino",
@@ -43,7 +43,7 @@
     "createdAt": "2014-05-09T09:38:42Z",
     "pushedAt": "2026-12-16T19:21:45Z",
     "archived": false,
-    "fetchedAt": "2026-12-17T07:20:13.209Z",
+    "fetchedAt": "2026-12-18T06:38:12.572Z",
     "source": "api",
     "warnings": []
   },
@@ -53,8 +53,8 @@
       1,
       4,
       0,
-      0,
       5,
+      0,
       0,
       22,
       0,
@@ -63,8 +63,8 @@
       0,
       0,
       0,
-      0,
-      8,
+      3,
+      5,
       0,
       6,
       2,
@@ -74,8 +74,8 @@
       0,
       0,
       0,
-      0,
       12,
+      0,
       3,
       0,
       4,
@@ -85,10 +85,10 @@
       0,
       3,
       0,
-      10,
-      4,
+      13,
+      2,
       20,
-      4,
+      3,
       4,
       0,
       0,
@@ -100,13 +100,13 @@
       0,
       0,
       0,
-      23,
-      17
+      25,
+      15
     ],
     "commits52w": 156,
     "commits4w": 40,
-    "commits1w": 17,
-    "fetchedAt": "2026-12-17T07:20:13.593Z"
+    "commits1w": 15,
+    "fetchedAt": "2026-12-18T06:38:13.114Z"
   },
   "releases": [
     {
