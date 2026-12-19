@@ -1,29 +1,39 @@
 {
   "slug": "dsh-our-free-model",
   "repoInput": "Ebony-Vinyl/dsh-our-free-model",
-  "fetchedAt": "2026-12-18T06:37:21.289Z",
+  "fetchedAt": "2026-12-19T06:14:07.968Z",
   "github": {
     "owner": "Ebony-Vinyl",
     "name": "dsh-our-free-model",
     "fullName": "Ebony-Vinyl/dsh-our-free-model",
     "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
     "homepage": null,
-    "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-    "stars": 99450,
-    "forks": 2888,
-    "openIssues": 95,
+    "description": "Our Free Model (OFM) 本地 AI 模型网关：接入 DeepSeek、Kimi、GLM、Qwen 等免费与自有账号渠道，提供 DSH 插件、独立服务与 Windows 桌面端，统一 OpenAI 兼容接口、多账号池、用量统计和自更新。Local AI gateway with free and account-backed channels for DeepSeek Harness, standalone service and desktop.",
+    "stars": 99738,
+    "forks": 2898,
+    "openIssues": 100,
     "language": "JavaScript",
     "topics": [
+      "account-pool",
       "ai-agents",
+      "ai-gateway",
+      "api-gateway",
       "deepseek",
       "deepseek-harness",
+      "desktop-app",
       "developer-tools",
       "dsh",
       "dsh-plugin",
       "free-model",
       "llm",
+      "llm-gateway",
+      "local-ai",
       "model-provider",
-      "openai-compatible"
+      "model-router",
+      "openai-compatible",
+      "qoder",
+      "self-hosted",
+      "trae"
     ],
     "license": {
       "spdx": null,
@@ -32,9 +42,9 @@
       "url": null
     },
     "createdAt": "2026-09-24T16:17:19Z",
-    "pushedAt": "2026-12-18T04:03:30Z",
+    "pushedAt": "2026-12-19T05:36:56Z",
     "archived": false,
-    "fetchedAt": "2026-12-18T06:37:21.289Z",
+    "fetchedAt": "2026-12-19T06:14:07.968Z",
     "source": "api",
     "warnings": [
       "仓库未声明可识别的开源许可证"
@@ -82,24 +92,24 @@
       0,
       0,
       0,
-      11,
+      21,
       44,
-      239,
-      163,
-      161,
+      275,
+      129,
+      160,
       127,
-      64,
-      58,
-      56,
-      68,
-      142,
-      246,
-      494
+      69,
+      44,
+      57,
+      79,
+      148,
+      376,
+      356
     ],
-    "commits52w": 1873,
-    "commits4w": 950,
-    "commits1w": 494,
-    "fetchedAt": "2026-12-18T06:37:21.704Z"
+    "commits52w": 1885,
+    "commits4w": 959,
+    "commits1w": 356,
+    "fetchedAt": "2026-12-19T06:14:08.310Z"
   },
   "releases": [
     {
@@ -143,7 +153,7 @@
       "draft": false
     }
   ],
-  "commitTotal": 1880,
+  "commitTotal": 1899,
   "readme": {
     "path": "README.md",
     "via": "api",

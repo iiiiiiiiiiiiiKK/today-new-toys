@@ -1,7 +1,7 @@
 {
   "slug": "up",
   "repoInput": "byoungd/up",
-  "fetchedAt": "2026-12-18T06:38:37.609Z",
+  "fetchedAt": "2026-12-19T06:15:04.239Z",
   "github": {
     "owner": "byoungd",
     "name": "up",
@@ -9,8 +9,8 @@
     "url": "https://github.com/byoungd/up",
     "homepage": "https://byoungd.github.io/up/",
     "description": "人生指南 人生进阶指南 韩先凯的人生进阶指南 中英双语终身学习指南：AI、真实项目与成长证据。",
-    "stars": 71534,
-    "forks": 7083,
+    "stars": 71553,
+    "forks": 7085,
     "openIssues": 22,
     "language": "JavaScript",
     "topics": [
@@ -31,7 +31,7 @@
     "createdAt": "2017-05-30T07:18:52Z",
     "pushedAt": "2026-12-15T12:04:12Z",
     "archived": false,
-    "fetchedAt": "2026-12-18T06:38:37.609Z",
+    "fetchedAt": "2026-12-19T06:15:04.239Z",
     "source": "api",
     "warnings": [
       "仓库未声明可识别的开源许可证"
@@ -40,7 +40,6 @@
   "defaultBranch": "main",
   "activity": {
     "weekly": [
-      0,
       5,
       0,
       0,
@@ -54,6 +53,7 @@
       0,
       0,
       2,
+      0,
       0,
       0,
       0,
@@ -80,12 +80,12 @@
       3,
       1,
       2,
-      0,
-      12,
-      4,
-      5,
-      1,
+      3,
+      11,
       2,
+      5,
+      2,
+      1,
       0,
       2,
       10,
@@ -96,7 +96,7 @@
     "commits52w": 244,
     "commits4w": 19,
     "commits1w": 9,
-    "fetchedAt": "2026-12-18T06:38:38.097Z"
+    "fetchedAt": "2026-12-19T06:15:04.560Z"
   },
   "releases": [
     {

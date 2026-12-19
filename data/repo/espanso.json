@@ -1,7 +1,7 @@
 {
   "slug": "espanso",
   "repoInput": "espanso/espanso",
-  "fetchedAt": "2026-12-18T06:37:26.535Z",
+  "fetchedAt": "2026-12-19T06:14:11.751Z",
   "github": {
     "owner": "espanso",
     "name": "espanso",
@@ -9,9 +9,9 @@
     "url": "https://github.com/espanso/espanso",
     "homepage": "https://espanso.org",
     "description": "A Privacy-first, Cross-platform Text Expander written in Rust",
-    "stars": 14960,
+    "stars": 14972,
     "forks": 519,
-    "openIssues": 601,
+    "openIssues": 600,
     "language": "Rust",
     "topics": [
       "espanso",
@@ -29,16 +29,16 @@
       "url": null
     },
     "createdAt": "2019-08-30T07:16:58Z",
-    "pushedAt": "2026-12-17T19:11:52Z",
+    "pushedAt": "2026-12-18T19:46:26Z",
     "archived": false,
-    "fetchedAt": "2026-12-18T06:37:26.535Z",
+    "fetchedAt": "2026-12-19T06:14:11.751Z",
     "source": "api",
     "warnings": []
   },
   "defaultBranch": "dev",
   "activity": {
     "weekly": [
-      1,
+      0,
       0,
       0,
       0,
@@ -68,11 +68,11 @@
       0,
       0,
       0,
-      17,
+      18,
+      1,
+      1,
       2,
-      1,
-      1,
-      1,
+      0,
       2,
       3,
       2,
@@ -81,20 +81,20 @@
       0,
       0,
       0,
-      0,
-      2,
+      1,
+      1,
       0,
       0,
       0,
       0,
       1,
       0,
-      16
+      19
     ],
-    "commits52w": 97,
-    "commits4w": 17,
-    "commits1w": 16,
-    "fetchedAt": "2026-12-18T06:37:26.995Z"
+    "commits52w": 99,
+    "commits4w": 20,
+    "commits1w": 19,
+    "fetchedAt": "2026-12-19T06:14:12.089Z"
   },
   "releases": [
     {
@@ -138,7 +138,7 @@
       "draft": false
     }
   ],
-  "commitTotal": 1672,
+  "commitTotal": 1675,
   "readme": {
     "path": "README.md",
     "via": "api",

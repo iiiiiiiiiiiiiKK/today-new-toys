@@ -1,7 +1,7 @@
 {
   "slug": "observable-plot",
   "repoInput": "observablehq/plot",
-  "fetchedAt": "2026-12-18T06:38:00.961Z",
+  "fetchedAt": "2026-12-19T06:14:37.429Z",
   "github": {
     "owner": "observablehq",
     "name": "plot",
@@ -9,8 +9,8 @@
     "url": "https://github.com/observablehq/plot",
     "homepage": "https://observablehq.github.io/plot/",
     "description": "A concise API for exploratory data visualization implementing a layered grammar of graphics",
-    "stars": 5465,
-    "forks": 278,
+    "stars": 5468,
+    "forks": 279,
     "openIssues": 370,
     "language": "HTML",
     "topics": [
@@ -28,7 +28,7 @@
     "createdAt": "2020-10-29T22:30:31Z",
     "pushedAt": "2026-12-12T21:06:26Z",
     "archived": false,
-    "fetchedAt": "2026-12-18T06:38:00.961Z",
+    "fetchedAt": "2026-12-19T06:14:37.429Z",
     "source": "api",
     "warnings": []
   },
@@ -47,11 +47,11 @@
       0,
       0,
       1,
-      1,
-      1,
-      11,
-      12,
-      8,
+      2,
+      0,
+      19,
+      5,
+      7,
       0,
       0,
       0,
@@ -91,7 +91,7 @@
     "commits52w": 52,
     "commits4w": 2,
     "commits1w": 1,
-    "fetchedAt": "2026-12-18T06:38:01.518Z"
+    "fetchedAt": "2026-12-19T06:14:37.774Z"
   },
   "releases": [
     {

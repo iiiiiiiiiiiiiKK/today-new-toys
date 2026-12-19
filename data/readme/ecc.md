@@ -35,7 +35,8 @@
   <a href="docs/uk-UA/README.md">Українська</a> |
   <a href="docs/pl/README.md">Polski</a> |
   <a href="docs/bn/README.md">বাংলা</a> |
-  <a href="docs/it-IT/README.md">Italiano</a>
+  <a href="docs/it-IT/README.md">Italiano</a> |
+  <a href="docs/fr-FR/README.md">Français</a>
 </p>
 
 <p align="center">
@@ -142,12 +143,12 @@ Instead of rebuilding that process in every prompt, you install it once and make
 
 ECC is MIT-licensed open source. It works best with Claude Code today, has native Codex and Qoder plugin paths, and provides capability-limited adapters for Cursor, OpenCode, Gemini, Zed, GitHub Copilot, Antigravity, Qwen, and other harnesses. See the [support status matrix](#platform-support) before assuming feature parity.
 
-Access to 72 agents, 328 skills, and 99 legacy command shims, plus hooks, rules, memory, continuous learning, and AgentShield security scanning. The agents are specialized for planning, review, build repair, security, architecture, and domain work.
+Access to 72 agents, 329 skills, and 99 legacy command shims, plus hooks, rules, memory, continuous learning, and AgentShield security scanning. The agents are specialized for planning, review, build repair, security, architecture, and domain work.
 
 | Included         |       Count | What it gives you                                                                    |
 | ---------------- | ----------: | ------------------------------------------------------------------------------------ |
 | Agents           |   72 agents | Planning, review, build repair, security, architecture, and domain work              |
-| Skills           |  328 skills | TDD, research, security, docs, frontend, data, ML, operations, and more              |
+| Skills           |  329 skills | TDD, research, security, docs, frontend, data, ML, operations, and more              |
 | Commands         | 99 commands | Convenient entry points while ECC moves to a skills-first surface                    |
 | Hooks and memory |     Runtime | Enforcement, session summaries, continuous learning, instincts, and context controls |
 | Rules            |   Selective | Always-loaded standards you choose by language or project                            |
@@ -187,6 +188,7 @@ If you are new to command-line tools, use this copy-and-paste path:
 
    ```powershell
    node --version
+   npx.cmd --version
    git --version
    claude --version
    ```
@@ -194,19 +196,21 @@ If you are new to command-line tools, use this copy-and-paste path:
 4. Run the guided installer:
 
    ```powershell
-   npx ecc-universal@2.2.3 setup
+   npx.cmd ecc-universal@2.2.3 setup
    ```
 
 5. For a typical personal setup, choose **Global user**, choose **Standard** hooks, and confirm.
 6. Start a new Claude Code session and run `/plugin list` to verify that `ecc@ecc` is enabled.
 
-This path does not require cloning the repository. If any prerequisite command is not found, install or repair that prerequisite before rerunning ECC setup.
+This path does not require cloning the repository. The `npx.cmd` command selects the Windows launcher explicitly because PowerShell can resolve bare `npx` to `npx.ps1`, which is blocked when script execution is disabled. If any prerequisite command is not found, install or repair that prerequisite before rerunning ECC setup.
 
 If npm reports a version or cache error, confirm the registry version before retrying:
 
 ```bash
 npm view ecc-universal version
 ```
+
+In Windows PowerShell, run `npm.cmd view ecc-universal version` for the same reason as `npx.cmd` above.
 
 ECC 2.2 supports the same guided setup through modern package runners:
 
@@ -409,6 +413,16 @@ Qoder receives one reviewed, cross-platform `SessionStart` bootstrap using
 hook profile into Qoder: blocking tool hooks, async stop jobs, and
 Claude-specific matchers remain outside this initial native integration. See
 the [.qoder-plugin notes](.qoder-plugin/README.md) for the exact boundary.
+
+### Devin
+
+ECC ships an experimental native Devin plugin as a generated bundle in `plugins/devin/`: the curated cross-harness skills, every agent with Devin tool allowlists, `AGENTS.md`, and `.mcp.json`, without the Claude Code hooks. Install it with the `#plugins/devin` suffix:
+
+```bash
+devin plugins install affaan-m/ECC#plugins/devin
+```
+
+Or in the Devin web app: **Customize > Plugins > Add plugin > From repository**, then enter `affaan-m/ECC#plugins/devin`. See the [Devin guide](docs/DEVIN-GUIDE.md) for what it loads, the verified subagent permissions, and known limitations.
 
 ### Other agents and editors
 
@@ -869,7 +883,7 @@ Stable graduation of the 2.0 line: control-pane substrate, worktree lifecycle se
 ```text
 ECC/
 |-- agents/           # 72 specialized subagents for delegation
-|-- skills/           # 328 reusable workflows loaded on demand
+|-- skills/           # 329 reusable workflows loaded on demand
 |-- commands/         # 99 maintained slash-command shims
 |-- rules/            # opt-in common and language standards
 |-- hooks/            # runtime automation and enforcement
@@ -1029,18 +1043,4 @@ ECC/
 |   |-- multi-workflow.md   # /multi-workflow - General multi-service workflows
 |   |-- sessions.md         # /sessions - Session history management
 |   |-- test-coverage.md    # /test-coverage - Test coverage analysis
-|   |-- update-docs.md      # /update-docs - Update documentation
-|   |-- update-codemaps.md  # /update-codemaps - Update codemaps
-|   |-- python-review.md    # /python-review - Python code review
-|-- legacy-command-shims/   # Opt-in archive for retired shims such as /tdd and /eval
-|   |-- tdd.md              # /tdd - Prefer the tdd-workflow skill
-|   |-- e2e.md              # /e2e - Prefer the e2e-testing skill
-|   |-- eval.md             # /eval - Prefer the eval-harness skill
-|   |-- verify.md           # /verify - Prefer the verification-loop skill
-|   |-- orchestrate.md      # /orchestrate - Prefer dmux-workflows or multi-workflow
-|
-|-- rules/            # Always-follow guidelines (copy to ~/.claude/rules/ecc/)
-|   |-- README.md            # Structure overview and installation guide
-|   |-- common/              # Language-agnostic principles
-|   |   |-- coding-style.md    # Immutability, file organization
-|   |   |-- git-wo
+|   |-- 

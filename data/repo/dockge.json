@@ -1,7 +1,7 @@
 {
   "slug": "dockge",
   "repoInput": "louislam/dockge",
-  "fetchedAt": "2026-12-18T06:37:20.397Z",
+  "fetchedAt": "2026-12-19T06:14:07.150Z",
   "github": {
     "owner": "louislam",
     "name": "dockge",
@@ -36,14 +36,14 @@
     "createdAt": "2023-10-23T11:18:20Z",
     "pushedAt": "2026-10-23T06:35:35Z",
     "archived": false,
-    "fetchedAt": "2026-12-18T06:37:20.397Z",
+    "fetchedAt": "2026-12-19T06:14:07.150Z",
     "source": "api",
     "warnings": []
   },
   "defaultBranch": "master",
   "activity": {
     "weekly": [
-      8,
+      7,
       0,
       0,
       0,
@@ -58,10 +58,9 @@
       0,
       0,
       0,
-      0,
-      6,
       2,
-      0,
+      4,
+      2,
       0,
       0,
       0,
@@ -94,12 +93,13 @@
       0,
       0,
       0,
+      0,
       0
     ],
-    "commits52w": 19,
+    "commits52w": 18,
     "commits4w": 0,
     "commits1w": 0,
-    "fetchedAt": "2026-12-18T06:37:20.830Z"
+    "fetchedAt": "2026-12-19T06:14:07.616Z"
   },
   "releases": [
     {

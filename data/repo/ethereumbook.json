@@ -1,7 +1,7 @@
 {
   "slug": "ethereumbook",
   "repoInput": "ethereumbook/ethereumbook",
-  "fetchedAt": "2026-12-18T06:37:28.307Z",
+  "fetchedAt": "2026-12-19T06:14:13.116Z",
   "github": {
     "owner": "ethereumbook",
     "name": "ethereumbook",
@@ -36,7 +36,7 @@
     "createdAt": "2016-08-10T15:07:54Z",
     "pushedAt": "2026-12-06T11:23:02Z",
     "archived": false,
-    "fetchedAt": "2026-12-18T06:37:28.307Z",
+    "fetchedAt": "2026-12-19T06:14:13.116Z",
     "source": "api",
     "warnings": [
       "仓库未声明可识别的开源许可证"
@@ -45,12 +45,12 @@
   "defaultBranch": "develop",
   "activity": {
     "weekly": [
-      1,
       0,
       0,
       0,
-      1,
-      1,
+      0,
+      2,
+      0,
       0,
       1,
       0,
@@ -61,8 +61,8 @@
       1,
       1,
       1,
-      0,
-      9,
+      1,
+      8,
       0,
       0,
       1,
@@ -83,8 +83,8 @@
       0,
       1,
       0,
-      0,
-      7,
+      2,
+      5,
       0,
       1,
       2,
@@ -98,10 +98,10 @@
       1,
       0
     ],
-    "commits52w": 31,
+    "commits52w": 30,
     "commits4w": 1,
     "commits1w": 0,
-    "fetchedAt": "2026-12-18T06:37:28.757Z"
+    "fetchedAt": "2026-12-19T06:14:13.451Z"
   },
   "releases": [
     {

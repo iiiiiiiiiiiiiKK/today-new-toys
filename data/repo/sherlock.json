@@ -1,7 +1,7 @@
 {
   "slug": "sherlock",
   "repoInput": "sherlock-project/sherlock",
-  "fetchedAt": "2026-12-18T06:38:26.444Z",
+  "fetchedAt": "2026-12-19T06:14:56.033Z",
   "github": {
     "owner": "sherlock-project",
     "name": "sherlock",
@@ -9,9 +9,9 @@
     "url": "https://github.com/sherlock-project/sherlock",
     "homepage": "https://sherlockproject.org",
     "description": "Hunt down social media accounts by username across social networks",
-    "stars": 123319,
-    "forks": 13985,
-    "openIssues": 457,
+    "stars": 123401,
+    "forks": 14005,
+    "openIssues": 458,
     "language": "Python",
     "topics": [
       "cli",
@@ -37,9 +37,9 @@
       "url": null
     },
     "createdAt": "2018-12-24T14:30:48Z",
-    "pushedAt": "2026-12-18T04:13:15Z",
+    "pushedAt": "2026-12-19T05:12:15Z",
     "archived": false,
-    "fetchedAt": "2026-12-18T06:38:26.444Z",
+    "fetchedAt": "2026-12-19T06:14:56.033Z",
     "source": "api",
     "warnings": []
   },
@@ -54,14 +54,14 @@
       1,
       2,
       0,
-      1,
-      1,
+      2,
+      0,
       1,
       2,
       1,
       0,
-      2,
-      1,
+      3,
+      0,
       12,
       0,
       4,
@@ -97,12 +97,12 @@
       1,
       4,
       0,
-      0
+      2
     ],
-    "commits52w": 64,
-    "commits4w": 5,
-    "commits1w": 0,
-    "fetchedAt": "2026-12-18T06:38:26.901Z"
+    "commits52w": 66,
+    "commits4w": 7,
+    "commits1w": 2,
+    "fetchedAt": "2026-12-19T06:14:56.451Z"
   },
   "releases": [
     {
