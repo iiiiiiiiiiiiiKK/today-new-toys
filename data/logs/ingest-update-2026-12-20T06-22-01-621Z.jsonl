@@ -1,0 +1,597 @@
+{"at":"2026-12-20T06:22:01.621Z","event":"run_start","name":"ingest-update","startedAt":"2026-12-20T06:22:01.621Z","cwd":"/home/runner/work/today-new-toys/today-new-toys","node":"v20.20.2"}
+{"at":"2026-12-20T06:22:02.043Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/rohitg00/ai-engineering-from-scratch","status":200,"remaining":4997,"ms":414}
+{"at":"2026-12-20T06:22:02.280Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/rohitg00/ai-engineering-from-scratch/readme","status":200,"remaining":4999,"ms":237}
+{"at":"2026-12-20T06:22:02.422Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/rohitg00/ai-engineering-from-scratch/stats/participation","status":200,"remaining":4998,"ms":139}
+{"at":"2026-12-20T06:22:02.543Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/rohitg00/ai-engineering-from-scratch/commits?per_page=1","status":200,"remaining":4997,"ms":258}
+{"at":"2026-12-20T06:22:02.666Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/rohitg00/ai-engineering-from-scratch/releases?per_page=5","status":200,"remaining":4996,"ms":383}
+{"at":"2026-12-20T06:22:02.672Z","event":"saved","detail":"ai-engineering-from-scratch ★83696 MIT README=68623 字","level":"info"}
+{"at":"2026-12-20T06:22:02.968Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/tt-a1i/archify","status":200,"remaining":4996,"ms":294}
+{"at":"2026-12-20T06:22:03.180Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/tt-a1i/archify/readme","status":200,"remaining":4995,"ms":212}
+{"at":"2026-12-20T06:22:03.329Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/tt-a1i/archify/stats/participation","status":200,"remaining":4994,"ms":148}
+{"at":"2026-12-20T06:22:03.399Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/tt-a1i/archify/commits?per_page=1","status":200,"remaining":4992,"ms":217}
+{"at":"2026-12-20T06:22:03.428Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/tt-a1i/archify/releases?per_page=5","status":200,"remaining":4993,"ms":247}
+{"at":"2026-12-20T06:22:03.428Z","event":"saved","detail":"archify ★112480 Apache-2.0 README=28782 字","level":"info"}
+{"at":"2026-12-20T06:22:03.745Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/Significant-Gravitas/AutoGPT","status":200,"remaining":4995,"ms":316}
+{"at":"2026-12-20T06:22:03.941Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/Significant-Gravitas/AutoGPT/readme","status":200,"remaining":4991,"ms":196}
+{"at":"2026-12-20T06:22:04.097Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/Significant-Gravitas/AutoGPT/stats/participation","status":200,"remaining":4990,"ms":156}
+{"at":"2026-12-20T06:22:04.182Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/Significant-Gravitas/AutoGPT/commits?per_page=1","status":200,"remaining":4988,"ms":239}
+{"at":"2026-12-20T06:22:04.199Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/Significant-Gravitas/AutoGPT/releases?per_page=5","status":200,"remaining":4989,"ms":258}
+{"at":"2026-12-20T06:22:04.199Z","event":"saved","detail":"autogpt ★188628 无 SPDX 许可证 README=4994 字","level":"info"}
+{"at":"2026-12-20T06:22:04.548Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/biomejs/biome","status":200,"remaining":4994,"ms":349}
+{"at":"2026-12-20T06:22:04.735Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/biomejs/biome/readme","status":200,"remaining":4987,"ms":187}
+{"at":"2026-12-20T06:22:04.886Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/biomejs/biome/stats/participation","status":200,"remaining":4986,"ms":151}
+{"at":"2026-12-20T06:22:04.984Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/biomejs/biome/commits?per_page=1","status":200,"remaining":4984,"ms":248}
+{"at":"2026-12-20T06:22:05.070Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/biomejs/biome/releases?per_page=5","status":200,"remaining":4985,"ms":334}
+{"at":"2026-12-20T06:22:05.070Z","event":"saved","detail":"biome ★26420 Apache-2.0 README=4962 字","level":"info"}
+{"at":"2026-12-20T06:22:05.427Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/DavidHDev/canvas-ui","status":200,"remaining":4993,"ms":356}
+{"at":"2026-12-20T06:22:05.615Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/DavidHDev/canvas-ui/readme","status":200,"remaining":4983,"ms":188}
+{"at":"2026-12-20T06:22:05.788Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/DavidHDev/canvas-ui/commits?per_page=1","status":200,"remaining":4981,"ms":172}
+{"at":"2026-12-20T06:22:05.807Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/DavidHDev/canvas-ui/stats/participation","status":200,"remaining":4982,"ms":192}
+{"at":"2026-12-20T06:22:05.824Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/DavidHDev/canvas-ui/releases?per_page=5","status":200,"remaining":4980,"ms":209}
+{"at":"2026-12-20T06:22:05.825Z","event":"saved","detail":"canvas-ui ★5993 无 SPDX 许可证 README=12985 字","level":"info"}
+{"at":"2026-12-20T06:22:06.143Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/ccxt/ccxt","status":200,"remaining":4992,"ms":318}
+{"at":"2026-12-20T06:22:06.345Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/ccxt/ccxt/readme","status":200,"remaining":4979,"ms":202}
+{"at":"2026-12-20T06:22:06.494Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/ccxt/ccxt/stats/participation","status":200,"remaining":4978,"ms":147}
+{"at":"2026-12-20T06:22:06.555Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/ccxt/ccxt/commits?per_page=1","status":200,"remaining":4977,"ms":207}
+{"at":"2026-12-20T06:22:06.596Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/ccxt/ccxt/releases?per_page=5","status":200,"remaining":4976,"ms":249}
+{"at":"2026-12-20T06:22:06.596Z","event":"saved","detail":"ccxt ★45284 MIT README=65185 字","level":"info"}
+{"at":"2026-12-20T06:22:07.022Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/luongnv89/claude-howto","status":200,"remaining":4991,"ms":425}
+{"at":"2026-12-20T06:22:07.230Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/luongnv89/claude-howto/readme","status":200,"remaining":4975,"ms":208}
+{"at":"2026-12-20T06:22:07.379Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/luongnv89/claude-howto/stats/participation","status":200,"remaining":4974,"ms":148}
+{"at":"2026-12-20T06:22:07.448Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/luongnv89/claude-howto/commits?per_page=1","status":200,"remaining":4972,"ms":217}
+{"at":"2026-12-20T06:22:07.508Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/luongnv89/claude-howto/releases?per_page=5","status":200,"remaining":4973,"ms":277}
+{"at":"2026-12-20T06:22:07.508Z","event":"saved","detail":"claude-howto ★48070 MIT README=20923 字","level":"info"}
+{"at":"2026-12-20T06:22:07.792Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/coollabsio/coolify","status":200,"remaining":4990,"ms":284}
+{"at":"2026-12-20T06:22:07.973Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/coollabsio/coolify/readme","status":200,"remaining":4971,"ms":181}
+{"at":"2026-12-20T06:22:08.123Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/coollabsio/coolify/stats/participation","status":200,"remaining":4970,"ms":149}
+{"at":"2026-12-20T06:22:08.184Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/coollabsio/coolify/commits?per_page=1","status":200,"remaining":4968,"ms":210}
+{"at":"2026-12-20T06:22:08.228Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/coollabsio/coolify/releases?per_page=5","status":200,"remaining":4969,"ms":254}
+{"at":"2026-12-20T06:22:08.229Z","event":"saved","detail":"coolify ★68477 Apache-2.0 README=5745 字","level":"info"}
+{"at":"2026-12-20T06:22:08.537Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/PKUFlyingPig/cs-self-learning","status":200,"remaining":4989,"ms":308}
+{"at":"2026-12-20T06:22:08.737Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/PKUFlyingPig/cs-self-learning/readme","status":200,"remaining":4967,"ms":200}
+{"at":"2026-12-20T06:22:08.907Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/PKUFlyingPig/cs-self-learning/stats/participation","status":200,"remaining":4966,"ms":170}
+{"at":"2026-12-20T06:22:08.938Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/PKUFlyingPig/cs-self-learning/commits?per_page=1","status":200,"remaining":4965,"ms":200}
+{"at":"2026-12-20T06:22:08.973Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/PKUFlyingPig/cs-self-learning/releases?per_page=5","status":200,"remaining":4964,"ms":236}
+{"at":"2026-12-20T06:22:08.974Z","event":"saved","detail":"cs-self-learning ★77108 MIT README=1431 字","level":"info"}
+{"at":"2026-12-20T06:22:09.287Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/css-doodle/css-doodle","status":200,"remaining":4988,"ms":313}
+{"at":"2026-12-20T06:22:09.478Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/css-doodle/css-doodle/readme","status":200,"remaining":4963,"ms":191}
+{"at":"2026-12-20T06:22:09.695Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/css-doodle/css-doodle/commits?per_page=1","status":200,"remaining":4961,"ms":216}
+{"at":"2026-12-20T06:22:09.723Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/css-doodle/css-doodle/stats/participation","status":200,"remaining":4962,"ms":245}
+{"at":"2026-12-20T06:22:09.748Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/css-doodle/css-doodle/releases?per_page=5","status":200,"remaining":4960,"ms":269}
+{"at":"2026-12-20T06:22:09.749Z","event":"saved","detail":"css-doodle ★6106 MIT README=1553 字","level":"info"}
+{"at":"2026-12-20T06:22:10.147Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/d3/d3","status":200,"remaining":4987,"ms":398}
+{"at":"2026-12-20T06:22:10.325Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/d3/d3/readme","status":200,"remaining":4959,"ms":177}
+{"at":"2026-12-20T06:22:10.513Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/d3/d3/stats/participation","status":200,"remaining":4956,"ms":188}
+{"at":"2026-12-20T06:22:10.536Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/d3/d3/commits?per_page=1","status":200,"remaining":4957,"ms":210}
+{"at":"2026-12-20T06:22:10.571Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/d3/d3/releases?per_page=5","status":200,"remaining":4958,"ms":246}
+{"at":"2026-12-20T06:22:10.572Z","event":"saved","detail":"d3 ★114168 ISC README=594 字","level":"info"}
+{"at":"2026-12-20T06:22:10.905Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/cathrynlavery/diagram-design","status":200,"remaining":4986,"ms":333}
+{"at":"2026-12-20T06:22:11.089Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/cathrynlavery/diagram-design/readme","status":200,"remaining":4955,"ms":184}
+{"at":"2026-12-20T06:22:11.258Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/cathrynlavery/diagram-design/releases?per_page=5","status":200,"remaining":4954,"ms":167}
+{"at":"2026-12-20T06:22:11.260Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/cathrynlavery/diagram-design/stats/participation","status":200,"remaining":4952,"ms":169}
+{"at":"2026-12-20T06:22:11.279Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/cathrynlavery/diagram-design/commits?per_page=1","status":200,"remaining":4953,"ms":187}
+{"at":"2026-12-20T06:22:11.279Z","event":"saved","detail":"diagram-design ★83066 MIT README=39230 字","level":"info"}
+{"at":"2026-12-20T06:22:11.595Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/dicebear/dicebear","status":200,"remaining":4985,"ms":315}
+{"at":"2026-12-20T06:22:11.782Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/dicebear/dicebear/readme","status":200,"remaining":4951,"ms":187}
+{"at":"2026-12-20T06:22:11.979Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/dicebear/dicebear/commits?per_page=1","status":200,"remaining":4949,"ms":196}
+{"at":"2026-12-20T06:22:12.002Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/dicebear/dicebear/stats/participation","status":200,"remaining":4950,"ms":220}
+{"at":"2026-12-20T06:22:12.296Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/dicebear/dicebear/releases?per_page=5","status":200,"remaining":4948,"ms":513}
+{"at":"2026-12-20T06:22:12.297Z","event":"saved","detail":"dicebear ★10318 MIT README=3648 字","level":"info"}
+{"at":"2026-12-20T06:22:12.579Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/louislam/dockge","status":200,"remaining":4984,"ms":282}
+{"at":"2026-12-20T06:22:12.755Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/louislam/dockge/readme","status":200,"remaining":4947,"ms":176}
+{"at":"2026-12-20T06:22:12.920Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/louislam/dockge/stats/participation","status":200,"remaining":4946,"ms":164}
+{"at":"2026-12-20T06:22:12.957Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/louislam/dockge/commits?per_page=1","status":200,"remaining":4945,"ms":201}
+{"at":"2026-12-20T06:22:13.007Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/louislam/dockge/releases?per_page=5","status":200,"remaining":4944,"ms":251}
+{"at":"2026-12-20T06:22:13.007Z","event":"saved","detail":"dockge ★25040 MIT README=4333 字","level":"info"}
+{"at":"2026-12-20T06:22:13.302Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/Ebony-Vinyl/dsh-our-free-model","status":200,"remaining":4983,"ms":295}
+{"at":"2026-12-20T06:22:13.520Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/Ebony-Vinyl/dsh-our-free-model/readme","status":200,"remaining":4943,"ms":218}
+{"at":"2026-12-20T06:22:13.666Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/Ebony-Vinyl/dsh-our-free-model/stats/participation","status":200,"remaining":4941,"ms":145}
+{"at":"2026-12-20T06:22:13.707Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/Ebony-Vinyl/dsh-our-free-model/commits?per_page=1","status":200,"remaining":4940,"ms":186}
+{"at":"2026-12-20T06:22:13.751Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/Ebony-Vinyl/dsh-our-free-model/releases?per_page=5","status":200,"remaining":4942,"ms":230}
+{"at":"2026-12-20T06:22:13.751Z","event":"saved","detail":"dsh-our-free-model ★100058 无 SPDX 许可证 README=8683 字","level":"info"}
+{"at":"2026-12-20T06:22:14.052Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/affaan-m/ECC","status":200,"remaining":4982,"ms":301}
+{"at":"2026-12-20T06:22:14.229Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/affaan-m/ECC/readme","status":200,"remaining":4939,"ms":177}
+{"at":"2026-12-20T06:22:14.399Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/affaan-m/ECC/stats/participation","status":200,"remaining":4937,"ms":169}
+{"at":"2026-12-20T06:22:14.434Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/affaan-m/ECC/releases?per_page=5","status":200,"remaining":4938,"ms":203}
+{"at":"2026-12-20T06:22:14.455Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/affaan-m/ECC/commits?per_page=1","status":200,"remaining":4936,"ms":224}
+{"at":"2026-12-20T06:22:14.455Z","event":"saved","detail":"ecc ★325263 MIT README=76892 字","level":"info"}
+{"at":"2026-12-20T06:22:14.835Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/apache/echarts","status":200,"remaining":4981,"ms":379}
+{"at":"2026-12-20T06:22:15.015Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/apache/echarts/readme","status":200,"remaining":4935,"ms":180}
+{"at":"2026-12-20T06:22:15.189Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/apache/echarts/stats/participation","status":200,"remaining":4933,"ms":174}
+{"at":"2026-12-20T06:22:15.221Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/apache/echarts/commits?per_page=1","status":200,"remaining":4932,"ms":206}
+{"at":"2026-12-20T06:22:15.235Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/apache/echarts/releases?per_page=5","status":200,"remaining":4934,"ms":220}
+{"at":"2026-12-20T06:22:15.235Z","event":"saved","detail":"echarts ★67993 Apache-2.0 README=1750 字","level":"info"}
+{"at":"2026-12-20T06:22:15.741Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/m3y54m/Embedded-Engineering-Roadmap","status":200,"remaining":4980,"ms":505}
+{"at":"2026-12-20T06:22:15.930Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/m3y54m/Embedded-Engineering-Roadmap/readme","status":200,"remaining":4931,"ms":189}
+{"at":"2026-12-20T06:22:16.112Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/m3y54m/Embedded-Engineering-Roadmap/commits?per_page=1","status":200,"remaining":4930,"ms":178}
+{"at":"2026-12-20T06:22:16.144Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/m3y54m/Embedded-Engineering-Roadmap/stats/participation","status":200,"remaining":4928,"ms":211}
+{"at":"2026-12-20T06:22:16.208Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/m3y54m/Embedded-Engineering-Roadmap/releases?per_page=5","status":200,"remaining":4929,"ms":275}
+{"at":"2026-12-20T06:22:16.208Z","event":"saved","detail":"embedded-engineering-roadmap ★14179 CC-BY-SA-4.0 README=84229 字","level":"info"}
+{"at":"2026-12-20T06:22:16.530Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/justcallmekoko/ESP32Marauder","status":200,"remaining":4979,"ms":321}
+{"at":"2026-12-20T06:22:16.756Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/justcallmekoko/ESP32Marauder/readme","status":200,"remaining":4927,"ms":225}
+{"at":"2026-12-20T06:22:16.904Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/justcallmekoko/ESP32Marauder/stats/participation","status":200,"remaining":4926,"ms":148}
+{"at":"2026-12-20T06:22:17.011Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/justcallmekoko/ESP32Marauder/commits?per_page=1","status":200,"remaining":4924,"ms":254}
+{"at":"2026-12-20T06:22:17.082Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/justcallmekoko/ESP32Marauder/releases?per_page=5","status":200,"remaining":4925,"ms":325}
+{"at":"2026-12-20T06:22:17.082Z","event":"saved","detail":"esp32marauder ★13489 无 SPDX 许可证 README=1300 字","level":"info"}
+{"at":"2026-12-20T06:22:17.421Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/espanso/espanso","status":200,"remaining":4978,"ms":338}
+{"at":"2026-12-20T06:22:17.602Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/espanso/espanso/readme","status":200,"remaining":4923,"ms":181}
+{"at":"2026-12-20T06:22:17.780Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/espanso/espanso/stats/participation","status":200,"remaining":4922,"ms":178}
+{"at":"2026-12-20T06:22:17.811Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/espanso/espanso/commits?per_page=1","status":200,"remaining":4921,"ms":208}
+{"at":"2026-12-20T06:22:17.855Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/espanso/espanso/releases?per_page=5","status":200,"remaining":4920,"ms":252}
+{"at":"2026-12-20T06:22:17.855Z","event":"saved","detail":"espanso ★14981 GPL-3.0 README=2602 字","level":"info"}
+{"at":"2026-12-20T06:22:18.208Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/esphome/esphome","status":200,"remaining":4977,"ms":352}
+{"at":"2026-12-20T06:22:18.387Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/esphome/esphome/readme","status":200,"remaining":4919,"ms":179}
+{"at":"2026-12-20T06:22:18.548Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/esphome/esphome/stats/participation","status":200,"remaining":4918,"ms":160}
+{"at":"2026-12-20T06:22:18.621Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/esphome/esphome/commits?per_page=1","status":200,"remaining":4917,"ms":233}
+{"at":"2026-12-20T06:22:18.622Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/esphome/esphome/releases?per_page=5","status":200,"remaining":4916,"ms":234}
+{"at":"2026-12-20T06:22:18.623Z","event":"saved","detail":"esphome ★12325 无 SPDX 许可证 README=100 字","level":"info"}
+{"at":"2026-12-20T06:22:18.976Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/ethereumbook/ethereumbook","status":200,"remaining":4976,"ms":353}
+{"at":"2026-12-20T06:22:19.181Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/ethereumbook/ethereumbook/readme","status":200,"remaining":4915,"ms":205}
+{"at":"2026-12-20T06:22:19.394Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/ethereumbook/ethereumbook/stats/participation","status":200,"remaining":4914,"ms":213}
+{"at":"2026-12-20T06:22:19.417Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/ethereumbook/ethereumbook/commits?per_page=1","status":200,"remaining":4913,"ms":236}
+{"at":"2026-12-20T06:22:19.499Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/ethereumbook/ethereumbook/releases?per_page=5","status":200,"remaining":4912,"ms":318}
+{"at":"2026-12-20T06:22:19.503Z","event":"saved","detail":"ethereumbook ★21555 无 SPDX 许可证 README=860 字","level":"info"}
+{"at":"2026-12-20T06:22:19.854Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/evidence-dev/evidence","status":200,"remaining":4975,"ms":351}
+{"at":"2026-12-20T06:22:20.088Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/evidence-dev/evidence/readme","status":200,"remaining":4911,"ms":234}
+{"at":"2026-12-20T06:22:20.272Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/evidence-dev/evidence/commits?per_page=1","status":200,"remaining":4910,"ms":183}
+{"at":"2026-12-20T06:22:20.286Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/evidence-dev/evidence/stats/participation","status":200,"remaining":4908,"ms":198}
+{"at":"2026-12-20T06:22:20.304Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/evidence-dev/evidence/releases?per_page=5","status":200,"remaining":4909,"ms":215}
+{"at":"2026-12-20T06:22:20.312Z","event":"saved","detail":"evidence ★7206 MIT README=931 字","level":"info"}
+{"at":"2026-12-20T06:22:20.644Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/excalidraw/excalidraw","status":200,"remaining":4974,"ms":331}
+{"at":"2026-12-20T06:22:20.833Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/excalidraw/excalidraw/readme","status":200,"remaining":4907,"ms":189}
+{"at":"2026-12-20T06:22:20.993Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/excalidraw/excalidraw/stats/participation","status":200,"remaining":4906,"ms":160}
+{"at":"2026-12-20T06:22:21.046Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/excalidraw/excalidraw/commits?per_page=1","status":200,"remaining":4905,"ms":213}
+{"at":"2026-12-20T06:22:21.070Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/excalidraw/excalidraw/releases?per_page=5","status":200,"remaining":4904,"ms":237}
+{"at":"2026-12-20T06:22:21.070Z","event":"saved","detail":"excalidraw ★137699 MIT README=5388 字","level":"info"}
+{"at":"2026-12-20T06:22:21.402Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/files-community/Files","status":200,"remaining":4973,"ms":332}
+{"at":"2026-12-20T06:22:21.582Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/files-community/Files/readme","status":200,"remaining":4903,"ms":180}
+{"at":"2026-12-20T06:22:21.730Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/files-community/Files/stats/participation","status":200,"remaining":4902,"ms":148}
+{"at":"2026-12-20T06:22:21.788Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/files-community/Files/commits?per_page=1","status":200,"remaining":4901,"ms":205}
+{"at":"2026-12-20T06:22:21.817Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/files-community/Files/releases?per_page=5","status":200,"remaining":4900,"ms":234}
+{"at":"2026-12-20T06:22:21.818Z","event":"saved","detail":"files ★47393 MIT README=1386 字","level":"info"}
+{"at":"2026-12-20T06:22:22.104Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/firecrawl/firecrawl","status":200,"remaining":4972,"ms":286}
+{"at":"2026-12-20T06:22:22.301Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/firecrawl/firecrawl/readme","status":200,"remaining":4899,"ms":197}
+{"at":"2026-12-20T06:22:22.455Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/firecrawl/firecrawl/stats/participation","status":200,"remaining":4898,"ms":154}
+{"at":"2026-12-20T06:22:22.500Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/firecrawl/firecrawl/commits?per_page=1","status":200,"remaining":4897,"ms":199}
+{"at":"2026-12-20T06:22:22.540Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/firecrawl/firecrawl/releases?per_page=5","status":200,"remaining":4896,"ms":239}
+{"at":"2026-12-20T06:22:22.540Z","event":"saved","detail":"firecrawl ★222067 AGPL-3.0 README=9587 字","level":"info"}
+{"at":"2026-12-20T06:22:22.846Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/firstcontributions/first-contributions","status":200,"remaining":4971,"ms":306}
+{"at":"2026-12-20T06:22:23.018Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/firstcontributions/first-contributions/readme","status":200,"remaining":4895,"ms":172}
+{"at":"2026-12-20T06:22:23.164Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/firstcontributions/first-contributions/stats/participation","status":200,"remaining":4893,"ms":146}
+{"at":"2026-12-20T06:22:23.185Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/firstcontributions/first-contributions/releases?per_page=5","status":200,"remaining":4894,"ms":166}
+{"at":"2026-12-20T06:22:23.245Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/firstcontributions/first-contributions/commits?per_page=1","status":200,"remaining":4892,"ms":226}
+{"at":"2026-12-20T06:22:23.245Z","event":"saved","detail":"first-contributions ★57236 MIT README=6195 字","level":"info"}
+{"at":"2026-12-20T06:22:23.590Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/flipperdevices/flipperzero-firmware","status":200,"remaining":4970,"ms":345}
+{"at":"2026-12-20T06:22:23.782Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/flipperdevices/flipperzero-firmware/readme","status":200,"remaining":4891,"ms":192}
+{"at":"2026-12-20T06:22:23.915Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/flipperdevices/flipperzero-firmware/stats/participation","status":200,"remaining":4889,"ms":132}
+{"at":"2026-12-20T06:22:23.985Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/flipperdevices/flipperzero-firmware/commits?per_page=1","status":200,"remaining":4888,"ms":202}
+{"at":"2026-12-20T06:22:24.003Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/flipperdevices/flipperzero-firmware/releases?per_page=5","status":200,"remaining":4890,"ms":220}
+{"at":"2026-12-20T06:22:24.003Z","event":"saved","detail":"flipper-zero ★17217 GPL-3.0 README=4652 字","level":"info"}
+{"at":"2026-12-20T06:22:24.335Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/foundry-rs/foundry","status":200,"remaining":4969,"ms":331}
+{"at":"2026-12-20T06:22:24.531Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/foundry-rs/foundry/readme","status":200,"remaining":4887,"ms":196}
+{"at":"2026-12-20T06:22:24.728Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/foundry-rs/foundry/commits?per_page=1","status":200,"remaining":4885,"ms":197}
+{"at":"2026-12-20T06:22:24.858Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/foundry-rs/foundry/releases?per_page=5","status":200,"remaining":4884,"ms":327}
+{"at":"2026-12-20T06:22:24.983Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/foundry-rs/foundry/stats/participation","status":200,"remaining":4886,"ms":452}
+{"at":"2026-12-20T06:22:24.983Z","event":"saved","detail":"foundry ★10815 Apache-2.0 README=3206 字","level":"info"}
+{"at":"2026-12-20T06:22:25.349Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/ethereum/go-ethereum","status":200,"remaining":4968,"ms":366}
+{"at":"2026-12-20T06:22:25.546Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/ethereum/go-ethereum/readme","status":200,"remaining":4883,"ms":197}
+{"at":"2026-12-20T06:22:25.683Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/ethereum/go-ethereum/stats/participation","status":200,"remaining":4882,"ms":136}
+{"at":"2026-12-20T06:22:25.736Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/ethereum/go-ethereum/commits?per_page=1","status":200,"remaining":4881,"ms":189}
+{"at":"2026-12-20T06:22:25.761Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/ethereum/go-ethereum/releases?per_page=5","status":200,"remaining":4880,"ms":214}
+{"at":"2026-12-20T06:22:25.761Z","event":"saved","detail":"go-ethereum ★51510 LGPL-3.0 README=13075 字","level":"info"}
+{"at":"2026-12-20T06:22:26.091Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/grafana/grafana","status":200,"remaining":4967,"ms":329}
+{"at":"2026-12-20T06:22:26.271Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/grafana/grafana/readme","status":200,"remaining":4879,"ms":179}
+{"at":"2026-12-20T06:22:26.431Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/grafana/grafana/stats/participation","status":200,"remaining":4876,"ms":160}
+{"at":"2026-12-20T06:22:26.480Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/grafana/grafana/commits?per_page=1","status":200,"remaining":4878,"ms":208}
+{"at":"2026-12-20T06:22:26.530Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/grafana/grafana/releases?per_page=5","status":200,"remaining":4877,"ms":258}
+{"at":"2026-12-20T06:22:26.530Z","event":"saved","detail":"grafana ★78623 AGPL-3.0 README=2165 字","level":"info"}
+{"at":"2026-12-20T06:22:26.840Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/Graphify-Labs/graphify","status":200,"remaining":4966,"ms":309}
+{"at":"2026-12-20T06:22:27.010Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/Graphify-Labs/graphify/readme","status":200,"remaining":4875,"ms":170}
+{"at":"2026-12-20T06:22:27.159Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/Graphify-Labs/graphify/stats/participation","status":200,"remaining":4874,"ms":148}
+{"at":"2026-12-20T06:22:27.191Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/Graphify-Labs/graphify/commits?per_page=1","status":200,"remaining":4873,"ms":179}
+{"at":"2026-12-20T06:22:27.286Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/Graphify-Labs/graphify/releases?per_page=5","status":200,"remaining":4872,"ms":275}
+{"at":"2026-12-20T06:22:27.286Z","event":"saved","detail":"graphify ★162911 Apache-2.0 README=31682 字","level":"info"}
+{"at":"2026-12-20T06:22:27.628Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/GraphiteEditor/Graphite","status":200,"remaining":4965,"ms":341}
+{"at":"2026-12-20T06:22:27.806Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/GraphiteEditor/Graphite/readme","status":200,"remaining":4871,"ms":178}
+{"at":"2026-12-20T06:22:27.998Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/GraphiteEditor/Graphite/releases?per_page=5","status":200,"remaining":4870,"ms":192}
+{"at":"2026-12-20T06:22:28.022Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/GraphiteEditor/Graphite/stats/participation","status":200,"remaining":4868,"ms":216}
+{"at":"2026-12-20T06:22:28.022Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/GraphiteEditor/Graphite/commits?per_page=1","status":200,"remaining":4868,"ms":216}
+{"at":"2026-12-20T06:22:28.023Z","event":"saved","detail":"graphite ★28294 Apache-2.0 README=2471 字","level":"info"}
+{"at":"2026-12-20T06:22:28.404Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/datawhalechina/hello-agents","status":200,"remaining":4964,"ms":381}
+{"at":"2026-12-20T06:22:28.588Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/datawhalechina/hello-agents/readme","status":200,"remaining":4867,"ms":184}
+{"at":"2026-12-20T06:22:28.752Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/datawhalechina/hello-agents/stats/participation","status":200,"remaining":4864,"ms":164}
+{"at":"2026-12-20T06:22:28.809Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/datawhalechina/hello-agents/commits?per_page=1","status":200,"remaining":4865,"ms":220}
+{"at":"2026-12-20T06:22:28.822Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/datawhalechina/hello-agents/releases?per_page=5","status":200,"remaining":4866,"ms":234}
+{"at":"2026-12-20T06:22:28.822Z","event":"saved","detail":"hello-agents ★90238 无 SPDX 许可证 README=8127 字","level":"info"}
+{"at":"2026-12-20T06:22:29.125Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/NousResearch/hermes-agent","status":200,"remaining":4963,"ms":302}
+{"at":"2026-12-20T06:22:29.326Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/NousResearch/hermes-agent/readme","status":200,"remaining":4863,"ms":201}
+{"at":"2026-12-20T06:22:29.491Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/NousResearch/hermes-agent/stats/participation","status":200,"remaining":4861,"ms":164}
+{"at":"2026-12-20T06:22:29.570Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/NousResearch/hermes-agent/commits?per_page=1","status":200,"remaining":4860,"ms":243}
+{"at":"2026-12-20T06:22:29.582Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/NousResearch/hermes-agent/releases?per_page=5","status":200,"remaining":4862,"ms":255}
+{"at":"2026-12-20T06:22:29.582Z","event":"saved","detail":"hermes-agent ★274652 无 SPDX 许可证 README=11678 字","level":"info"}
+{"at":"2026-12-20T06:22:29.906Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/hoppscotch/hoppscotch","status":200,"remaining":4962,"ms":324}
+{"at":"2026-12-20T06:22:30.073Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/hoppscotch/hoppscotch/readme","status":200,"remaining":4859,"ms":167}
+{"at":"2026-12-20T06:22:30.220Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/hoppscotch/hoppscotch/stats/participation","status":200,"remaining":4858,"ms":146}
+{"at":"2026-12-20T06:22:30.281Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/hoppscotch/hoppscotch/commits?per_page=1","status":200,"remaining":4856,"ms":207}
+{"at":"2026-12-20T06:22:30.336Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/hoppscotch/hoppscotch/releases?per_page=5","status":200,"remaining":4857,"ms":262}
+{"at":"2026-12-20T06:22:30.336Z","event":"saved","detail":"hoppscotch ★81173 MIT README=7859 字","level":"info"}
+{"at":"2026-12-20T06:22:30.702Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/hummingbot/hummingbot","status":200,"remaining":4961,"ms":365}
+{"at":"2026-12-20T06:22:30.864Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/hummingbot/hummingbot/readme","status":200,"remaining":4855,"ms":162}
+{"at":"2026-12-20T06:22:31.015Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/hummingbot/hummingbot/stats/participation","status":200,"remaining":4854,"ms":149}
+{"at":"2026-12-20T06:22:31.072Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/hummingbot/hummingbot/commits?per_page=1","status":200,"remaining":4853,"ms":205}
+{"at":"2026-12-20T06:22:31.101Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/hummingbot/hummingbot/releases?per_page=5","status":200,"remaining":4852,"ms":234}
+{"at":"2026-12-20T06:22:31.102Z","event":"saved","detail":"hummingbot ★21798 Apache-2.0 README=9944 字","level":"info"}
+{"at":"2026-12-20T06:22:31.380Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/ayghri/i-have-adhd","status":200,"remaining":4960,"ms":278}
+{"at":"2026-12-20T06:22:31.539Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/ayghri/i-have-adhd/readme","status":200,"remaining":4851,"ms":159}
+{"at":"2026-12-20T06:22:31.676Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/ayghri/i-have-adhd/stats/participation","status":200,"remaining":4849,"ms":137}
+{"at":"2026-12-20T06:22:31.741Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/ayghri/i-have-adhd/commits?per_page=1","status":200,"remaining":4850,"ms":201}
+{"at":"2026-12-20T06:22:31.747Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/ayghri/i-have-adhd/releases?per_page=5","status":200,"remaining":4848,"ms":207}
+{"at":"2026-12-20T06:22:31.748Z","event":"saved","detail":"i-have-adhd ★67163 MIT README=2352 字","level":"info"}
+{"at":"2026-12-20T06:22:32.075Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/immich-app/immich","status":200,"remaining":4959,"ms":327}
+{"at":"2026-12-20T06:22:32.269Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/immich-app/immich/readme","status":200,"remaining":4847,"ms":193}
+{"at":"2026-12-20T06:22:32.418Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/immich-app/immich/stats/participation","status":200,"remaining":4846,"ms":149}
+{"at":"2026-12-20T06:22:32.474Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/immich-app/immich/commits?per_page=1","status":200,"remaining":4845,"ms":205}
+{"at":"2026-12-20T06:22:32.563Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/immich-app/immich/releases?per_page=5","status":200,"remaining":4844,"ms":294}
+{"at":"2026-12-20T06:22:32.563Z","event":"saved","detail":"immich ★122459 AGPL-3.0 README=3011 字","level":"info"}
+{"at":"2026-12-20T06:22:32.894Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/CorentinTh/it-tools","status":200,"remaining":4958,"ms":331}
+{"at":"2026-12-20T06:22:33.063Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/CorentinTh/it-tools/readme","status":200,"remaining":4843,"ms":169}
+{"at":"2026-12-20T06:22:33.225Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/CorentinTh/it-tools/stats/participation","status":200,"remaining":4841,"ms":162}
+{"at":"2026-12-20T06:22:33.246Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/CorentinTh/it-tools/commits?per_page=1","status":200,"remaining":4842,"ms":182}
+{"at":"2026-12-20T06:22:33.281Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/CorentinTh/it-tools/releases?per_page=5","status":200,"remaining":4840,"ms":217}
+{"at":"2026-12-20T06:22:33.281Z","event":"saved","detail":"it-tools ★41532 GPL-3.0 README=2083 字","level":"info"}
+{"at":"2026-12-20T06:22:33.630Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/karakeep-app/karakeep","status":200,"remaining":4957,"ms":349}
+{"at":"2026-12-20T06:22:33.824Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/karakeep-app/karakeep/readme","status":200,"remaining":4839,"ms":194}
+{"at":"2026-12-20T06:22:34.007Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/karakeep-app/karakeep/stats/participation","status":200,"remaining":4836,"ms":182}
+{"at":"2026-12-20T06:22:34.028Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/karakeep-app/karakeep/commits?per_page=1","status":200,"remaining":4838,"ms":203}
+{"at":"2026-12-20T06:22:34.048Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/karakeep-app/karakeep/releases?per_page=5","status":200,"remaining":4837,"ms":223}
+{"at":"2026-12-20T06:22:34.048Z","event":"saved","detail":"karakeep ★31323 AGPL-3.0 README=5620 字","level":"info"}
+{"at":"2026-12-20T06:22:34.334Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/shareAI-lab/learn-claude-code","status":200,"remaining":4956,"ms":286}
+{"at":"2026-12-20T06:22:34.572Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/shareAI-lab/learn-claude-code/readme","status":200,"remaining":4835,"ms":238}
+{"at":"2026-12-20T06:22:34.720Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/shareAI-lab/learn-claude-code/stats/participation","status":200,"remaining":4832,"ms":147}
+{"at":"2026-12-20T06:22:34.749Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/shareAI-lab/learn-claude-code/releases?per_page=5","status":200,"remaining":4834,"ms":176}
+{"at":"2026-12-20T06:22:34.852Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/shareAI-lab/learn-claude-code/commits?per_page=1","status":200,"remaining":4833,"ms":279}
+{"at":"2026-12-20T06:22:34.852Z","event":"saved","detail":"learn-claude-code ★81836 MIT README=16331 字","level":"info"}
+{"at":"2026-12-20T06:22:35.187Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/pcottle/learnGitBranching","status":200,"remaining":4955,"ms":335}
+{"at":"2026-12-20T06:22:35.392Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/pcottle/learnGitBranching/readme","status":200,"remaining":4831,"ms":205}
+{"at":"2026-12-20T06:22:35.577Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/pcottle/learnGitBranching/commits?per_page=1","status":200,"remaining":4829,"ms":184}
+{"at":"2026-12-20T06:22:35.640Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/pcottle/learnGitBranching/releases?per_page=5","status":200,"remaining":4830,"ms":247}
+{"at":"2026-12-20T06:22:35.644Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/pcottle/learnGitBranching/stats/participation","status":200,"remaining":4828,"ms":251}
+{"at":"2026-12-20T06:22:35.645Z","event":"saved","detail":"learn-git-branching ★34338 MIT README=5688 字","level":"info"}
+{"at":"2026-12-20T06:22:35.922Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/lemomo-ai/lemo-opuscar","status":200,"remaining":4954,"ms":277}
+{"at":"2026-12-20T06:22:36.095Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/lemomo-ai/lemo-opuscar/readme","status":200,"remaining":4827,"ms":173}
+{"at":"2026-12-20T06:22:36.238Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/lemomo-ai/lemo-opuscar/stats/participation","status":200,"remaining":4826,"ms":142}
+{"at":"2026-12-20T06:22:36.262Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/lemomo-ai/lemo-opuscar/commits?per_page=1","status":200,"remaining":4825,"ms":166}
+{"at":"2026-12-20T06:22:36.427Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/lemomo-ai/lemo-opuscar/releases?per_page=5","status":200,"remaining":4824,"ms":331}
+{"at":"2026-12-20T06:22:36.427Z","event":"saved","detail":"lemo-opuscar ★31168 无 SPDX 许可证 README=20410 字","level":"info"}
+{"at":"2026-12-20T06:22:36.749Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/linkwarden/linkwarden","status":200,"remaining":4953,"ms":321}
+{"at":"2026-12-20T06:22:36.923Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/linkwarden/linkwarden/readme","status":200,"remaining":4823,"ms":174}
+{"at":"2026-12-20T06:22:37.113Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/linkwarden/linkwarden/stats/participation","status":200,"remaining":4821,"ms":190}
+{"at":"2026-12-20T06:22:37.114Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/linkwarden/linkwarden/commits?per_page=1","status":200,"remaining":4822,"ms":190}
+{"at":"2026-12-20T06:22:37.133Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/linkwarden/linkwarden/releases?per_page=5","status":200,"remaining":4820,"ms":209}
+{"at":"2026-12-20T06:22:37.133Z","event":"saved","detail":"linkwarden ★20728 AGPL-3.0 README=4814 字","level":"info"}
+{"at":"2026-12-20T06:22:37.454Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/lobehub/lobehub","status":200,"remaining":4952,"ms":321}
+{"at":"2026-12-20T06:22:37.606Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/lobehub/lobehub/readme","status":200,"remaining":4819,"ms":152}
+{"at":"2026-12-20T06:22:37.750Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/lobehub/lobehub/stats/participation","status":200,"remaining":4818,"ms":143}
+{"at":"2026-12-20T06:22:37.820Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/lobehub/lobehub/commits?per_page=1","status":200,"remaining":4816,"ms":213}
+{"at":"2026-12-20T06:22:37.952Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/lobehub/lobehub/releases?per_page=5","status":200,"remaining":4817,"ms":345}
+{"at":"2026-12-20T06:22:37.952Z","event":"saved","detail":"lobe-chat ★86785 无 SPDX 许可证 README=23378 字","level":"info"}
+{"at":"2026-12-20T06:22:38.243Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/localsend/localsend","status":200,"remaining":4951,"ms":291}
+{"at":"2026-12-20T06:22:38.413Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/localsend/localsend/readme","status":200,"remaining":4815,"ms":169}
+{"at":"2026-12-20T06:22:38.555Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/localsend/localsend/stats/participation","status":200,"remaining":4812,"ms":142}
+{"at":"2026-12-20T06:22:38.620Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/localsend/localsend/commits?per_page=1","status":200,"remaining":4814,"ms":206}
+{"at":"2026-12-20T06:22:38.991Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/localsend/localsend/releases?per_page=5","status":200,"remaining":4813,"ms":577}
+{"at":"2026-12-20T06:22:38.991Z","event":"saved","detail":"localsend ★104975 Apache-2.0 README=11729 字","level":"info"}
+{"at":"2026-12-20T06:22:39.296Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/microsoft/markitdown","status":200,"remaining":4950,"ms":305}
+{"at":"2026-12-20T06:22:39.465Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/microsoft/markitdown/readme","status":200,"remaining":4811,"ms":169}
+{"at":"2026-12-20T06:22:39.619Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/microsoft/markitdown/stats/participation","status":200,"remaining":4809,"ms":153}
+{"at":"2026-12-20T06:22:39.659Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/microsoft/markitdown/commits?per_page=1","status":200,"remaining":4810,"ms":193}
+{"at":"2026-12-20T06:22:39.722Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/microsoft/markitdown/releases?per_page=5","status":200,"remaining":4808,"ms":256}
+{"at":"2026-12-20T06:22:39.723Z","event":"saved","detail":"markitdown ★202942 MIT README=15242 字","level":"info"}
+{"at":"2026-12-20T06:22:40.121Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/MarlinFirmware/Marlin","status":200,"remaining":4949,"ms":398}
+{"at":"2026-12-20T06:22:40.332Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/MarlinFirmware/Marlin/readme","status":200,"remaining":4807,"ms":211}
+{"at":"2026-12-20T06:22:40.531Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/MarlinFirmware/Marlin/commits?per_page=1","status":200,"remaining":4805,"ms":198}
+{"at":"2026-12-20T06:22:40.560Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/MarlinFirmware/Marlin/stats/participation","status":200,"remaining":4806,"ms":227}
+{"at":"2026-12-20T06:22:40.576Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/MarlinFirmware/Marlin/releases?per_page=5","status":200,"remaining":4804,"ms":243}
+{"at":"2026-12-20T06:22:40.577Z","event":"saved","detail":"marlin ★17709 GPL-3.0 README=9361 字","level":"info"}
+{"at":"2026-12-20T06:22:40.906Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/metabase/metabase","status":200,"remaining":4948,"ms":329}
+{"at":"2026-12-20T06:22:41.084Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/metabase/metabase/readme","status":200,"remaining":4803,"ms":178}
+{"at":"2026-12-20T06:22:41.218Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/metabase/metabase/stats/participation","status":200,"remaining":4802,"ms":134}
+{"at":"2026-12-20T06:22:41.276Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/metabase/metabase/commits?per_page=1","status":200,"remaining":4800,"ms":191}
+{"at":"2026-12-20T06:22:41.312Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/metabase/metabase/releases?per_page=5","status":200,"remaining":4801,"ms":227}
+{"at":"2026-12-20T06:22:41.312Z","event":"saved","detail":"metabase ★51023 无 SPDX 许可证 README=3088 字","level":"info"}
+{"at":"2026-12-20T06:22:41.670Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/MetaMask/metamask-extension","status":200,"remaining":4947,"ms":357}
+{"at":"2026-12-20T06:22:41.850Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/MetaMask/metamask-extension/readme","status":200,"remaining":4799,"ms":179}
+{"at":"2026-12-20T06:22:42.054Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/MetaMask/metamask-extension/commits?per_page=1","status":200,"remaining":4797,"ms":203}
+{"at":"2026-12-20T06:22:42.129Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/MetaMask/metamask-extension/releases?per_page=5","status":200,"remaining":4796,"ms":278}
+{"at":"2026-12-20T06:22:42.232Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/MetaMask/metamask-extension/stats/participation","status":200,"remaining":4798,"ms":381}
+{"at":"2026-12-20T06:22:42.233Z","event":"saved","detail":"metamask-extension ★13311 无 SPDX 许可证 README=28427 字","level":"info"}
+{"at":"2026-12-20T06:22:42.515Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/n8n-io/n8n","status":200,"remaining":4946,"ms":282}
+{"at":"2026-12-20T06:22:42.700Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/n8n-io/n8n/readme","status":200,"remaining":4795,"ms":184}
+{"at":"2026-12-20T06:22:42.853Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/n8n-io/n8n/stats/participation","status":200,"remaining":4794,"ms":153}
+{"at":"2026-12-20T06:22:42.937Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/n8n-io/n8n/commits?per_page=1","status":200,"remaining":4793,"ms":236}
+{"at":"2026-12-20T06:22:42.945Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/n8n-io/n8n/releases?per_page=5","status":200,"remaining":4792,"ms":244}
+{"at":"2026-12-20T06:22:42.946Z","event":"saved","detail":"n8n ★214712 无 SPDX 许可证 README=2895 字","level":"info"}
+{"at":"2026-12-20T06:22:43.230Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/nannou-org/nannou","status":200,"remaining":4945,"ms":284}
+{"at":"2026-12-20T06:22:43.484Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/nannou-org/nannou/readme","status":200,"remaining":4791,"ms":254}
+{"at":"2026-12-20T06:22:43.711Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/nannou-org/nannou/releases?per_page=5","status":200,"remaining":4790,"ms":227}
+{"at":"2026-12-20T06:22:43.716Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/nannou-org/nannou/commits?per_page=1","status":200,"remaining":4788,"ms":232}
+{"at":"2026-12-20T06:22:43.744Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/nannou-org/nannou/stats/participation","status":200,"remaining":4789,"ms":260}
+{"at":"2026-12-20T06:22:43.744Z","event":"saved","detail":"nannou ★6798 无 SPDX 许可证 README=2912 字","level":"info"}
+{"at":"2026-12-20T06:22:44.078Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/netdata/netdata","status":200,"remaining":4944,"ms":333}
+{"at":"2026-12-20T06:22:44.264Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/netdata/netdata/readme","status":200,"remaining":4787,"ms":186}
+{"at":"2026-12-20T06:22:44.437Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/netdata/netdata/stats/participation","status":200,"remaining":4785,"ms":172}
+{"at":"2026-12-20T06:22:44.476Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/netdata/netdata/commits?per_page=1","status":200,"remaining":4784,"ms":211}
+{"at":"2026-12-20T06:22:44.561Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/netdata/netdata/releases?per_page=5","status":200,"remaining":4786,"ms":296}
+{"at":"2026-12-20T06:22:44.561Z","event":"saved","detail":"netdata ★81959 GPL-3.0 README=24516 字","level":"info"}
+{"at":"2026-12-20T06:22:44.864Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/zauberzeug/nicegui","status":200,"remaining":4943,"ms":302}
+{"at":"2026-12-20T06:22:45.041Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/zauberzeug/nicegui/readme","status":200,"remaining":4783,"ms":177}
+{"at":"2026-12-20T06:22:45.181Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/zauberzeug/nicegui/stats/participation","status":200,"remaining":4781,"ms":140}
+{"at":"2026-12-20T06:22:45.253Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/zauberzeug/nicegui/commits?per_page=1","status":200,"remaining":4780,"ms":212}
+{"at":"2026-12-20T06:22:45.315Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/zauberzeug/nicegui/releases?per_page=5","status":200,"remaining":4782,"ms":274}
+{"at":"2026-12-20T06:22:45.315Z","event":"saved","detail":"nicegui ★16416 MIT README=4705 字","level":"info"}
+{"at":"2026-12-20T06:22:45.652Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/observablehq/plot","status":200,"remaining":4942,"ms":337}
+{"at":"2026-12-20T06:22:45.853Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/observablehq/plot/readme","status":200,"remaining":4779,"ms":201}
+{"at":"2026-12-20T06:22:46.035Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/observablehq/plot/stats/participation","status":200,"remaining":4778,"ms":182}
+{"at":"2026-12-20T06:22:46.065Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/observablehq/plot/releases?per_page=5","status":200,"remaining":4776,"ms":212}
+{"at":"2026-12-20T06:22:46.080Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/observablehq/plot/commits?per_page=1","status":200,"remaining":4777,"ms":227}
+{"at":"2026-12-20T06:22:46.080Z","event":"saved","detail":"observable-plot ★5468 ISC README=612 字","level":"info"}
+{"at":"2026-12-20T06:22:46.431Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/ohmyzsh/ohmyzsh","status":200,"remaining":4941,"ms":350}
+{"at":"2026-12-20T06:22:46.604Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/ohmyzsh/ohmyzsh/readme","status":200,"remaining":4775,"ms":173}
+{"at":"2026-12-20T06:22:46.749Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/ohmyzsh/ohmyzsh/stats/participation","status":200,"remaining":4774,"ms":145}
+{"at":"2026-12-20T06:22:46.783Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/ohmyzsh/ohmyzsh/releases?per_page=5","status":200,"remaining":4773,"ms":178}
+{"at":"2026-12-20T06:22:46.807Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/ohmyzsh/ohmyzsh/commits?per_page=1","status":200,"remaining":4772,"ms":202}
+{"at":"2026-12-20T06:22:46.808Z","event":"saved","detail":"ohmyzsh ★191407 MIT README=16490 字","level":"info"}
+{"at":"2026-12-20T06:22:47.141Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/ollama/ollama","status":200,"remaining":4940,"ms":333}
+{"at":"2026-12-20T06:22:47.375Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/ollama/ollama/readme","status":200,"remaining":4771,"ms":234}
+{"at":"2026-12-20T06:22:47.504Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/ollama/ollama/stats/participation","status":200,"remaining":4769,"ms":129}
+{"at":"2026-12-20T06:22:47.581Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/ollama/ollama/commits?per_page=1","status":200,"remaining":4768,"ms":206}
+{"at":"2026-12-20T06:22:47.618Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/ollama/ollama/releases?per_page=5","status":200,"remaining":4770,"ms":243}
+{"at":"2026-12-20T06:22:47.618Z","event":"saved","detail":"ollama ★190795 MIT README=8763 字","level":"info"}
+{"at":"2026-12-20T06:22:47.981Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/iib0011/omni-tools","status":200,"remaining":4939,"ms":362}
+{"at":"2026-12-20T06:22:48.130Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/iib0011/omni-tools/readme","status":200,"remaining":4767,"ms":149}
+{"at":"2026-12-20T06:22:48.334Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/iib0011/omni-tools/commits?per_page=1","status":200,"remaining":4765,"ms":203}
+{"at":"2026-12-20T06:22:48.378Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/iib0011/omni-tools/releases?per_page=5","status":200,"remaining":4764,"ms":247}
+{"at":"2026-12-20T06:22:48.559Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/iib0011/omni-tools/stats/participation","status":200,"remaining":4766,"ms":429}
+{"at":"2026-12-20T06:22:48.560Z","event":"saved","detail":"omni-tools ★10958 MIT README=3118 字","level":"info"}
+{"at":"2026-12-20T06:22:48.850Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/open-webui/open-webui","status":200,"remaining":4938,"ms":290}
+{"at":"2026-12-20T06:22:49.050Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/open-webui/open-webui/readme","status":200,"remaining":4763,"ms":200}
+{"at":"2026-12-20T06:22:49.195Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/open-webui/open-webui/stats/participation","status":200,"remaining":4762,"ms":145}
+{"at":"2026-12-20T06:22:49.231Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/open-webui/open-webui/commits?per_page=1","status":200,"remaining":4760,"ms":181}
+{"at":"2026-12-20T06:22:49.296Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/open-webui/open-webui/releases?per_page=5","status":200,"remaining":4761,"ms":246}
+{"at":"2026-12-20T06:22:49.296Z","event":"saved","detail":"open-webui ★161552 无 SPDX 许可证 README=3798 字","level":"info"}
+{"at":"2026-12-20T06:22:49.660Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/openframeworks/openFrameworks","status":200,"remaining":4937,"ms":364}
+{"at":"2026-12-20T06:22:49.877Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/openframeworks/openFrameworks/readme","status":200,"remaining":4759,"ms":217}
+{"at":"2026-12-20T06:22:50.040Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/openframeworks/openFrameworks/stats/participation","status":200,"remaining":4757,"ms":163}
+{"at":"2026-12-20T06:22:50.113Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/openframeworks/openFrameworks/commits?per_page=1","status":200,"remaining":4756,"ms":236}
+{"at":"2026-12-20T06:22:50.152Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/openframeworks/openFrameworks/releases?per_page=5","status":200,"remaining":4758,"ms":275}
+{"at":"2026-12-20T06:22:50.152Z","event":"saved","detail":"openframeworks ★10482 无 SPDX 许可证 README=5269 字","level":"info"}
+{"at":"2026-12-20T06:22:50.476Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/OpenHands/OpenHands","status":200,"remaining":4936,"ms":324}
+{"at":"2026-12-20T06:22:50.719Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/OpenHands/OpenHands/readme","status":200,"remaining":4755,"ms":243}
+{"at":"2026-12-20T06:22:50.858Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/OpenHands/OpenHands/stats/participation","status":200,"remaining":4754,"ms":138}
+{"at":"2026-12-20T06:22:50.907Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/OpenHands/OpenHands/commits?per_page=1","status":200,"remaining":4752,"ms":186}
+{"at":"2026-12-20T06:22:50.962Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/OpenHands/OpenHands/releases?per_page=5","status":200,"remaining":4753,"ms":241}
+{"at":"2026-12-20T06:22:50.962Z","event":"saved","detail":"openhands ★95912 MIT README=12187 字","level":"info"}
+{"at":"2026-12-20T06:22:51.261Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/OpenZeppelin/openzeppelin-contracts","status":200,"remaining":4935,"ms":299}
+{"at":"2026-12-20T06:22:51.423Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/OpenZeppelin/openzeppelin-contracts/readme","status":200,"remaining":4751,"ms":162}
+{"at":"2026-12-20T06:22:51.610Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/OpenZeppelin/openzeppelin-contracts/stats/participation","status":200,"remaining":4750,"ms":187}
+{"at":"2026-12-20T06:22:51.639Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/OpenZeppelin/openzeppelin-contracts/releases?per_page=5","status":200,"remaining":4749,"ms":216}
+{"at":"2026-12-20T06:22:51.651Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/OpenZeppelin/openzeppelin-contracts/commits?per_page=1","status":200,"remaining":4748,"ms":228}
+{"at":"2026-12-20T06:22:51.652Z","event":"saved","detail":"openzeppelin-contracts ★27397 MIT README=6563 字","level":"info"}
+{"at":"2026-12-20T06:22:51.957Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/processing/p5.js","status":200,"remaining":4934,"ms":305}
+{"at":"2026-12-20T06:22:52.145Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/processing/p5.js/readme","status":200,"remaining":4747,"ms":188}
+{"at":"2026-12-20T06:22:52.331Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/processing/p5.js/stats/participation","status":200,"remaining":4746,"ms":185}
+{"at":"2026-12-20T06:22:52.368Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/processing/p5.js/commits?per_page=1","status":200,"remaining":4744,"ms":222}
+{"at":"2026-12-20T06:22:52.409Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/processing/p5.js/releases?per_page=5","status":200,"remaining":4745,"ms":263}
+{"at":"2026-12-20T06:22:52.410Z","event":"saved","detail":"p5-js ★24559 LGPL-2.1 README=6506 字","level":"info"}
+{"at":"2026-12-20T06:22:52.738Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/Sjj1024/PakePlus","status":200,"remaining":4933,"ms":328}
+{"at":"2026-12-20T06:22:52.933Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/Sjj1024/PakePlus/readme","status":200,"remaining":4743,"ms":195}
+{"at":"2026-12-20T06:22:53.101Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/Sjj1024/PakePlus/stats/participation","status":200,"remaining":4741,"ms":167}
+{"at":"2026-12-20T06:22:53.120Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/Sjj1024/PakePlus/commits?per_page=1","status":200,"remaining":4742,"ms":186}
+{"at":"2026-12-20T06:22:53.257Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/Sjj1024/PakePlus/releases?per_page=5","status":200,"remaining":4740,"ms":323}
+{"at":"2026-12-20T06:22:53.257Z","event":"saved","detail":"pakeplus ★16729 MIT README=7085 字","level":"info"}
+{"at":"2026-12-20T06:22:53.596Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/penpot/penpot","status":200,"remaining":4932,"ms":339}
+{"at":"2026-12-20T06:22:53.789Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/penpot/penpot/readme","status":200,"remaining":4739,"ms":193}
+{"at":"2026-12-20T06:22:53.987Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/penpot/penpot/commits?per_page=1","status":200,"remaining":4738,"ms":198}
+{"at":"2026-12-20T06:22:54.050Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/penpot/penpot/stats/participation","status":200,"remaining":4736,"ms":261}
+{"at":"2026-12-20T06:22:54.093Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/penpot/penpot/releases?per_page=5","status":200,"remaining":4737,"ms":304}
+{"at":"2026-12-20T06:22:54.094Z","event":"saved","detail":"penpot ★63636 MPL-2.0 README=6396 字","level":"info"}
+{"at":"2026-12-20T06:22:54.406Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/pixijs/pixijs","status":200,"remaining":4931,"ms":312}
+{"at":"2026-12-20T06:22:54.575Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/pixijs/pixijs/readme","status":200,"remaining":4735,"ms":169}
+{"at":"2026-12-20T06:22:54.771Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/pixijs/pixijs/commits?per_page=1","status":200,"remaining":4732,"ms":196}
+{"at":"2026-12-20T06:22:54.799Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/pixijs/pixijs/stats/participation","status":200,"remaining":4733,"ms":224}
+{"at":"2026-12-20T06:22:54.904Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/pixijs/pixijs/releases?per_page=5","status":200,"remaining":4734,"ms":329}
+{"at":"2026-12-20T06:22:54.905Z","event":"saved","detail":"pixijs ★49186 MIT README=2396 字","level":"info"}
+{"at":"2026-12-20T06:22:55.207Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/platformio/platformio-core","status":200,"remaining":4930,"ms":302}
+{"at":"2026-12-20T06:22:55.372Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/platformio/platformio-core/readme","status":200,"remaining":4731,"ms":165}
+{"at":"2026-12-20T06:22:55.563Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/platformio/platformio-core/commits?per_page=1","status":200,"remaining":4728,"ms":190}
+{"at":"2026-12-20T06:22:55.581Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/platformio/platformio-core/stats/participation","status":200,"remaining":4729,"ms":208}
+{"at":"2026-12-20T06:22:55.586Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/platformio/platformio-core/releases?per_page=5","status":200,"remaining":4730,"ms":213}
+{"at":"2026-12-20T06:22:55.587Z","event":"saved","detail":"platformio-core ★9713 Apache-2.0 README=1452 字","level":"info"}
+{"at":"2026-12-20T06:22:55.909Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/DietrichGebert/ponytail","status":200,"remaining":4929,"ms":322}
+{"at":"2026-12-20T06:22:56.098Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/DietrichGebert/ponytail/readme","status":200,"remaining":4727,"ms":189}
+{"at":"2026-12-20T06:22:56.233Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/DietrichGebert/ponytail/stats/participation","status":200,"remaining":4725,"ms":135}
+{"at":"2026-12-20T06:22:56.306Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/DietrichGebert/ponytail/commits?per_page=1","status":200,"remaining":4724,"ms":207}
+{"at":"2026-12-20T06:22:56.310Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/DietrichGebert/ponytail/releases?per_page=5","status":200,"remaining":4726,"ms":211}
+{"at":"2026-12-20T06:22:56.310Z","event":"saved","detail":"ponytail ★216778 MIT README=9625 字","level":"info"}
+{"at":"2026-12-20T06:22:56.659Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/tipsy/profile-summary-for-github","status":200,"remaining":4928,"ms":349}
+{"at":"2026-12-20T06:22:56.826Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/tipsy/profile-summary-for-github/readme","status":200,"remaining":4723,"ms":167}
+{"at":"2026-12-20T06:22:56.987Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/tipsy/profile-summary-for-github/releases?per_page=5","status":200,"remaining":4720,"ms":161}
+{"at":"2026-12-20T06:22:56.994Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/tipsy/profile-summary-for-github/stats/participation","status":200,"remaining":4721,"ms":168}
+{"at":"2026-12-20T06:22:57.011Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/tipsy/profile-summary-for-github/commits?per_page=1","status":200,"remaining":4722,"ms":185}
+{"at":"2026-12-20T06:22:57.012Z","event":"saved","detail":"profile-summary-for-github ★19945 Apache-2.0 README=768 字","level":"info"}
+{"at":"2026-12-20T06:22:57.316Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/practical-tutorials/project-based-learning","status":200,"remaining":4927,"ms":304}
+{"at":"2026-12-20T06:22:57.496Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/practical-tutorials/project-based-learning/readme","status":200,"remaining":4719,"ms":180}
+{"at":"2026-12-20T06:22:57.652Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/practical-tutorials/project-based-learning/stats/participation","status":200,"remaining":4718,"ms":156}
+{"at":"2026-12-20T06:22:57.672Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/practical-tutorials/project-based-learning/releases?per_page=5","status":200,"remaining":4717,"ms":175}
+{"at":"2026-12-20T06:22:57.702Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/practical-tutorials/project-based-learning/commits?per_page=1","status":200,"remaining":4716,"ms":205}
+{"at":"2026-12-20T06:22:57.702Z","event":"saved","detail":"project-based-learning ★291892 MIT README=18372 字","level":"info"}
+{"at":"2026-12-20T06:22:57.998Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/puppeteer/puppeteer","status":200,"remaining":4926,"ms":296}
+{"at":"2026-12-20T06:22:58.173Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/puppeteer/puppeteer/readme","status":200,"remaining":4715,"ms":174}
+{"at":"2026-12-20T06:22:58.321Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/puppeteer/puppeteer/stats/participation","status":200,"remaining":4714,"ms":148}
+{"at":"2026-12-20T06:22:58.377Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/puppeteer/puppeteer/commits?per_page=1","status":200,"remaining":4713,"ms":204}
+{"at":"2026-12-20T06:22:58.385Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/puppeteer/puppeteer/releases?per_page=5","status":200,"remaining":4712,"ms":212}
+{"at":"2026-12-20T06:22:58.386Z","event":"saved","detail":"puppeteer ★95977 Apache-2.0 README=980 字","level":"info"}
+{"at":"2026-12-20T06:22:58.736Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/Kanaries/pygwalker","status":200,"remaining":4925,"ms":350}
+{"at":"2026-12-20T06:22:58.926Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/Kanaries/pygwalker/readme","status":200,"remaining":4711,"ms":190}
+{"at":"2026-12-20T06:22:59.070Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/Kanaries/pygwalker/stats/participation","status":200,"remaining":4710,"ms":143}
+{"at":"2026-12-20T06:22:59.143Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/Kanaries/pygwalker/commits?per_page=1","status":200,"remaining":4709,"ms":216}
+{"at":"2026-12-20T06:22:59.177Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/Kanaries/pygwalker/releases?per_page=5","status":200,"remaining":4708,"ms":250}
+{"at":"2026-12-20T06:22:59.178Z","event":"saved","detail":"pygwalker ★16021 Apache-2.0 README=13725 字","level":"info"}
+{"at":"2026-12-20T06:22:59.481Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/qmk/qmk_firmware","status":200,"remaining":4924,"ms":303}
+{"at":"2026-12-20T06:22:59.650Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/qmk/qmk_firmware/readme","status":200,"remaining":4707,"ms":169}
+{"at":"2026-12-20T06:22:59.823Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/qmk/qmk_firmware/releases?per_page=5","status":200,"remaining":4706,"ms":172}
+{"at":"2026-12-20T06:22:59.855Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/qmk/qmk_firmware/commits?per_page=1","status":200,"remaining":4705,"ms":204}
+{"at":"2026-12-20T06:22:59.939Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/qmk/qmk_firmware/stats/participation","status":200,"remaining":4704,"ms":289}
+{"at":"2026-12-20T06:22:59.939Z","event":"saved","detail":"qmk-firmware ★20870 GPL-2.0 README=1118 字","level":"info"}
+{"at":"2026-12-20T06:23:00.227Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/rainbow-me/rainbow","status":200,"remaining":4923,"ms":288}
+{"at":"2026-12-20T06:23:00.441Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/rainbow-me/rainbow/readme","status":200,"remaining":4703,"ms":214}
+{"at":"2026-12-20T06:23:00.637Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/rainbow-me/rainbow/commits?per_page=1","status":200,"remaining":4700,"ms":196}
+{"at":"2026-12-20T06:23:00.661Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/rainbow-me/rainbow/stats/participation","status":200,"remaining":4702,"ms":220}
+{"at":"2026-12-20T06:23:00.677Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/rainbow-me/rainbow/releases?per_page=5","status":200,"remaining":4701,"ms":236}
+{"at":"2026-12-20T06:23:00.677Z","event":"saved","detail":"rainbow ★4400 GPL-3.0 README=4276 字","level":"info"}
+{"at":"2026-12-20T06:23:01.002Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/morluto/rea","status":200,"remaining":4922,"ms":325}
+{"at":"2026-12-20T06:23:01.200Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/morluto/rea/readme","status":200,"remaining":4699,"ms":198}
+{"at":"2026-12-20T06:23:01.345Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/morluto/rea/stats/participation","status":200,"remaining":4696,"ms":144}
+{"at":"2026-12-20T06:23:01.396Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/morluto/rea/commits?per_page=1","status":200,"remaining":4698,"ms":195}
+{"at":"2026-12-20T06:23:01.424Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/morluto/rea/releases?per_page=5","status":200,"remaining":4697,"ms":223}
+{"at":"2026-12-20T06:23:01.425Z","event":"saved","detail":"rea ★504987 MIT README=7393 字","level":"info"}
+{"at":"2026-12-20T06:23:01.727Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/reflex-dev/reflex","status":200,"remaining":4921,"ms":302}
+{"at":"2026-12-20T06:23:01.905Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/reflex-dev/reflex/readme","status":200,"remaining":4695,"ms":178}
+{"at":"2026-12-20T06:23:02.125Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/reflex-dev/reflex/stats/participation","status":200,"remaining":4692,"ms":220}
+{"at":"2026-12-20T06:23:02.125Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/reflex-dev/reflex/commits?per_page=1","status":200,"remaining":4692,"ms":219}
+{"at":"2026-12-20T06:23:02.202Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/reflex-dev/reflex/releases?per_page=5","status":200,"remaining":4694,"ms":296}
+{"at":"2026-12-20T06:23:02.203Z","event":"saved","detail":"reflex ★29100 Apache-2.0 README=1358 字","level":"info"}
+{"at":"2026-12-20T06:23:02.538Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/rtk-ai/rtk","status":200,"remaining":4920,"ms":335}
+{"at":"2026-12-20T06:23:02.716Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/rtk-ai/rtk/readme","status":200,"remaining":4691,"ms":178}
+{"at":"2026-12-20T06:23:02.859Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/rtk-ai/rtk/stats/participation","status":200,"remaining":4690,"ms":143}
+{"at":"2026-12-20T06:23:02.916Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/rtk-ai/rtk/commits?per_page=1","status":200,"remaining":4689,"ms":200}
+{"at":"2026-12-20T06:23:03.061Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/rtk-ai/rtk/releases?per_page=5","status":200,"remaining":4688,"ms":345}
+{"at":"2026-12-20T06:23:03.062Z","event":"saved","detail":"rtk ★90427 Apache-2.0 README=13395 字","level":"info"}
+{"at":"2026-12-20T06:23:03.432Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/ruvnet/RuView","status":200,"remaining":4919,"ms":370}
+{"at":"2026-12-20T06:23:03.620Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/ruvnet/RuView/readme","status":200,"remaining":4687,"ms":187}
+{"at":"2026-12-20T06:23:03.765Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/ruvnet/RuView/stats/participation","status":200,"remaining":4685,"ms":144}
+{"at":"2026-12-20T06:23:03.827Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/ruvnet/RuView/commits?per_page=1","status":200,"remaining":4686,"ms":205}
+{"at":"2026-12-20T06:23:03.856Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/ruvnet/RuView/releases?per_page=5","status":200,"remaining":4684,"ms":235}
+{"at":"2026-12-20T06:23:03.856Z","event":"saved","detail":"ruview ★107816 MIT README=51206 字","level":"info"}
+{"at":"2026-12-20T06:23:04.237Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/abi/screenshot-to-code","status":200,"remaining":4918,"ms":381}
+{"at":"2026-12-20T06:23:04.408Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/abi/screenshot-to-code/readme","status":200,"remaining":4683,"ms":171}
+{"at":"2026-12-20T06:23:04.574Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/abi/screenshot-to-code/releases?per_page=5","status":200,"remaining":4682,"ms":165}
+{"at":"2026-12-20T06:23:04.580Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/abi/screenshot-to-code/stats/participation","status":200,"remaining":4680,"ms":171}
+{"at":"2026-12-20T06:23:04.587Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/abi/screenshot-to-code/commits?per_page=1","status":200,"remaining":4681,"ms":178}
+{"at":"2026-12-20T06:23:04.588Z","event":"saved","detail":"screenshot-to-code ★81856 MIT README=5788 字","level":"info"}
+{"at":"2026-12-20T06:23:04.873Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/nateherkai/scroll-craft","status":200,"remaining":4917,"ms":285}
+{"at":"2026-12-20T06:23:05.035Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/nateherkai/scroll-craft/readme","status":200,"remaining":4679,"ms":162}
+{"at":"2026-12-20T06:23:05.201Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/nateherkai/scroll-craft/stats/participation","status":200,"remaining":4677,"ms":166}
+{"at":"2026-12-20T06:23:05.220Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/nateherkai/scroll-craft/commits?per_page=1","status":200,"remaining":4678,"ms":185}
+{"at":"2026-12-20T06:23:05.325Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/nateherkai/scroll-craft/releases?per_page=5","status":200,"remaining":4676,"ms":290}
+{"at":"2026-12-20T06:23:05.325Z","event":"saved","detail":"scroll-craft ★6582 MIT README=9953 字","level":"info"}
+{"at":"2026-12-20T06:23:05.669Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/ShareX/ShareX","status":200,"remaining":4916,"ms":344}
+{"at":"2026-12-20T06:23:05.852Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/ShareX/ShareX/readme","status":200,"remaining":4675,"ms":183}
+{"at":"2026-12-20T06:23:06.002Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/ShareX/ShareX/stats/participation","status":200,"remaining":4673,"ms":149}
+{"at":"2026-12-20T06:23:06.058Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/ShareX/ShareX/commits?per_page=1","status":200,"remaining":4672,"ms":205}
+{"at":"2026-12-20T06:23:06.110Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/ShareX/ShareX/releases?per_page=5","status":200,"remaining":4674,"ms":257}
+{"at":"2026-12-20T06:23:06.110Z","event":"saved","detail":"sharex ★42447 GPL-3.0 README=8024 字","level":"info"}
+{"at":"2026-12-20T06:23:06.451Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/sherlock-project/sherlock","status":200,"remaining":4915,"ms":341}
+{"at":"2026-12-20T06:23:06.640Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/sherlock-project/sherlock/readme","status":200,"remaining":4671,"ms":189}
+{"at":"2026-12-20T06:23:06.789Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/sherlock-project/sherlock/stats/participation","status":200,"remaining":4668,"ms":148}
+{"at":"2026-12-20T06:23:06.837Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/sherlock-project/sherlock/commits?per_page=1","status":200,"remaining":4670,"ms":196}
+{"at":"2026-12-20T06:23:06.849Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/sherlock-project/sherlock/releases?per_page=5","status":200,"remaining":4669,"ms":208}
+{"at":"2026-12-20T06:23:06.849Z","event":"saved","detail":"sherlock ★123558 MIT README=1341 字","level":"info"}
+{"at":"2026-12-20T06:23:07.124Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/argotorg/solidity","status":200,"remaining":4914,"ms":275}
+{"at":"2026-12-20T06:23:07.294Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/argotorg/solidity/readme","status":200,"remaining":4667,"ms":170}
+{"at":"2026-12-20T06:23:07.442Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/argotorg/solidity/stats/participation","status":200,"remaining":4666,"ms":148}
+{"at":"2026-12-20T06:23:07.495Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/argotorg/solidity/commits?per_page=1","status":200,"remaining":4664,"ms":201}
+{"at":"2026-12-20T06:23:07.543Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/argotorg/solidity/releases?per_page=5","status":200,"remaining":4665,"ms":249}
+{"at":"2026-12-20T06:23:07.544Z","event":"saved","detail":"solidity ★25777 GPL-3.0 README=2431 字","level":"info"}
+{"at":"2026-12-20T06:23:07.834Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/Stirling-Tools/Stirling-PDF","status":200,"remaining":4913,"ms":290}
+{"at":"2026-12-20T06:23:07.999Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/Stirling-Tools/Stirling-PDF/readme","status":200,"remaining":4663,"ms":164}
+{"at":"2026-12-20T06:23:08.170Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/Stirling-Tools/Stirling-PDF/stats/participation","status":200,"remaining":4661,"ms":171}
+{"at":"2026-12-20T06:23:08.222Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/Stirling-Tools/Stirling-PDF/commits?per_page=1","status":200,"remaining":4662,"ms":222}
+{"at":"2026-12-20T06:23:08.305Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/Stirling-Tools/Stirling-PDF/releases?per_page=5","status":200,"remaining":4660,"ms":305}
+{"at":"2026-12-20T06:23:08.306Z","event":"saved","detail":"stirling-pdf ★99258 无 SPDX 许可证 README=1706 字","level":"info"}
+{"at":"2026-12-20T06:23:08.659Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/apache/superset","status":200,"remaining":4912,"ms":353}
+{"at":"2026-12-20T06:23:08.826Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/apache/superset/readme","status":200,"remaining":4659,"ms":167}
+{"at":"2026-12-20T06:23:08.976Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/apache/superset/stats/participation","status":200,"remaining":4658,"ms":150}
+{"at":"2026-12-20T06:23:09.037Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/apache/superset/commits?per_page=1","status":200,"remaining":4657,"ms":211}
+{"at":"2026-12-20T06:23:09.123Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/apache/superset/releases?per_page=5","status":200,"remaining":4656,"ms":297}
+{"at":"2026-12-20T06:23:09.124Z","event":"saved","detail":"superset ★76031 Apache-2.0 README=5339 字","level":"info"}
+{"at":"2026-12-20T06:23:09.435Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/donnemartin/system-design-primer","status":200,"remaining":4911,"ms":311}
+{"at":"2026-12-20T06:23:09.643Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/donnemartin/system-design-primer/readme","status":200,"remaining":4655,"ms":207}
+{"at":"2026-12-20T06:23:09.791Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/donnemartin/system-design-primer/stats/participation","status":200,"remaining":4653,"ms":145}
+{"at":"2026-12-20T06:23:09.796Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/donnemartin/system-design-primer/releases?per_page=5","status":200,"remaining":4654,"ms":150}
+{"at":"2026-12-20T06:23:09.823Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/donnemartin/system-design-primer/commits?per_page=1","status":200,"remaining":4652,"ms":176}
+{"at":"2026-12-20T06:23:09.823Z","event":"saved","detail":"system-design-primer ★380841 无 SPDX 许可证 README=71953 字","level":"info"}
+{"at":"2026-12-20T06:23:10.110Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/arendst/Tasmota","status":200,"remaining":4910,"ms":286}
+{"at":"2026-12-20T06:23:10.294Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/arendst/Tasmota/readme","status":200,"remaining":4651,"ms":184}
+{"at":"2026-12-20T06:23:10.432Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/arendst/Tasmota/stats/participation","status":200,"remaining":4649,"ms":137}
+{"at":"2026-12-20T06:23:10.496Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/arendst/Tasmota/commits?per_page=1","status":200,"remaining":4648,"ms":201}
+{"at":"2026-12-20T06:23:11.262Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/arendst/Tasmota/releases?per_page=5","status":200,"remaining":4650,"ms":967}
+{"at":"2026-12-20T06:23:11.263Z","event":"saved","detail":"tasmota ★25095 GPL-3.0 README=13137 字","level":"info"}
+{"at":"2026-12-20T06:23:11.588Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/huggingface/transformers","status":200,"remaining":4909,"ms":325}
+{"at":"2026-12-20T06:23:11.815Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/huggingface/transformers/readme","status":200,"remaining":4647,"ms":227}
+{"at":"2026-12-20T06:23:11.954Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/huggingface/transformers/stats/participation","status":200,"remaining":4646,"ms":139}
+{"at":"2026-12-20T06:23:12.018Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/huggingface/transformers/commits?per_page=1","status":200,"remaining":4644,"ms":203}
+{"at":"2026-12-20T06:23:12.054Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/huggingface/transformers/releases?per_page=5","status":200,"remaining":4645,"ms":239}
+{"at":"2026-12-20T06:23:12.054Z","event":"saved","detail":"transformers ★170037 Apache-2.0 README=4807 字","level":"info"}
+{"at":"2026-12-20T06:23:12.347Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/typescript-exercises/typescript-exercises","status":200,"remaining":4908,"ms":292}
+{"at":"2026-12-20T06:23:12.553Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/typescript-exercises/typescript-exercises/readme","status":200,"remaining":4643,"ms":206}
+{"at":"2026-12-20T06:23:12.750Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/typescript-exercises/typescript-exercises/releases?per_page=5","status":200,"remaining":4642,"ms":197}
+{"at":"2026-12-20T06:23:12.777Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/typescript-exercises/typescript-exercises/commits?per_page=1","status":200,"remaining":4641,"ms":224}
+{"at":"2026-12-20T06:23:12.814Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/typescript-exercises/typescript-exercises/stats/participation","status":200,"remaining":4640,"ms":261}
+{"at":"2026-12-20T06:23:12.815Z","event":"saved","detail":"typescript-exercises ★3009 MIT README=802 字","level":"info"}
+{"at":"2026-12-20T06:23:13.138Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/unionlabs/union","status":200,"remaining":4907,"ms":323}
+{"at":"2026-12-20T06:23:13.323Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/unionlabs/union/readme","status":200,"remaining":4639,"ms":185}
+{"at":"2026-12-20T06:23:13.466Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/unionlabs/union/stats/participation","status":200,"remaining":4638,"ms":143}
+{"at":"2026-12-20T06:23:13.522Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/unionlabs/union/releases?per_page=5","status":200,"remaining":4637,"ms":199}
+{"at":"2026-12-20T06:23:13.558Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/unionlabs/union/commits?per_page=1","status":200,"remaining":4636,"ms":234}
+{"at":"2026-12-20T06:23:13.558Z","event":"saved","detail":"union ★73680 Apache-2.0 README=6085 字","level":"info"}
+{"at":"2026-12-20T06:23:13.847Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/DarkFlippers/unleashed-firmware","status":200,"remaining":4906,"ms":288}
+{"at":"2026-12-20T06:23:14.026Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/DarkFlippers/unleashed-firmware/readme","status":200,"remaining":4635,"ms":179}
+{"at":"2026-12-20T06:23:14.191Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/DarkFlippers/unleashed-firmware/stats/participation","status":200,"remaining":4634,"ms":164}
+{"at":"2026-12-20T06:23:14.269Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/DarkFlippers/unleashed-firmware/commits?per_page=1","status":200,"remaining":4632,"ms":242}
+{"at":"2026-12-20T06:23:14.294Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/DarkFlippers/unleashed-firmware/releases?per_page=5","status":200,"remaining":4633,"ms":267}
+{"at":"2026-12-20T06:23:14.295Z","event":"saved","detail":"unleashed-firmware ★23095 GPL-3.0 README=22631 字","level":"info"}
+{"at":"2026-12-20T06:23:14.624Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/unslothai/unsloth","status":200,"remaining":4905,"ms":329}
+{"at":"2026-12-20T06:23:14.795Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/unslothai/unsloth/readme","status":200,"remaining":4631,"ms":171}
+{"at":"2026-12-20T06:23:14.987Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/unslothai/unsloth/commits?per_page=1","status":200,"remaining":4629,"ms":191}
+{"at":"2026-12-20T06:23:14.992Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/unslothai/unsloth/stats/participation","status":200,"remaining":4630,"ms":196}
+{"at":"2026-12-20T06:23:15.109Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/unslothai/unsloth/releases?per_page=5","status":200,"remaining":4628,"ms":313}
+{"at":"2026-12-20T06:23:15.109Z","event":"saved","detail":"unsloth ★84735 Apache-2.0 README=14299 字","level":"info"}
+{"at":"2026-12-20T06:23:15.427Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/byoungd/up","status":200,"remaining":4904,"ms":317}
+{"at":"2026-12-20T06:23:15.595Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/byoungd/up/readme","status":200,"remaining":4627,"ms":168}
+{"at":"2026-12-20T06:23:15.739Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/byoungd/up/stats/participation","status":200,"remaining":4625,"ms":143}
+{"at":"2026-12-20T06:23:15.796Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/byoungd/up/commits?per_page=1","status":200,"remaining":4624,"ms":200}
+{"at":"2026-12-20T06:23:15.800Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/byoungd/up/releases?per_page=5","status":200,"remaining":4626,"ms":204}
+{"at":"2026-12-20T06:23:15.801Z","event":"saved","detail":"up ★71577 无 SPDX 许可证 README=3530 字","level":"info"}
+{"at":"2026-12-20T06:23:16.125Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/louislam/uptime-kuma","status":200,"remaining":4903,"ms":324}
+{"at":"2026-12-20T06:23:16.311Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/louislam/uptime-kuma/readme","status":200,"remaining":4623,"ms":185}
+{"at":"2026-12-20T06:23:16.458Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/louislam/uptime-kuma/stats/participation","status":200,"remaining":4621,"ms":147}
+{"at":"2026-12-20T06:23:16.493Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/louislam/uptime-kuma/commits?per_page=1","status":200,"remaining":4622,"ms":181}
+{"at":"2026-12-20T06:23:16.546Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/louislam/uptime-kuma/releases?per_page=5","status":200,"remaining":4620,"ms":234}
+{"at":"2026-12-20T06:23:16.547Z","event":"saved","detail":"uptime-kuma ★95740 MIT README=4160 字","level":"info"}
+{"at":"2026-12-20T06:23:16.879Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/astral-sh/uv","status":200,"remaining":4902,"ms":332}
+{"at":"2026-12-20T06:23:17.055Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/astral-sh/uv/readme","status":200,"remaining":4619,"ms":176}
+{"at":"2026-12-20T06:23:17.204Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/astral-sh/uv/stats/participation","status":200,"remaining":4617,"ms":149}
+{"at":"2026-12-20T06:23:17.268Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/astral-sh/uv/commits?per_page=1","status":200,"remaining":4616,"ms":212}
+{"at":"2026-12-20T06:23:17.419Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/astral-sh/uv/releases?per_page=5","status":200,"remaining":4618,"ms":363}
+{"at":"2026-12-20T06:23:17.420Z","event":"saved","detail":"uv ★93514 Apache-2.0 README=4363 字","level":"info"}
+{"at":"2026-12-20T06:23:17.733Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/Snouzy/workout-cool","status":200,"remaining":4901,"ms":313}
+{"at":"2026-12-20T06:23:17.924Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/Snouzy/workout-cool/readme","status":200,"remaining":4615,"ms":191}
+{"at":"2026-12-20T06:23:18.086Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/Snouzy/workout-cool/stats/participation","status":200,"remaining":4612,"ms":162}
+{"at":"2026-12-20T06:23:18.120Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/Snouzy/workout-cool/commits?per_page=1","status":200,"remaining":4614,"ms":195}
+{"at":"2026-12-20T06:23:18.146Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/Snouzy/workout-cool/releases?per_page=5","status":200,"remaining":4613,"ms":221}
+{"at":"2026-12-20T06:23:18.146Z","event":"saved","detail":"workout-cool ★8754 MIT README=7326 字","level":"info"}
+{"at":"2026-12-20T06:23:18.497Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/AmazingAng/WTF-Solidity","status":200,"remaining":4900,"ms":350}
+{"at":"2026-12-20T06:23:18.669Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/AmazingAng/WTF-Solidity/readme","status":200,"remaining":4611,"ms":172}
+{"at":"2026-12-20T06:23:18.859Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/AmazingAng/WTF-Solidity/stats/participation","status":200,"remaining":4610,"ms":190}
+{"at":"2026-12-20T06:23:18.875Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/AmazingAng/WTF-Solidity/commits?per_page=1","status":200,"remaining":4609,"ms":206}
+{"at":"2026-12-20T06:23:18.908Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/AmazingAng/WTF-Solidity/releases?per_page=5","status":200,"remaining":4608,"ms":239}
+{"at":"2026-12-20T06:23:18.909Z","event":"saved","detail":"wtf-solidity ★14076 无 SPDX 许可证 README=4318 字","level":"info"}
+{"at":"2026-12-20T06:23:19.192Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/sxyazi/yazi","status":200,"remaining":4899,"ms":283}
+{"at":"2026-12-20T06:23:19.391Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/sxyazi/yazi/readme","status":200,"remaining":4607,"ms":198}
+{"at":"2026-12-20T06:23:19.524Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/sxyazi/yazi/stats/participation","status":200,"remaining":4605,"ms":133}
+{"at":"2026-12-20T06:23:19.570Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/sxyazi/yazi/commits?per_page=1","status":200,"remaining":4604,"ms":179}
+{"at":"2026-12-20T06:23:19.647Z","level":"debug","event":"http_ok","url":"https://api.github.com/repos/sxyazi/yazi/releases?per_page=5","status":200,"remaining":4606,"ms":256}
+{"at":"2026-12-20T06:23:19.647Z","event":"saved","detail":"yazi ★44200 MIT README=5979 字","level":"info"}
+{"at":"2026-12-20T06:23:19.648Z","event":"run_end","level":"info","detail":"{\"total\":99,\"ok\":99,\"failed\":0,\"readmeChanged\":3}"}
+{"at":"2026-12-20T06:23:19.648Z","event":"run_end","level":"info","detail":"{\"command\":\"update\",\"code\":0}"}
