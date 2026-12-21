@@ -1,7 +1,7 @@
 {
   "slug": "css-doodle",
   "repoInput": "css-doodle/css-doodle",
-  "fetchedAt": "2026-12-20T06:22:09.287Z",
+  "fetchedAt": "2026-12-21T07:17:23.323Z",
   "github": {
     "owner": "css-doodle",
     "name": "css-doodle",
@@ -9,7 +9,7 @@
     "url": "https://github.com/css-doodle/css-doodle",
     "homepage": "https://css-doodle.com",
     "description": "A web component for visual art and creative coding",
-    "stars": 6106,
+    "stars": 6107,
     "forks": 213,
     "openIssues": 0,
     "language": "JavaScript",
@@ -24,24 +24,24 @@
       "web-component"
     ],
     "license": {
-      "spdx": "MIT",
-      "name": "MIT License",
+      "spdx": "MPL-2.0",
+      "name": "Mozilla Public License 2.0",
       "url": null
     },
     "createdAt": "2017-02-14T02:26:31Z",
-    "pushedAt": "2026-12-19T04:17:18Z",
+    "pushedAt": "2026-12-20T10:53:23Z",
     "archived": false,
-    "fetchedAt": "2026-12-20T06:22:09.287Z",
+    "fetchedAt": "2026-12-21T07:17:23.323Z",
     "source": "api",
     "warnings": []
   },
   "defaultBranch": "main",
   "activity": {
     "weekly": [
-      17,
-      25,
-      0,
-      14,
+      31,
+      6,
+      1,
+      13,
       2,
       0,
       0,
@@ -54,14 +54,14 @@
       0,
       1,
       0,
-      0,
-      11,
+      7,
+      4,
       1,
       0,
       0,
       0,
-      5,
-      1,
+      6,
+      0,
       2,
       0,
       0,
@@ -73,30 +73,38 @@
       1,
       0,
       0,
-      13,
-      68,
-      47,
-      13,
-      30,
+      23,
+      73,
+      39,
+      8,
+      36,
+      74,
+      99,
+      116,
       81,
-      100,
-      98,
-      91,
-      42,
-      52,
-      58,
-      38,
-      176,
-      109,
-      57,
-      47
+      39,
+      65,
+      43,
+      53,
+      174,
+      114,
+      41,
+      45
     ],
-    "commits52w": 1217,
-    "commits4w": 389,
-    "commits1w": 47,
-    "fetchedAt": "2026-12-20T06:22:09.723Z"
+    "commits52w": 1215,
+    "commits4w": 374,
+    "commits1w": 45,
+    "fetchedAt": "2026-12-21T07:17:23.891Z"
   },
   "releases": [
+    {
+      "tag": "v0.76.0",
+      "name": null,
+      "url": "https://github.com/css-doodle/css-doodle/releases/tag/v0.76.0",
+      "publishedAt": "2026-12-20T10:54:42Z",
+      "prerelease": false,
+      "draft": false
+    },
     {
       "tag": "v0.75.0",
       "name": null,
@@ -128,21 +136,13 @@
       "publishedAt": "2026-11-29T17:27:41Z",
       "prerelease": false,
       "draft": false
-    },
-    {
-      "tag": "v0.72.0",
-      "name": null,
-      "url": "https://github.com/css-doodle/css-doodle/releases/tag/v0.72.0",
-      "publishedAt": "2026-11-28T19:05:26Z",
-      "prerelease": false,
-      "draft": false
     }
   ],
-  "commitTotal": 2481,
+  "commitTotal": 2484,
   "readme": {
     "path": "README.md",
     "via": "api",
-    "chars": 1553,
+    "chars": 1696,
     "headings": [
       "Example",
       "Tools",
@@ -151,7 +151,7 @@
       "Development",
       "Support"
     ],
-    "excerpt": "css-doodle A web component for visual art and creative coding with CSS. Write CSS rules for a grid of cells, mix in randomness and math, and draw generative patterns, backgrounds, icons and decorations. Website · Getting started · Reference · Playground · Discover Example Tools Playground: write and share doodles in the browser Shapes: discover new CSS polygon shapes SVG playground: generate SVG code with the same syntax cssd: command-line preview and image/video export Articles and talks An Introduction to css-doodle Article by Yuan Chuan, 2024. How the project started, from recreating a Dribbble pattern with a grid of elements to a tool for generative art. Written up from a Groove meetup talk; the slides are on GitHub. Experimenting A New Syntax To Write SVG Article by Yuan Chuan, 2022. The idea behind `@svg`: writing SVG with CSS syntax. Arte generativo con CSS Talk by Sonia Ruiz, 2020, in Spanish (31 min). An introduction to generative art, where algorithms produce the work, made with CSS. How to Draw Patterns with CSS Using CSS Doodle Tutorial by Adi Purdila on Envato Tuts+, 2019. Installs css-doodle, then builds four demos step by step with `@grid`, `@size` and random values from `@r()`. Who uses css-doodle Tabbied: generated patterns for prints and wallpapers Development `make` runs both. Support css-doodle is free and MIT licensed. If it has been useful to you, consider",
+    "excerpt": "css-doodle A web component for visual art and creative coding with CSS. Write CSS rules for a grid of cells, mix in randomness and math, and draw generative patterns, backgrounds, icons and decorations. Website · Getting started · Reference · Playground · Discover Example Tools Playground: write and share doodles in the browser Shapes: discover new CSS polygon shapes SVG playground: generate SVG code with the same syntax cssd: command-line preview and image/video export Articles and talks An Introduction to css-doodle Article by Yuan Chuan, 2024. How the project started, from recreating a Dribbble pattern with a grid of elements to a tool for generative art. Written up from a Groove meetup talk; the slides are on GitHub. Experimenting A New Syntax To Write SVG Article by Yuan Chuan, 2022. The idea behind `@svg`: writing SVG with CSS syntax. Arte generativo con CSS Talk by Sonia Ruiz, 2020, in Spanish (31 min). An introduction to generative art, where algorithms produce the work, made with CSS. How to Draw Patterns with CSS Using CSS Doodle Tutorial by Adi Purdila on Envato Tuts+, 2019. Installs css-doodle, then builds four demos step by step with `@grid`, `@size` and random values from `@r()`. Who uses css-doodle Tabbied: generated patterns for prints and wallpapers Development `make` runs both. Support css-doodle is free and MPL-2.0 licensed (the license covers the library its",
     "truncated": true,
     "rawFile": "data/readme/css-doodle.md"
   }

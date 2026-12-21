@@ -1,7 +1,7 @@
 {
   "slug": "profile-summary-for-github",
   "repoInput": "tipsy/profile-summary-for-github",
-  "fetchedAt": "2026-12-20T06:22:56.659Z",
+  "fetchedAt": "2026-12-21T07:18:12.812Z",
   "github": {
     "owner": "tipsy",
     "name": "profile-summary-for-github",
@@ -9,7 +9,7 @@
     "url": "https://github.com/tipsy/profile-summary-for-github",
     "homepage": "https://profile-summary-for-github.com/",
     "description": "Tool for visualizing GitHub profiles",
-    "stars": 19945,
+    "stars": 19944,
     "forks": 508,
     "openIssues": 23,
     "language": "Vue",
@@ -27,14 +27,13 @@
     "createdAt": "2017-12-10T13:29:15Z",
     "pushedAt": "2026-12-13T18:38:30Z",
     "archived": false,
-    "fetchedAt": "2026-12-20T06:22:56.659Z",
+    "fetchedAt": "2026-12-21T07:18:12.812Z",
     "source": "api",
     "warnings": []
   },
   "defaultBranch": "master",
   "activity": {
     "weekly": [
-      0,
       0,
       0,
       0,
@@ -85,12 +84,13 @@
       0,
       0,
       0,
-      6
+      6,
+      0
     ],
     "commits52w": 10,
     "commits4w": 6,
-    "commits1w": 6,
-    "fetchedAt": "2026-12-20T06:22:56.994Z"
+    "commits1w": 0,
+    "fetchedAt": "2026-12-21T07:18:13.184Z"
   },
   "releases": [],
   "commitTotal": 241,

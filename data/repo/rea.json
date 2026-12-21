@@ -1,7 +1,7 @@
 {
   "slug": "rea",
   "repoInput": "morluto/rea",
-  "fetchedAt": "2026-12-20T06:23:01.002Z",
+  "fetchedAt": "2026-12-21T07:18:17.788Z",
   "github": {
     "owner": "morluto",
     "name": "rea",
@@ -9,9 +9,9 @@
     "url": "https://github.com/morluto/rea",
     "homepage": "https://rea.tools",
     "description": "Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools",
-    "stars": 504987,
-    "forks": 120711,
-    "openIssues": 1142,
+    "stars": 505957,
+    "forks": 120832,
+    "openIssues": 1106,
     "language": "TypeScript",
     "topics": [
       "agent-skills",
@@ -41,9 +41,9 @@
       "url": null
     },
     "createdAt": "2026-04-14T00:51:32Z",
-    "pushedAt": "2026-12-20T03:58:56Z",
+    "pushedAt": "2026-12-21T06:39:09Z",
     "archived": false,
-    "fetchedAt": "2026-12-20T06:23:01.002Z",
+    "fetchedAt": "2026-12-21T07:18:17.788Z",
     "source": "api",
     "warnings": []
   },
@@ -78,35 +78,35 @@
       0,
       0,
       0,
-      23,
-      451,
-      161,
-      66,
-      5,
+      110,
+      364,
+      172,
+      56,
       11,
+      4,
       0,
       1,
       0,
       1,
       0,
       0,
-      105,
-      1337,
-      1507,
-      1739,
-      927,
-      410,
-      848,
-      1821,
-      1333,
-      1834,
-      1673,
-      2494
+      107,
+      1590,
+      1312,
+      1746,
+      895,
+      413,
+      1222,
+      1773,
+      991,
+      2136,
+      1512,
+      3314
     ],
-    "commits52w": 16748,
-    "commits4w": 7334,
-    "commits1w": 2494,
-    "fetchedAt": "2026-12-20T06:23:01.345Z"
+    "commits52w": 17731,
+    "commits4w": 7953,
+    "commits1w": 3314,
+    "fetchedAt": "2026-12-21T07:18:18.159Z"
   },
   "releases": [
     {
@@ -150,11 +150,11 @@
       "draft": false
     }
   ],
-  "commitTotal": 16749,
+  "commitTotal": 17807,
   "readme": {
     "path": "README.md",
     "via": "api",
-    "chars": 7393,
+    "chars": 7095,
     "headings": [
       "REA: Reverse Engineer Anything",
       "What REA does",
@@ -176,7 +176,7 @@
       "Disclaimer",
       "License"
     ],
-    "excerpt": "REA: Reverse Engineer Anything See a feature you like. Understand how it works, down to the binary level. Ask your coding agent about an app, a game or a website. REA lets it look inside, explain how a feature works, show the evidence, and build a version for your project. English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Türkçe · Русский · Tiếng Việt · ไทย · Deutsch · Español · Français · Українська · Polski · Português (Brasil) · العربية · فارسی · Bahasa Indonesia · Italiano · Ελληνικά · മലയാളം · Roman Urdu · Română · Български · हिन्दी · Nederlands · বাংলা REA opening a real program in Hopper for an agent. The answer comes with the instructions behind it. What REA does See a feature in an app that you want in your own product? Ask your agent to investigate it with REA. It can inspect the app without its source code, explain how the feature works, show the evidence, and build a version for your project. REA connects your agent to tools for inspecting native binaries, JavaScript and Electron apps, .NET assemblies, and websites. You can also use the same tools from your terminal. Analysis runs on your computer, and results include the evidence and limitations behind each conclusion. Get started Follow the setup guide at rea.tools . It walks through each step for your computer and agent, and gives you a prompt you can paste so your agent sets REA up for you. Never used an AI agent? Start with",
+    "excerpt": "REA: Reverse Engineer Anything See a feature you like. Understand how it works, down to the binary level. Ask your coding agent about an app, a game or a website. REA lets it look inside, explain how a feature works, show the evidence, and build a version for your project. English · 简体中文 · 繁體中文 · 日本語 · 한국어 · Türkçe · Русский · Tiếng Việt · ไทย · Deutsch · Español · Français · Українська · Polski · Português (Brasil) · العربية · فارسی · Bahasa Indonesia · Italiano · Ελληνικά · മലയാളം · Roman Urdu · Română · Български · हिन्दी · Nederlands · বাংলা REA opening a real program in Hopper for an agent. The answer comes with the instructions behind it. What REA does REA lets your coding agent inspect software locally when you have the built artifact or a recording. It returns evidence such as functions, module relationships, or network requests, along with the limits of what it examined. Use it through MCP or run an individual analysis from your terminal. Get started Follow the setup guide at rea.tools . It walks through each step for your computer and agent, and gives you a prompt you can paste so your agent sets REA up for you. Never used an AI agent? Start with the beginner's guide. New to the term? Read what reverse engineering is. With Node.js installed, run this from a trusted folder outside the project you plan to analyze: Choose your agent, approve the setup plan, then restart ",
     "truncated": true,
     "rawFile": "data/readme/rea.md"
   }
