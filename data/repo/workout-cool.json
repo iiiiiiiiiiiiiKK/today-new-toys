@@ -1,7 +1,7 @@
 {
   "slug": "workout-cool",
   "repoInput": "Snouzy/workout-cool",
-  "fetchedAt": "2026-12-21T07:18:35.247Z",
+  "fetchedAt": "2026-12-22T07:35:41.429Z",
   "github": {
     "owner": "Snouzy",
     "name": "workout-cool",
@@ -9,8 +9,8 @@
     "url": "https://github.com/Snouzy/workout-cool",
     "homepage": "https://workout.cool",
     "description": "🏋 Modern open-source fitness coaching platform. Create workout plans, track progress, and access a comprehensive exercise database.",
-    "stars": 8755,
-    "forks": 772,
+    "stars": 8757,
+    "forks": 771,
     "openIssues": 41,
     "language": "TypeScript",
     "topics": [
@@ -41,7 +41,7 @@
     "createdAt": "2025-06-11T13:19:26Z",
     "pushedAt": "2026-12-10T11:32:03Z",
     "archived": false,
-    "fetchedAt": "2026-12-21T07:18:35.247Z",
+    "fetchedAt": "2026-12-22T07:35:41.429Z",
     "source": "api",
     "warnings": []
   },
@@ -60,8 +60,8 @@
       0,
       0,
       1,
-      5,
-      42,
+      34,
+      13,
       5,
       1,
       0,
@@ -92,8 +92,8 @@
       0,
       0,
       0,
-      0,
       1,
+      0,
       0,
       0,
       0,
@@ -104,7 +104,7 @@
     "commits52w": 85,
     "commits4w": 25,
     "commits1w": 0,
-    "fetchedAt": "2026-12-21T07:18:35.594Z"
+    "fetchedAt": "2026-12-22T07:35:41.907Z"
   },
   "releases": [
     {
