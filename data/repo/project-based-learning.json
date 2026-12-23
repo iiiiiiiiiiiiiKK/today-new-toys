@@ -1,7 +1,7 @@
 {
   "slug": "project-based-learning",
   "repoInput": "practical-tutorials/project-based-learning",
-  "fetchedAt": "2026-12-22T07:35:19.877Z",
+  "fetchedAt": "2026-12-23T07:17:47.527Z",
   "github": {
     "owner": "practical-tutorials",
     "name": "project-based-learning",
@@ -9,9 +9,9 @@
     "url": "https://github.com/practical-tutorials/project-based-learning",
     "homepage": null,
     "description": "Curated list of project-based tutorials",
-    "stars": 291994,
-    "forks": 36952,
-    "openIssues": 225,
+    "stars": 292105,
+    "forks": 36966,
+    "openIssues": 228,
     "language": "Python",
     "topics": [
       "beginner-project",
@@ -31,7 +31,7 @@
     "createdAt": "2017-04-12T05:07:46Z",
     "pushedAt": "2026-12-21T06:37:58Z",
     "archived": false,
-    "fetchedAt": "2026-12-22T07:35:19.877Z",
+    "fetchedAt": "2026-12-23T07:17:47.527Z",
     "source": "api",
     "warnings": []
   },
@@ -94,7 +94,7 @@
     "commits52w": 48,
     "commits4w": 4,
     "commits1w": 1,
-    "fetchedAt": "2026-12-22T07:35:20.248Z"
+    "fetchedAt": "2026-12-23T07:17:47.867Z"
   },
   "releases": [],
   "commitTotal": 618,

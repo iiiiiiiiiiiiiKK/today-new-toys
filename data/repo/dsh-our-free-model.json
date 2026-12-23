@@ -1,7 +1,7 @@
 {
   "slug": "dsh-our-free-model",
   "repoInput": "Ebony-Vinyl/dsh-our-free-model",
-  "fetchedAt": "2026-12-22T07:34:33.670Z",
+  "fetchedAt": "2026-12-23T07:17:00.250Z",
   "github": {
     "owner": "Ebony-Vinyl",
     "name": "dsh-our-free-model",
@@ -9,9 +9,9 @@
     "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model",
     "homepage": null,
     "description": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
-    "stars": 100698,
-    "forks": 2943,
-    "openIssues": 84,
+    "stars": 101046,
+    "forks": 2957,
+    "openIssues": 88,
     "language": "JavaScript",
     "topics": [
       "ai-agents",
@@ -42,9 +42,9 @@
       "url": null
     },
     "createdAt": "2026-09-24T16:17:19Z",
-    "pushedAt": "2026-12-22T06:41:17Z",
+    "pushedAt": "2026-12-22T16:20:43Z",
     "archived": false,
-    "fetchedAt": "2026-12-22T07:34:33.670Z",
+    "fetchedAt": "2026-12-23T07:17:00.250Z",
     "source": "api",
     "warnings": [
       "仓库未声明可识别的开源许可证"
@@ -93,25 +93,33 @@
       0,
       0,
       34,
-      171,
-      211,
-      121,
-      156,
-      99,
-      65,
-      29,
+      202,
+      185,
+      143,
+      150,
+      79,
       70,
-      137,
-      191,
-      436,
-      337
+      32,
+      80,
+      138,
+      216,
+      454,
+      304
     ],
-    "commits52w": 2057,
-    "commits4w": 1101,
-    "commits1w": 337,
-    "fetchedAt": "2026-12-22T07:34:34.079Z"
+    "commits52w": 2087,
+    "commits4w": 1112,
+    "commits1w": 304,
+    "fetchedAt": "2026-12-23T07:17:00.649Z"
   },
   "releases": [
+    {
+      "tag": "v3.2.4",
+      "name": "v3.2.4",
+      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/tag/v3.2.4",
+      "publishedAt": "2026-12-22T16:10:15Z",
+      "prerelease": false,
+      "draft": false
+    },
     {
       "tag": "v3.2.3",
       "name": "v3.2.3",
@@ -143,50 +151,27 @@
       "publishedAt": "2026-12-21T05:29:53Z",
       "prerelease": false,
       "draft": false
-    },
-    {
-      "tag": "v3.1.5",
-      "name": "v3.1.5",
-      "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/tag/v3.1.5",
-      "publishedAt": "2026-12-19T06:35:27Z",
-      "prerelease": false,
-      "draft": false
     }
   ],
-  "commitTotal": 2059,
+  "commitTotal": 2087,
   "readme": {
     "path": "README.md",
     "via": "api",
-    "chars": 8855,
+    "chars": 3631,
     "headings": [
       "Our Free Model (OFM)",
       "🙏 赞助商",
-      "目录",
-      "下载",
-      "⬇️ Windows 桌面版 + 插件安装包",
-      "这是什么",
-      "核心能力",
-      "快速开始",
-      "装进 dsh",
-      "通过 DSH 插件市场安装",
-      "从 npm 装",
       "桌面安装包",
-      "手工安装（本地 tarball）",
       "独立本地服务",
-      "安装遇到问题",
-      "模型从哪里来",
-      "界面",
-      "功能详解",
-      "已知边界",
+      "装进 dsh",
+      "核心能力",
       "网络与隐私",
-      "免责声明",
       "开发与贡献",
       "许可证",
-      "社区与支持",
       "贡献者",
       "Star 趋势"
     ],
-    "excerpt": "Our Free Model (OFM) 用一个本地网关接入免费模型，也可以使用自己的账号或 API Key。 下载桌面版 · 启动独立服务 · 安装 DSH 插件 简体中文 English Trendshift JavaScript 周榜第 1 · 2026-10-05 至 2026-10-11 · 更新中，截至 2026-10-11 QQ 群：1128964440（OFM技术交流[5群]） 扫码加入群聊，交流 OFM 使用心得、反馈问题与分享玩法。 --- 🙏 赞助商 北辰 API 感谢 北辰 API 赞助本项目！北辰 API 是 OFM 官方合作中转站，面向开发者与团队提供稳定、开放、高性价比的多模型 API 聚合服务，支持 Claude、ChatGPT、Grok、Gemini、智谱 GLM、Kimi、DeepSeek 等主流模型，适合在 Codex、Gemini CLI、Claude Code 及其他开发工具中统一配置使用。 🎁 通过专属邀请链接注册，邀请好友可享 10% 返现，同时支持 OFM 免费服务的持续运维。 --- 目录 开始使用 功能 开发与社区 :--- :--- :--- 赞助商 下载 这是什么 核心能力 快速开始 模型从哪里来 界面 功能详解 已知边界 网络与隐私 开发与贡献 贡献者 文档索引 许可证 致谢 Star 趋势 下载 ⬇️ Windows 桌面版 + 插件安装包 插件版与桌面版的最新发行版，含校验和文件 产物 说明 下载 :--- :--- :--- Windows 桌面版 `Our.Free.Model x64-setup.exe`，自带运行时，装完即用 下载 插件安装包 `dsh-our-free-model- .tgz`，装进已有的 dsh 下载 macOS 社区构建 `Our.Free.Model aarch64.dmg`，Apple Silicon，未签名 下载 版本号由 shields.io 实时读取最新 Release， 发版后本节无需修改 。macOS 包与 Windows 安装包、插件包放在同一个 Release 里，首次启动需放行 Gatekeeper，见安装说明。 这是什么 OFM 可以在本机管理模型和账号、查看用量，并通过兼容 OpenAI 的 API 让多个工具共用同一套配置。桌面版和独立服务都能脱离 DeepSeek Harness（DSH）运行。 使用场景 从哪里开始 :--- :--- 想直接打开应用管理模型 桌面版自带运行环境，提供 Windows x64 安装包和 macOS 社区构建 想在浏览器管理模型，或给其他工具提供 API 从源码启动独立服务，用终端打印的一次性链接打开控制台 已在使用 DSH 安装插件，直接在 DSH 的模型选择器里切换模型 匿名免费渠道无需注册或填写 API Key。模型是否可用、用量限制和登录要求取决于所选渠道及本机网络。 核心能力 你想做的事 OFM 怎么做 :--- :--- 不填 Key 直接对话 免费车道直连 OpenCode 免密网关，Kilo 免费池走 Kilo 公共网关，两处都不需要账号 用已有账号的额度 十一个账号渠道开箱即用：LobsterAI、Qoder、Qoder 中国版、TRAE、Cline、Loomy、Raccoon、",
+    "excerpt": "Our Free Model (OFM) 用一个本地网关接入免费模型、已有账号或自己的 API Key，让多个工具共用一套配置。 简体中文 English&emsp; &emsp; &ensp; 点亮车窗 JavaScript 周榜第 1 · 2026-10-05 至 10-11（截至 10-11） OFM 技术交流 6 群 · 756199839 · 扫码入群 🙏 赞助商 北辰 API 感谢 北辰 API 赞助本项目！北辰 API 是 OFM 官方合作中转站，面向开发者与团队提供稳定、开放、高性价比的多模型 API 聚合服务，支持 Claude、ChatGPT、Grok、Gemini、智谱 GLM、Kimi、DeepSeek 等主流模型，适合在 Codex、Gemini CLI、Claude Code 及其他开发工具中统一配置使用。 🎁 通过专属邀请链接注册，邀请好友可享 10% 返现，同时支持 OFM 免费服务的持续运维。 桌面安装包 下载最新发行版 含校验和文件。 - Windows x64 `Our.Free.Model x64-setup.exe`，自带运行时。桌面版无需 DSH。 - macOS 社区构建 `Our.Free.Model aarch64.dmg`，仅限 Apple Silicon，未签名。首次启动见安装说明。 - DSH 插件包 `dsh-our-free-model- .tgz`，适用于已有的 DSH。 独立本地服务 无需安装 DSH。在完整仓库根目录执行以下命令。 用终端打印的一次性链接打开控制台。默认端口为 `18900`，数据在 `~/.our-free-model`。服务有独立的 API Key，不读取插件数据。详见独立服务说明。 装进 dsh 在 dsh web 中安装本仓库的 npm 包，按实际情况替换 `web`，安装后重启。 不要安装裸名 `dsh-our-free-model`。 该第三方包改动过源码，无法获得本仓库的签名清单校验与应用内升级。 通过 DSH 插件市场安装 桌面端的 profile 由桌面应用管理。在 Discover → 设置 → 插件索引 添加以下任一地址。 - Git 源 `git+https://github.com/Ebony-Vinyl/dsh-our-free-model.git?path=market%2Findex.json` - JSON 源 `https://cdn.jsdelivr.net/gh/Ebony-Vinyl/dsh-our-free-model@main/market/index.json` 保存并刷新 Discover，搜索 Our Free Model ，核对包名 `@ebony-vinyl/dsh-our-free-model` 后再安装。市场会选择兼容当前宿主的最高正式版。 手工安装 将可信安装包放入 ` /profiles/ /vendor/`，在 profile 的 `package.json` 的 `dependencies` 中加入以下条目。 把 `dsh-our-free-model` 追加到 `dsh.profile.bundles`，安装包文件名应与仓库版本一致。详见安装与排错。 核心能力 接入模型 免费车道和 Kilo 免费",
     "truncated": true,
     "rawFile": "data/readme/dsh-our-free-model.md"
   }

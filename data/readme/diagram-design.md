@@ -364,7 +364,7 @@ The model already understood the content. What it was missing was taste, so I wr
 </tr>
 </table>
 
-Several types have named variants that share their reference: Line covers slopegraph, ridgeline, streamgraph and bump; Scatter covers bubble, beeswarm and box plot; Treemap covers marimekko; Dependency covers arc diagram and problem investigation.
+Several types have named variants that share their reference: Line covers slopegraph, ridgeline, streamgraph and bump; Scatter covers bubble, beeswarm and box plot; Treemap covers marimekko; Dependency covers arc diagram and problem investigation; Timeline covers route strip.
 
 Architecture can nest administrative bands and traffic boxes in one snapshot when the hierarchy itself is the claim: dashed rx=4 bands for billing and permissions, solid rx=8 boxes for networks, and managed services outside every subnet. See the [containment example](skills/diagram-design/assets/example-architecture-containment.html) and [type-architecture.md](skills/diagram-design/references/type-architecture.md).
 
@@ -474,7 +474,7 @@ Ask the skill to “generate an interactive architecture document from this proj
 
 ### Semantic patterns and optional motion
 
-When behavior matters, the skill chooses a semantic pattern first and a visual type second. The nine routed patterns cover fan-in queues and bottlenecks, repeated stage slots, unstructured-input transformation, paired policy traces, secure paved roads, governance catalogs, compensating security layers, traceable block decomposition, and lifecycle phase maps. Each pattern defines its triggers, primitives, budget, anti-patterns, static fallback, and nearest visual type in [`semantic-patterns.md`](skills/diagram-design/references/semantic-patterns.md).
+When behavior matters, the skill chooses a semantic pattern first and a visual type second. The eleven routed patterns cover fan-in queues and bottlenecks, repeated stage slots, unstructured-input transformation, paired policy traces, secure paved roads, governance catalogs, compensating security layers, traceable block decomposition, lifecycle phase maps, problem-investigation decomposition, and route strips. Each pattern defines its triggers, primitives, budget, anti-patterns, static fallback, and nearest visual type in [`semantic-patterns.md`](skills/diagram-design/references/semantic-patterns.md).
 
 Motion is optional and does not create another visual type. [`animation.md`](skills/diagram-design/references/animation.md) defines `none`, `reveal`, `step`, and `loop` modes with a complete static first frame, deterministic timing, and controls when interaction is available. Reduced-motion output shows the complete static frame and hides/disables playback controls. Motion HTML uses the exact reviewed controller from `template-motion.html`; arbitrary or modified inline scripts, remote assets, CSS imports, and executable HTML attributes are rejected. The default is `none`: ordinary output remains static and script-free. [`example-policy-trace-animated.html`](skills/diagram-design/assets/example-policy-trace-animated.html) is the self-contained interactive example.
 
@@ -617,7 +617,7 @@ The skill ships a small MCP server, so an app that speaks MCP can check and expo
 |---|---|
 | `check` | Runs `self_check.py` and `verify_geometry.py` on a diagram file and returns every problem. Each one names the parts by their labels, gives the overlap or distance in px, and says what to move where. |
 | `render` | Returns a PNG preview of the diagram so the agent can look at it. Writes only to a temporary folder. |
-| `export` | Writes `<name>.svg`, `<name>.png` or `<name>.pdf` next to the HTML file. |
+| `export` | Writes `<name>.svg`, `<name>.png` or `<name>.pdf` next to the HTML file. Writes nothing while `check` reports a problem. |
 
 `render`, and `export` to PNG or PDF, need Playwright: `pip install playwright && playwright install chromium`. `check` and SVG export work without it. The server reads only `.html` files, and `export` writes only beside its source.
 
@@ -693,6 +693,9 @@ diagram-design/
 │       │   ├── onboarding.md         # the URL-to-tokens flow
 │       │   ├── profiles.md           # named client profiles + project markers
 │       │   ├── doctor.md             # environment diagnostics
+│       │   ├── visual-type-guide.md  # the type selection table
+│       │   ├── drawing-checklist.md  # anti-patterns + pre-output taste gate
+│       │   ├── reporting.md          # how to draft a skill issue
 │       │   ├── import-drawio.md      # draw.io redraw procedure
 │       │   ├── import-mermaid.md     # Mermaid redraw procedure
 │       │   ├── import-excalidraw.md  # Excalidraw redraw procedure
@@ -810,9 +813,4 @@ This keeps the agent's working context tight: routine diagrams load one type ref
 
 At startup, the agent sees only the skill name and description. When a request matches, it loads `SKILL.md`; semantic, type, and animation references are pulled in only when relevant.
 
-| You ask for… | Agent loads |
-|---|---|
-| "Make me a flowchart" | `SKILL.md` + `references/type-flowchart.md` |
-| "Build an architecture diagram" | `SKILL.md` + `references/type-architecture.md` |
-| "Show nested admin vs traffic scopes" | `SKILL.md` + `references/type-architecture.md` |
-| "Show what was added, removed, changed, moved, or rewired in this migra
+| You ask for… | Agent

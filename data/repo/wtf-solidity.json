@@ -1,7 +1,7 @@
 {
   "slug": "wtf-solidity",
   "repoInput": "AmazingAng/WTF-Solidity",
-  "fetchedAt": "2026-12-22T07:35:42.163Z",
+  "fetchedAt": "2026-12-23T07:18:11.058Z",
   "github": {
     "owner": "AmazingAng",
     "name": "WTF-Solidity",
@@ -41,7 +41,7 @@
     "createdAt": "2022-04-02T05:33:11Z",
     "pushedAt": "2026-11-25T10:18:37Z",
     "archived": false,
-    "fetchedAt": "2026-12-22T07:35:42.163Z",
+    "fetchedAt": "2026-12-23T07:18:11.058Z",
     "source": "api",
     "warnings": [
       "仓库未声明可识别的开源许可证"
@@ -69,8 +69,8 @@
       0,
       0,
       1,
-      1,
-      4,
+      2,
+      3,
       0,
       0,
       0,
@@ -97,16 +97,16 @@
       0,
       0,
       0,
-      0,
-      3,
+      2,
+      1,
       0,
       0,
       0
     ],
     "commits52w": 76,
-    "commits4w": 3,
+    "commits4w": 1,
     "commits1w": 0,
-    "fetchedAt": "2026-12-22T07:35:42.550Z"
+    "fetchedAt": "2026-12-23T07:18:11.496Z"
   },
   "releases": [],
   "commitTotal": 2506,
